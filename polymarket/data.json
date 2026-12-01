@@ -1,6 +1,611 @@
 {
- "generatedAt": "2026-11-30T14:44:06.505638+00:00",
+ "generatedAt": "2026-12-01T22:04:37.585426+00:00",
  "questions": [
+  {
+   "id": "1491968",
+   "title": "Which ministries will Vox hold in the next Spanish government?",
+   "slug": "which-ministries-will-vox-hold-in-the-next-spanish-government",
+   "createdAt": "2026-12-01T21:40:23.938302Z",
+   "endDate": "2027-04-01T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/spainflagcrestcentre-241f86d478.jpg",
+   "volume": 0.0,
+   "tags": [
+    "VOX",
+    "Spain",
+    "World",
+    "Europe"
+   ],
+   "outcomes": [
+    [
+     "Agriculture",
+     0.5
+    ],
+    [
+     "Education",
+     0.5
+    ],
+    [
+     "Labour",
+     0.5
+    ]
+   ],
+   "nMarkets": 15
+  },
+  {
+   "id": "1491959",
+   "title": "How many Vox ministers in the next Spanish government?",
+   "slug": "how-many-vox-ministers-in-the-next-spanish-government",
+   "createdAt": "2026-12-01T21:40:08.26295Z",
+   "endDate": "2027-04-01T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/spainflagcrestcentre-241f86d478.jpg",
+   "volume": 0.0,
+   "tags": [
+    "VOX",
+    "Spain",
+    "World",
+    "Europe"
+   ],
+   "outcomes": [
+    [
+     "No government by March 31",
+     0.5
+    ],
+    [
+     "5",
+     0.5
+    ],
+    [
+     "1",
+     0.495
+    ]
+   ],
+   "nMarkets": 8
+  },
+  {
+   "id": "1491958",
+   "title": "Which parties will be in the next Spanish government?",
+   "slug": "which-parties-will-be-in-the-next-spanish-government",
+   "createdAt": "2026-12-01T21:36:50.452441Z",
+   "endDate": "2027-04-01T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/spainflagcrestcentre-241f86d478.jpg",
+   "volume": 0.0,
+   "tags": [
+    "Spain",
+    "World",
+    "Europe",
+    "Politics"
+   ],
+   "outcomes": [
+    [
+     "PP",
+     0.915
+    ],
+    [
+     "Vox",
+     0.76
+    ],
+    [
+     "EH Bildu",
+     0.5035
+    ]
+   ],
+   "nMarkets": 11
+  },
+  {
+   "id": "1491957",
+   "title": "Next Party Secretary of Shanghai?",
+   "slug": "next-party-secretary-of-shanghai",
+   "createdAt": "2026-12-01T21:36:42.596773Z",
+   "endDate": "2027-07-01T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/shsec26-shanghai-skyline-a953efe203.jpg",
+   "volume": 0.0,
+   "tags": [
+    "Xi",
+    "China",
+    "World",
+    "purges"
+   ],
+   "outcomes": [
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "None by June 30, 2027",
+     0.495
+    ],
+    [
+     "Xu Lin",
+     0.455
+    ]
+   ],
+   "nMarkets": 13
+  },
+  {
+   "id": "1491956",
+   "title": "DPP nominee for the 2028 Taiwan presidential election?",
+   "slug": "dpp-nominee-for-the-2028-taiwan-presidential-election",
+   "createdAt": "2026-12-01T21:36:34.873824Z",
+   "endDate": "2028-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/tw28-dpp-logo-2a90d7db77.jpg",
+   "volume": 0.0,
+   "tags": [
+    "Taiwan",
+    "Politics",
+    "Elections",
+    "Global Elections"
+   ],
+   "outcomes": [
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Lai Ching-te",
+     0.495
+    ],
+    [
+     "Hsiao Bi-khim",
+     0.495
+    ]
+   ],
+   "nMarkets": 6
+  },
+  {
+   "id": "1491943",
+   "title": "KMT nominee for the 2028 Taiwan presidential election?",
+   "slug": "kmt-nominee-for-the-2028-taiwan-presidential-election",
+   "createdAt": "2026-12-01T21:34:14.205639Z",
+   "endDate": "2028-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/kmt26-kmt-emblem-bb0c330b2f.jpg",
+   "volume": 0.0,
+   "tags": [
+    "Taiwan",
+    "Politics",
+    "Elections",
+    "Global Elections"
+   ],
+   "outcomes": [
+    [
+     "Han Kuo-yu",
+     0.5
+    ],
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Cheng Li-wun",
+     0.495
+    ]
+   ],
+   "nMarkets": 7
+  },
+  {
+   "id": "1491917",
+   "title": "Dario Amodei announced resignation or removal by...?",
+   "slug": "dario-amodei-announced-resignation-or-removal-by",
+   "createdAt": "2026-12-01T21:29:45.917075Z",
+   "endDate": "2027-07-01T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/anthropic-ceo-in-jail-by-june-30-Cfe9jU0BXV4-.jpg",
+   "volume": 0.0,
+   "tags": [
+    "AI",
+    "ceo",
+    "Tech",
+    "resign"
+   ],
+   "outcomes": [
+    [
+     "June 30, 2027",
+     0.195
+    ],
+    [
+     "March 31, 2027",
+     0.154
+    ]
+   ],
+   "nMarkets": 2
+  },
+  {
+   "id": "1491904",
+   "title": "How many Yes votes will Feij\u00f3o get in his first investiture vote?",
+   "slug": "how-many-yes-votes-will-feijoo-get-in-his-first-investiture-vote",
+   "createdAt": "2026-12-01T21:21:13.981803Z",
+   "endDate": "2027-04-01T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/spain-pm-fade3-alberto-nunez-feijoo-8444e4250e.jpg",
+   "volume": 70.77,
+   "tags": [
+    "PP",
+    "Spain",
+    "Europe",
+    "Politics"
+   ],
+   "outcomes": [
+    [
+     "184\u2013185",
+     0.514
+    ],
+    [
+     "182\u2013183",
+     0.494
+    ],
+    [
+     "176\u2013177",
+     0.4925
+    ]
+   ],
+   "nMarkets": 10
+  },
+  {
+   "id": "1491893",
+   "title": "Jensen Huang pleads the Fifth at Senate Banking hearing?",
+   "slug": "jensen-huang-pleads-the-fifth-at-senate-hearing",
+   "createdAt": "2026-12-01T21:16:14.98696Z",
+   "endDate": "2027-01-04T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-jensen-huang-be-richest-person-on-december-31-iU8eWlv0KU_b.jpg",
+   "volume": 40.02,
+   "tags": [
+    "Tech",
+    "NVIDIA",
+    "Congress",
+    "Politics"
+   ],
+   "outcomes": [
+    [
+     "No",
+     0.86
+    ],
+    [
+     "Yes",
+     0.14
+    ]
+   ],
+   "nMarkets": 1
+  },
+  {
+   "id": "1491864",
+   "title": "Will Vox leave the Spanish government by...?",
+   "slug": "will-vox-leave-the-spanish-government-by",
+   "createdAt": "2026-12-01T21:12:35.035629Z",
+   "endDate": "2028-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/es26-vox-d8444e6bfa.jpg",
+   "volume": 39.24138,
+   "tags": [
+    "VOX",
+    "Spain",
+    "World",
+    "Politics"
+   ],
+   "outcomes": [
+    [
+     "June 30, 2027",
+     0.36
+    ],
+    [
+     "December 31, 2027",
+     0.18
+    ]
+   ],
+   "nMarkets": 2
+  },
+  {
+   "id": "1491863",
+   "title": "Will PSOE abstain or vote for Feij\u00f3o in his investiture vote?",
+   "slug": "will-psoe-abstain-or-vote-for-feijoo-in-investiture-vote",
+   "createdAt": "2026-12-01T21:12:21.183217Z",
+   "endDate": "2027-04-01T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/es26-psoe-99bb5820c4.jpg",
+   "volume": 0.0,
+   "tags": [
+    "PP",
+    "PSOE",
+    "Spain",
+    "World"
+   ],
+   "outcomes": [
+    [
+     "No",
+     0.91
+    ],
+    [
+     "Yes",
+     0.09
+    ]
+   ],
+   "nMarkets": 1
+  },
+  {
+   "id": "1491862",
+   "title": "Next PSOE Secretary-General?",
+   "slug": "next-psoe-secretary-general",
+   "createdAt": "2026-12-01T21:11:29.605465Z",
+   "endDate": "2028-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/es26-psoe-99bb5820c4.jpg",
+   "volume": 0.0,
+   "tags": [
+    "PSOE",
+    "Spain",
+    "Politics",
+    "Elections"
+   ],
+   "outcomes": [
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Salvador Illa",
+     0.485
+    ],
+    [
+     "Emiliano Garc\u00eda-Page",
+     0.485
+    ]
+   ],
+   "nMarkets": 17
+  },
+  {
+   "id": "1491851",
+   "title": "How many ministries in the next Spanish government?",
+   "slug": "how-many-ministries-in-the-next-spanish-government",
+   "createdAt": "2026-12-01T21:08:20.979285Z",
+   "endDate": "2027-04-01T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/spainflagcrestcentre-241f86d478.jpg",
+   "volume": 0.0,
+   "tags": [
+    "Spain",
+    "World",
+    "Europe",
+    "Politics"
+   ],
+   "outcomes": [
+    [
+     "15",
+     0.505
+    ],
+    [
+     "16",
+     0.505
+    ],
+    [
+     "17",
+     0.505
+    ]
+   ],
+   "nMarkets": 10
+  },
+  {
+   "id": "1491826",
+   "title": "Next New Zealand government formed by...?",
+   "slug": "next-new-zealand-government-formed-by",
+   "createdAt": "2026-12-01T21:03:58.863Z",
+   "endDate": "2027-04-01T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/nz-gov-2026-southern-cross-square-d681ca67a5.jpg",
+   "volume": 201.139776,
+   "tags": [
+    "World",
+    "Politics",
+    "Elections",
+    "New Zealand"
+   ],
+   "outcomes": [
+    [
+     "January 31, 2027",
+     0.78
+    ],
+    [
+     "March 31, 2027",
+     0.505
+    ],
+    [
+     "December 31, 2026",
+     0.495
+    ]
+   ],
+   "nMarkets": 4
+  },
+  {
+   "id": "1491825",
+   "title": "2026 Sarawak General Election Winner",
+   "slug": "2026-sarawak-general-election-winner",
+   "createdAt": "2026-12-01T21:03:46.96985Z",
+   "endDate": "2026-12-13T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/swk26-flag-afb50a2470.jpg",
+   "volume": 0.0,
+   "tags": [
+    "Malaysia",
+    "Politics",
+    "Elections",
+    "Main Election"
+   ],
+   "outcomes": [
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "ASPIRASI",
+     0.493
+    ],
+    [
+     "DAP",
+     0.487
+    ]
+   ],
+   "nMarkets": 7
+  },
+  {
+   "id": "1491824",
+   "title": "Sarawak State Election: GPS # of seats?",
+   "slug": "sarawak-state-election-gps-of-seats",
+   "createdAt": "2026-12-01T21:03:32.024364Z",
+   "endDate": "2026-12-13T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/sarawak-state-election-gps-seats-26663c4e13.jpg",
+   "volume": 0.0,
+   "tags": [
+    "Asia",
+    "World",
+    "Malaysia",
+    "Politics"
+   ],
+   "outcomes": [
+    [
+     "77-79",
+     0.495
+    ],
+    [
+     "71-73",
+     0.49
+    ],
+    [
+     "<68",
+     0.4805
+    ]
+   ],
+   "nMarkets": 6
+  },
+  {
+   "id": "1491823",
+   "title": "Teddy Riner drops out of French presidential election by...?",
+   "slug": "teddy-riner-drops-out-of-french-presidential-election-by",
+   "createdAt": "2026-12-01T21:03:14.448553Z",
+   "endDate": "2027-03-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/french-pres-2027-teddy-riner-de431a7551.jpg",
+   "volume": 160.279739,
+   "tags": [
+    "France",
+    "Politics",
+    "Elections",
+    "French Election"
+   ],
+   "outcomes": [
+    [
+     "February 28",
+     0.52
+    ],
+    [
+     "December 31",
+     0.185
+    ]
+   ],
+   "nMarkets": 2
+  },
+  {
+   "id": "1491781",
+   "title": "Will Slovenia's Intervention Act be approved in the December 6, 2026 referendum?",
+   "slug": "slovenia-intervention-act-ziurs-referendum-approved",
+   "createdAt": "2026-12-01T20:58:59.110169Z",
+   "endDate": "2027-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/slovenian-parliamentary-election-winner-jNH0iUAqZJs-.jpg",
+   "volume": 57.647053,
+   "tags": [
+    "Europe",
+    "Politics",
+    "Slovenia",
+    "Elections"
+   ],
+   "outcomes": [
+    [
+     "No",
+     0.805
+    ],
+    [
+     "Yes",
+     0.195
+    ]
+   ],
+   "nMarkets": 1
+  },
+  {
+   "id": "1491743",
+   "title": "Next Vice President of Indonesia?",
+   "slug": "next-vice-president-of-indonesia",
+   "createdAt": "2026-12-01T20:46:47.267409Z",
+   "endDate": "2027-02-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/elec26-indonesia-flag-e8346bdf53.jpg",
+   "volume": 80.25999999999999,
+   "tags": [
+    "World",
+    "Politics",
+    "Elections",
+    "Indonesia"
+   ],
+   "outcomes": [
+    [
+     "Sugiono",
+     0.88
+    ],
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Andi Amran Sulaiman",
+     0.355
+    ]
+   ],
+   "nMarkets": 3
+  },
+  {
+   "id": "1491720",
+   "title": "How many of the 6 Canadian federal by-elections on December 7 will the Liberals win?",
+   "slug": "how-many-of-the-6-canadian-federal-by-elections-on-december-7-will-the-liberals-win",
+   "createdAt": "2026-12-01T20:44:45.705127Z",
+   "endDate": "2026-12-08T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/north-vancouvercapilano-by-election-winner-20260729185730213-VtM65YY3vjgN.png",
+   "volume": 20.02,
+   "tags": [
+    "Canada",
+    "Politics",
+    "Elections",
+    "by election"
+   ],
+   "outcomes": [
+    [
+     "4",
+     0.61
+    ],
+    [
+     "3",
+     0.285
+    ],
+    [
+     "2",
+     0.26
+    ]
+   ],
+   "nMarkets": 7
+  },
+  {
+   "id": "1491719",
+   "title": "DreamLeague Season 30: Winner",
+   "slug": "dreamleague-season-30-winner",
+   "createdAt": "2026-12-01T20:42:23.407603Z",
+   "endDate": "2026-12-15T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/dota2-7ffacddb21.jpg",
+   "volume": 0.0,
+   "tags": [
+    "Dota 2",
+    "Sports",
+    "Esports"
+   ],
+   "outcomes": [
+    [
+     "Other",
+     0.38
+    ],
+    [
+     "1w Team",
+     0.33
+    ],
+    [
+     "Aurora Gaming",
+     0.33
+    ]
+   ],
+   "nMarkets": 25
+  },
   {
    "id": "1483354",
    "title": "Belgian government falls by...?",
@@ -2212,267 +2817,6 @@
     ]
    ],
    "nMarkets": 1
-  },
-  {
-   "id": "1406380",
-   "title": "Next Bond girl?",
-   "slug": "next-bond-girl",
-   "createdAt": "2026-11-17T02:43:33.588966Z",
-   "endDate": "2028-01-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/next-james-bond-actor-d648bfbf-75d1-4a29-be40-7a50ea1c18e2.png",
-   "volume": 1051.152302,
-   "tags": [
-    "Movies",
-    "Culture",
-    "Celebrities"
-   ],
-   "outcomes": [
-    [
-     "Person A",
-     0.5
-    ],
-    [
-     "Person B",
-     0.5
-    ],
-    [
-     "Person C",
-     0.5
-    ]
-   ],
-   "nMarkets": 115
-  },
-  {
-   "id": "1405906",
-   "title": "You Can See Everything's Best Picture odds hit __ by January 31?",
-   "slug": "you-can-see-everythings-best-picture-odds-hit-by-january-31",
-   "createdAt": "2026-11-17T01:04:30.707842Z",
-   "endDate": "2027-02-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/oscars-810eefffe5.jpg",
-   "volume": 2022.218462,
-   "tags": [
-    "Awards",
-    "Movies",
-    "Oscars",
-    "Culture"
-   ],
-   "outcomes": [
-    [
-     "\u2191 30%",
-     0.685
-    ],
-    [
-     "\u2191 40%",
-     0.216
-    ]
-   ],
-   "nMarkets": 2
-  },
-  {
-   "id": "1405905",
-   "title": "Kicillof flips Milei for Argentina president by January 31?",
-   "slug": "kicillof-flips-milei-for-argentina-president-by-january-31",
-   "createdAt": "2026-11-17T01:04:21.18978Z",
-   "endDate": "2027-02-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/argentina-presidential-election-winner-TZ2EBlOUf_YE.png",
-   "volume": 1309.518952,
-   "tags": [
-    "Politics",
-    "Argentina",
-    "Elections",
-    "Derivatives"
-   ],
-   "outcomes": [
-    [
-     "No",
-     0.72
-    ],
-    [
-     "Yes",
-     0.28
-    ]
-   ],
-   "nMarkets": 1
-  },
-  {
-   "id": "1405904",
-   "title": "Argentina presidential odds leader on December 31?",
-   "slug": "argentina-presidential-odds-leader-on-december-31",
-   "createdAt": "2026-11-17T01:02:44.416262Z",
-   "endDate": "2026-12-31T17:00:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/argentina-presidential-election-winner-TZ2EBlOUf_YE.png",
-   "volume": 908.08695,
-   "tags": [
-    "Politics",
-    "Argentina",
-    "Elections",
-    "Derivatives"
-   ],
-   "outcomes": [
-    [
-     "Javier Milei",
-     0.72
-    ],
-    [
-     "Axel Kicillof",
-     0.425
-    ],
-    [
-     "Other",
-     0.25
-    ]
-   ],
-   "nMarkets": 4
-  },
-  {
-   "id": "1405879",
-   "title": "Le Pen's French presidential odds hit __ by December 31?",
-   "slug": "le-pens-french-presidential-odds-hit-by-december-31",
-   "createdAt": "2026-11-17T00:59:10.94787Z",
-   "endDate": "2027-01-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/france-presidential-election-2027-U5QY3acvfubZ.png",
-   "volume": 9833.553601,
-   "tags": [
-    "World",
-    "France",
-    "Politics",
-    "Elections"
-   ],
-   "outcomes": [
-    [
-     "\u2193 45%",
-     0.445
-    ],
-    [
-     "\u2191 55%",
-     0.3
-    ],
-    [
-     "\u2191 60%",
-     0.205
-    ]
-   ],
-   "nMarkets": 4
-  },
-  {
-   "id": "1405874",
-   "title": "French presidential odds runner-up on December 31?",
-   "slug": "french-presidential-odds-runner-up-on-december-31",
-   "createdAt": "2026-11-17T00:59:04.516888Z",
-   "endDate": "2026-12-31T17:00:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/france-presidential-election-2027-U5QY3acvfubZ.png",
-   "volume": 4617.599848,
-   "tags": [
-    "World",
-    "France",
-    "Politics",
-    "Elections"
-   ],
-   "outcomes": [
-    [
-     "Jean-Luc M\u00e9lenchon",
-     0.345
-    ],
-    [
-     "David Lisnard",
-     0.305
-    ],
-    [
-     "\u00c9douard Philippe",
-     0.13
-    ]
-   ],
-   "nMarkets": 6
-  },
-  {
-   "id": "1405873",
-   "title": "French presidential odds leader on December 31?",
-   "slug": "french-presidential-odds-leader-on-december-31",
-   "createdAt": "2026-11-17T00:58:53.187754Z",
-   "endDate": "2026-12-31T17:00:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/france-presidential-election-2027-U5QY3acvfubZ.png",
-   "volume": 14032.475171,
-   "tags": [
-    "World",
-    "France",
-    "Politics",
-    "Elections"
-   ],
-   "outcomes": [
-    [
-     "Marine Le Pen",
-     0.935
-    ],
-    [
-     "David Lisnard",
-     0.0395
-    ],
-    [
-     "Christine Lagarde",
-     0.013
-    ]
-   ],
-   "nMarkets": 6
-  },
-  {
-   "id": "1405699",
-   "title": "What will Trump say during his trilateral meeting with Xi and Putin?",
-   "slug": "what-will-trump-say-during-his-trilateral-meeting-with-xi-and-putin",
-   "createdAt": "2026-11-17T00:17:51.992885Z",
-   "endDate": "2026-11-19T23:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/what-will-trump-say-during-the-healthcare-affordability-event-CoH7IgwluLe8.jpg",
-   "volume": 17480.479423,
-   "tags": [
-    "APEC",
-    "China",
-    "Trump",
-    "Russia"
-   ],
-   "outcomes": [
-    [
-     "Iran",
-     0.625
-    ],
-    [
-     "Nuclear / Nuke",
-     0.605
-    ],
-    [
-     "Ukraine",
-     0.475
-    ]
-   ],
-   "nMarkets": 12
-  },
-  {
-   "id": "1405659",
-   "title": "What will Trump say in the Philippines?",
-   "slug": "what-will-trump-say-in-the-philippines",
-   "createdAt": "2026-11-17T00:09:53.751625Z",
-   "endDate": "2026-12-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/what-will-trump-say-during-the-healthcare-affordability-event-CoH7IgwluLe8.jpg",
-   "volume": 1809.335012,
-   "tags": [
-    "Trump",
-    "Culture",
-    "Mentions",
-    "Politics"
-   ],
-   "outcomes": [
-    [
-     "China",
-     0.995
-    ],
-    [
-     "SI / Superintelligence",
-     0.994
-    ],
-    [
-     "Duterte",
-     0.495
-    ]
-   ],
-   "nMarkets": 6
   }
  ]
 }

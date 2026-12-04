@@ -1,6 +1,398 @@
 {
- "generatedAt": "2026-12-01T22:04:37.585426+00:00",
+ "generatedAt": "2026-12-04T04:53:59.956555+00:00",
  "questions": [
+  {
+   "id": "1503991",
+   "title": "Howard Lutnick pleads the Fifth at Senate Banking hearing?",
+   "slug": "howard-lutnick-pleads-the-fifth-in-public-senate-banking-hearing",
+   "createdAt": "2026-12-04T02:26:54.770246Z",
+   "endDate": "2027-01-18T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/howard-lutnick-out-as-secretary-of-commerce-by-march-31-cRpf0x7C77h-.jpg",
+   "volume": 140.18,
+   "tags": [
+    "Congress",
+    "Politics",
+    "Howard Lutnick"
+   ],
+   "outcomes": [
+    [
+     "No",
+     0.51
+    ],
+    [
+     "Yes",
+     0.49
+    ]
+   ],
+   "nMarkets": 1
+  },
+  {
+   "id": "1503793",
+   "title": "OpenAI's Broadcom chip serves a public model before 2028?",
+   "slug": "openais-broadcom-chip-serves-a-public-model-before-2028",
+   "createdAt": "2026-12-04T01:09:59.526626Z",
+   "endDate": "2028-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/openai-ipo-closing-market-cap-RiLs850YpL5k.png",
+   "volume": 209.636364,
+   "tags": [
+    "AI",
+    "OpenAI",
+    "Tech",
+    "chatgpt"
+   ],
+   "outcomes": [
+    [
+     "No",
+     0.535
+    ],
+    [
+     "Yes",
+     0.465
+    ]
+   ],
+   "nMarkets": 1
+  },
+  {
+   "id": "1503792",
+   "title": "Anthropic announces its own chip before 2028?",
+   "slug": "anthropic-announces-its-own-chip-before-2028",
+   "createdAt": "2026-12-04T01:09:24.091308Z",
+   "endDate": "2028-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/anthropic-acquired-in-2025-kX0mpsBdqxEL.png",
+   "volume": 0.0,
+   "tags": [
+    "AI",
+    "Anthropic",
+    "Tech",
+    "Big Tech"
+   ],
+   "outcomes": [
+    [
+     "Yes",
+     0.5
+    ],
+    [
+     "No",
+     0.5
+    ]
+   ],
+   "nMarkets": 1
+  },
+  {
+   "id": "1503791",
+   "title": "Etched deal with a major AI lab announced before 2028?",
+   "slug": "etched-deal-with-a-major-ai-lab-announced-before-2028",
+   "createdAt": "2026-12-04T01:08:32.69283Z",
+   "endDate": "2028-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/etched-names-a-second-customer-by-march-31-2027-Mv7k2mb4eab_.jpg",
+   "volume": 90.0,
+   "tags": [
+    "AI",
+    "Tech",
+    "Compute",
+    "Privates"
+   ],
+   "outcomes": [
+    [
+     "No",
+     0.505
+    ],
+    [
+     "Yes",
+     0.495
+    ]
+   ],
+   "nMarkets": 1
+  },
+  {
+   "id": "1503747",
+   "title": "Virginia enacts data center moratorium before 2028?",
+   "slug": "virginia-enacts-data-center-moratorium-before-2028",
+   "createdAt": "2026-12-04T00:56:14.055238Z",
+   "endDate": "2028-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/virginia-enacts-data-center-moratorium-before-2028-iHwMdu5gWZxY.jpg",
+   "volume": 0.0,
+   "tags": [
+    "AI",
+    "Tech",
+    "states",
+    "Compute"
+   ],
+   "outcomes": [
+    [
+     "No",
+     0.855
+    ],
+    [
+     "Yes",
+     0.145
+    ]
+   ],
+   "nMarkets": 1
+  },
+  {
+   "id": "1503746",
+   "title": "Which Chinese AI companies added to the Entity List before 2028?",
+   "slug": "which-chinese-ai-companies-added-to-the-entity-list-before-2028",
+   "createdAt": "2026-12-04T00:56:04.584248Z",
+   "endDate": "2028-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/event-update-HWIdnn5lAJFY.png",
+   "volume": 635.9300000000001,
+   "tags": [
+    "AI",
+    "Tech",
+    "China",
+    "Politics"
+   ],
+   "outcomes": [
+    [
+     "DeepSeek",
+     0.41
+    ],
+    [
+     "Alibaba",
+     0.365
+    ],
+    [
+     "Moonshot AI",
+     0.35
+    ]
+   ],
+   "nMarkets": 4
+  },
+  {
+   "id": "1503682",
+   "title": "Total commitments for the TownSquare public sale on Legion",
+   "slug": "total-commitments-for-the-townsquare-public-sale-on-legion",
+   "createdAt": "2026-12-04T00:35:08.88779Z",
+   "endDate": "2026-12-15T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-townsquare-launch-a-token-by-20260720193329907-N8cJUJa9ACCq.jpg",
+   "volume": 290.4025,
+   "tags": [
+    "Crypto",
+    "TownSquare",
+    "Public Sales"
+   ],
+   "outcomes": [
+    [
+     "$1M",
+     0.74
+    ],
+    [
+     "$2M",
+     0.475
+    ],
+    [
+     "$3M",
+     0.475
+    ]
+   ],
+   "nMarkets": 5
+  },
+  {
+   "id": "1502569",
+   "title": "Who will attend The Game Awards 2026?",
+   "slug": "who-will-attend-the-game-awards-2026",
+   "createdAt": "2026-12-03T20:58:35.589668Z",
+   "endDate": "2026-12-11T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/the-game-awards-game-of-the-year-20260804145650-Z-b3ZJ_plQEt.jpg",
+   "volume": 811.26,
+   "tags": [
+    "Games",
+    "Awards",
+    "Culture",
+    "Celebrities"
+   ],
+   "outcomes": [
+    [
+     "Linkin Park",
+     0.5
+    ],
+    [
+     "Snoop Dogg",
+     0.5
+    ],
+    [
+     "Twenty One Pilots",
+     0.47
+    ]
+   ],
+   "nMarkets": 10
+  },
+  {
+   "id": "1502556",
+   "title": "Which companies will deploy post-quantum signatures before 2028?",
+   "slug": "which-companies-will-deploy-post-quantum-signatures-before-2028",
+   "createdAt": "2026-12-03T20:54:05.671491Z",
+   "endDate": "2028-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-rsa-2048-be-factored-by-aF8iWGax7or_.png",
+   "volume": 283.938408,
+   "tags": [
+    "AI",
+    "Tech",
+    "Big Tech",
+    "Cryptography"
+   ],
+   "outcomes": [
+    [
+     "Cloudflare",
+     0.675
+    ],
+    [
+     "Alphabet",
+     0.585
+    ],
+    [
+     "Signal",
+     0.535
+    ]
+   ],
+   "nMarkets": 14
+  },
+  {
+   "id": "1502449",
+   "title": "2027 PDC World Darts Championship Winner",
+   "slug": "pdc-world-darts-championship-winner-2027",
+   "createdAt": "2026-12-03T20:25:53.218213Z",
+   "endDate": "2027-01-04T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/world-dart-championship-D8fgmXXrYsFV.png",
+   "volume": 1698.92,
+   "tags": [
+    "Darts",
+    "Sports"
+   ],
+   "outcomes": [
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Luke Littler",
+     0.395
+    ],
+    [
+     "Luke Humphries",
+     0.21
+    ]
+   ],
+   "nMarkets": 125
+  },
+  {
+   "id": "1502439",
+   "title": "Will Manchester United be in the Premier League relegation zone on December 31, 2026?",
+   "slug": "will-manchester-united-be-in-the-premier-league-relegation-zone-on-december-31-2026",
+   "createdAt": "2026-12-03T20:20:31.51104Z",
+   "endDate": "2027-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/Manchester%20United%20FC-05ec8891f0.png",
+   "volume": 512.7047180000001,
+   "tags": [
+    "EPL",
+    "Soccer",
+    "Sports",
+    "man united"
+   ],
+   "outcomes": [
+    [
+     "No",
+     0.56
+    ],
+    [
+     "Yes",
+     0.44
+    ]
+   ],
+   "nMarkets": 1
+  },
+  {
+   "id": "1502387",
+   "title": "HQC broken by...?",
+   "slug": "hqc-broken-by",
+   "createdAt": "2026-12-03T20:02:24.917048Z",
+   "endDate": "2029-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/hqc-broken-by-730582b301.png",
+   "volume": 0.0,
+   "tags": [
+    "AI",
+    "Tech",
+    "Science",
+    "Encryption"
+   ],
+   "outcomes": [
+    [
+     "June 30, 2027",
+     0.505
+    ],
+    [
+     "December 31, 2028",
+     0.505
+    ],
+    [
+     "December 31, 2027",
+     0.5
+    ]
+   ],
+   "nMarkets": 3
+  },
+  {
+   "id": "1502386",
+   "title": "ML-KEM broken by...?",
+   "slug": "ml-kem-broken-by",
+   "createdAt": "2026-12-03T20:02:20.631838Z",
+   "endDate": "2029-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/ml-kem-broken-by-215a90d63c.png",
+   "volume": 0.0,
+   "tags": [
+    "AI",
+    "Tech",
+    "Science",
+    "Encryption"
+   ],
+   "outcomes": [
+    [
+     "December 31, 2027",
+     0.5
+    ],
+    [
+     "December 31, 2028",
+     0.5
+    ],
+    [
+     "June 30, 2027",
+     0.495
+    ]
+   ],
+   "nMarkets": 3
+  },
+  {
+   "id": "1502385",
+   "title": "ChaCha20 broken by...?",
+   "slug": "chacha20-broken-by",
+   "createdAt": "2026-12-03T20:02:13.579116Z",
+   "endDate": "2029-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/chacha20-broken-by-8d6d2982ea.png",
+   "volume": 0.0,
+   "tags": [
+    "AI",
+    "Tech",
+    "Science",
+    "Encryption"
+   ],
+   "outcomes": [
+    [
+     "June 30, 2027",
+     0.515
+    ],
+    [
+     "December 31, 2027",
+     0.505
+    ],
+    [
+     "December 31, 2028",
+     0.5
+    ]
+   ],
+   "nMarkets": 3
+  },
   {
    "id": "1491968",
    "title": "Which ministries will Vox hold in the next Spanish government?",
@@ -2156,667 +2548,6 @@
     ]
    ],
    "nMarkets": 11
-  },
-  {
-   "id": "1427792",
-   "title": "DOJ criminally charges AMD by...?",
-   "slug": "doj-criminally-charges-amd-by",
-   "createdAt": "2026-11-19T23:08:15.991924Z",
-   "endDate": "2027-04-01T03:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/amd-quarterly-earnings-nongaap-eps-05-05-2026-1pt28-khSt6ULzzI6W.png",
-   "volume": 1490.335594,
-   "tags": [
-    "AI",
-    "AMD",
-    "Tech",
-    "China"
-   ],
-   "outcomes": [
-    [
-     "March 31, 2027",
-     0.41
-    ],
-    [
-     "December 31, 2026",
-     0.0475
-    ]
-   ],
-   "nMarkets": 2
-  },
-  {
-   "id": "1427791",
-   "title": "Lisa Su publicly testifies before Congress by...?",
-   "slug": "lisa-su-publicly-testifies-before-congress-byptptpt",
-   "createdAt": "2026-11-19T23:07:36.600268Z",
-   "endDate": "2027-07-01T03:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/lisa-su-amd-lisa-su-f9e5dd0c56.jpg",
-   "volume": 57.58353699999999,
-   "tags": [
-    "AI",
-    "AMD",
-    "Tech",
-    "hearing"
-   ],
-   "outcomes": [
-    [
-     "June 30, 2027",
-     0.35
-    ],
-    [
-     "March 31, 2027",
-     0.3
-    ],
-    [
-     "December 31, 2026",
-     0.13
-    ]
-   ],
-   "nMarkets": 3
-  },
-  {
-   "id": "1427765",
-   "title": "AMD hit with a BIS export-control penalty by...?",
-   "slug": "amd-hit-with-a-bis-export-control-penalty-by",
-   "createdAt": "2026-11-19T23:05:53.374142Z",
-   "endDate": "2027-04-01T03:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/amd-quarterly-earnings-nongaap-eps-05-05-2026-1pt28-khSt6ULzzI6W.png",
-   "volume": 691.7834270000001,
-   "tags": [
-    "AI",
-    "AMD",
-    "Tech",
-    "China"
-   ],
-   "outcomes": [
-    [
-     "March 31, 2027",
-     0.49
-    ],
-    [
-     "December 31, 2026",
-     0.095
-    ]
-   ],
-   "nMarkets": 2
-  },
-  {
-   "id": "1427435",
-   "title": "Anthropic: Above IPO Price at End of First Month?",
-   "slug": "anthropic-ipo-above-ipo-price-at-end-of-first-month",
-   "createdAt": "2026-11-19T21:53:58.66673Z",
-   "endDate": "2026-12-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/anthropic-ipo-closing-market-cap-jdfele1g0krx.png",
-   "volume": 13.7027,
-   "tags": [
-    "AI",
-    "IPO",
-    "IPOs",
-    "Dario"
-   ],
-   "outcomes": [
-    [
-     "Up",
-     0.76
-    ],
-    [
-     "Down",
-     0.24
-    ]
-   ],
-   "nMarkets": 1
-  },
-  {
-   "id": "1427103",
-   "title": "Which blocs will support the next Israeli government?",
-   "slug": "which-blocs-will-support-the-next-israeli-government",
-   "createdAt": "2026-11-19T20:52:10.112154Z",
-   "endDate": "2028-01-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/flag+israel.png",
-   "volume": 3854.432163,
-   "tags": [
-    "World",
-    "Israel",
-    "Politics",
-    "Elections"
-   ],
-   "outcomes": [
-    [
-     "No government formed",
-     0.43
-    ],
-    [
-     "Unity government",
-     0.145
-    ],
-    [
-     "Change bloc + Haredim",
-     0.1355
-    ]
-   ],
-   "nMarkets": 6
-  },
-  {
-   "id": "1427073",
-   "title": "Canada's Choice 2027 Winner",
-   "slug": "canadas-choice-2027-winner",
-   "createdAt": "2026-11-19T20:46:32.995629Z",
-   "endDate": "2026-12-06T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/canadas-choice-2027-event-435cd99a42.jpg",
-   "volume": 123.5641,
-   "tags": [
-    "Music",
-    "Canada",
-    "Culture",
-    "Eurovision"
-   ],
-   "outcomes": [
-    [
-     "Artist A",
-     0.5
-    ],
-    [
-     "Artist B",
-     0.5
-    ],
-    [
-     "Artist C",
-     0.5
-    ]
-   ],
-   "nMarkets": 66
-  },
-  {
-   "id": "1427067",
-   "title": "Lisa Su announced resignation or removal by...?",
-   "slug": "lisa-su-announced-resignation-or-removal-by",
-   "createdAt": "2026-11-19T20:46:17.789636Z",
-   "endDate": "2028-01-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/lisa-su-amd-lisa-su-f9e5dd0c56.jpg",
-   "volume": 1621.231539,
-   "tags": [
-    "AMD",
-    "ceo",
-    "Tech",
-    "resign"
-   ],
-   "outcomes": [
-    [
-     "December 31, 2027",
-     0.15
-    ],
-    [
-     "March 31, 2027",
-     0.031
-    ],
-    [
-     "December 31, 2026",
-     0.025
-    ]
-   ],
-   "nMarkets": 3
-  },
-  {
-   "id": "1427030",
-   "title": "Critics Choice Awards 2027: Best Director Winner",
-   "slug": "critics-choice-awards-2027-best-director-winner",
-   "createdAt": "2026-11-19T20:40:03.457421Z",
-   "endDate": "2027-01-04T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/critics-choice-2027-578cd88e78.jpg",
-   "volume": 1892.004172,
-   "tags": [
-    "Awards",
-    "Movies",
-    "Culture",
-    "Critics' Choice"
-   ],
-   "outcomes": [
-    [
-     "Christopher Nolan",
-     0.8
-    ],
-    [
-     "Director A",
-     0.5
-    ],
-    [
-     "Director B",
-     0.5
-    ]
-   ],
-   "nMarkets": 100
-  },
-  {
-   "id": "1427012",
-   "title": "Sanremo 2027 Participants",
-   "slug": "sanremo-2027-participants",
-   "createdAt": "2026-11-19T20:36:20.587915Z",
-   "endDate": "2026-12-12T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/sanremo-2027-event-4e7d215a27.jpg",
-   "volume": 4064.960025,
-   "tags": [
-    "Italy",
-    "Music",
-    "Culture",
-    "sanremo"
-   ],
-   "outcomes": [
-    [
-     "Irama",
-     0.705
-    ],
-    [
-     "Angelina Mango",
-     0.62
-    ],
-    [
-     "Annalisa",
-     0.55
-    ]
-   ],
-   "nMarkets": 9
-  },
-  {
-   "id": "1426958",
-   "title": "When will Anthropic be added to the Nasdaq-100?",
-   "slug": "when-will-anthropic-be-added-to-the-nasdaq-100",
-   "createdAt": "2026-11-19T20:22:55.033049Z",
-   "endDate": "2027-01-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/anthropic-ipo-closing-market-cap-jdfele1g0krx.png",
-   "volume": 694.808433,
-   "tags": [
-    "AI",
-    "IPO",
-    "IPOs",
-    "Dario"
-   ],
-   "outcomes": [
-    [
-     "December 31, 2026",
-     0.935
-    ],
-    [
-     "December 18, 2026",
-     0.185
-    ],
-    [
-     "December 11, 2026",
-     0.0895
-    ]
-   ],
-   "nMarkets": 3
-  },
-  {
-   "id": "1426930",
-   "title": "Who will join NVIDIA's national security committee?",
-   "slug": "who-will-join-nvidias-national-security-committee",
-   "createdAt": "2026-11-19T20:19:10.582666Z",
-   "endDate": "2027-04-01T03:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/what-will-nvidia-say-during-their-next-earnings-call-k6nfBYU1idBr.jpg",
-   "volume": 6379.6908300000005,
-   "tags": [
-    "Tech",
-    "NVIDIA",
-    "Business",
-    "Politics"
-   ],
-   "outcomes": [
-    [
-     "Condoleezza Rice",
-     0.42
-    ],
-    [
-     "John Aquilino",
-     0.215
-    ],
-    [
-     "Matt Pottinger",
-     0.205
-    ]
-   ],
-   "nMarkets": 8
-  },
-  {
-   "id": "1421387",
-   "title": "LA-05 House Runoff Margin of Victory",
-   "slug": "la-05-house-runoff-margin-of-victory-2026",
-   "createdAt": "2026-11-19T02:32:14.207927Z",
-   "endDate": "2026-12-13T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/state_flags/LA.png",
-   "volume": 263.0309,
-   "tags": [
-    "Midterms",
-    "Politics",
-    "Elections",
-    "Midterm MOV"
-   ],
-   "outcomes": [
-    [
-     "Other",
-     0.5
-    ],
-    [
-     "Firment (R) 8-12%",
-     0.33
-    ],
-    [
-     "Firment (R) 0-4%",
-     0.31
-    ]
-   ],
-   "nMarkets": 11
-  },
-  {
-   "id": "1421386",
-   "title": "LA-06 House Runoff Margin of Victory",
-   "slug": "la-06-house-runoff-margin-of-victory-2026",
-   "createdAt": "2026-11-19T02:32:02.212631Z",
-   "endDate": "2026-12-13T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/state_flags/LA.png",
-   "volume": 417.422132,
-   "tags": [
-    "Midterms",
-    "Politics",
-    "Elections",
-    "Midterm MOV"
-   ],
-   "outcomes": [
-    [
-     "Other",
-     0.5
-    ],
-    [
-     "Miguez (R) 8-12%",
-     0.33
-    ],
-    [
-     "Miguez (R) 20-24%",
-     0.32
-    ]
-   ],
-   "nMarkets": 11
-  },
-  {
-   "id": "1421361",
-   "title": "China Chip Manufacturing Export Restrictions (MATCH ACT) become law by...?",
-   "slug": "china-chip-manufacturing-export-restrictions-match-act-become-law-byptptpt",
-   "createdAt": "2026-11-19T02:28:35.547741Z",
-   "endDate": "2028-01-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/did-deepseek-use-banned-nvidia-chips-9IUnqSZQ1gar.jpg",
-   "volume": 39.268767,
-   "tags": [
-    "AI",
-    "Tech",
-    "China",
-    "us law"
-   ],
-   "outcomes": [
-    [
-     "December 31, 2027",
-     0.48
-    ],
-    [
-     "June 30, 2027",
-     0.23
-    ]
-   ],
-   "nMarkets": 2
-  },
-  {
-   "id": "1413774",
-   "title": "Jensen Huang named NVIDIA CEO & Nvidia above $4T end of 2026?",
-   "slug": "jensen-huang-named-nvidia-ceo-and-nvidia-market-cap-above-4t-end-of-2026",
-   "createdAt": "2026-11-18T02:58:11.365527Z",
-   "endDate": "2027-01-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-jensen-huang-be-richest-person-on-december-31-iU8eWlv0KU_b.jpg",
-   "volume": 1683.8335169999998,
-   "tags": [
-    "ceo",
-    "Tech",
-    "NVIDIA",
-    "Finance"
-   ],
-   "outcomes": [
-    [
-     "Not named CEO; Over $4T",
-     0.475
-    ],
-    [
-     "Not named CEO; Under $4T",
-     0.46
-    ],
-    [
-     "Named CEO; Under $4T",
-     0.05
-    ]
-   ],
-   "nMarkets": 4
-  },
-  {
-   "id": "1413765",
-   "title": "Spain Combo: Election Winner and Next Prime Minister",
-   "slug": "spain-combo-election-winner-and-next-prime-minister",
-   "createdAt": "2026-11-18T02:56:04.09243Z",
-   "endDate": "2028-04-01T03:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/spainflagcrestcentre-241f86d478.jpg",
-   "volume": 2824.45578,
-   "tags": [
-    "Spain",
-    "Politics",
-    "Elections",
-    "Spain Elections"
-   ],
-   "outcomes": [
-    [
-     "PP winner, Feij\u00f3o PM",
-     0.715
-    ],
-    [
-     "Other",
-     0.5
-    ],
-    [
-     "PSOE winner, Feij\u00f3o PM",
-     0.18
-    ]
-   ],
-   "nMarkets": 5
-  },
-  {
-   "id": "1413751",
-   "title": "Who will receive the first mandate to form Spain's next government?",
-   "slug": "who-will-receive-the-first-mandate-to-form-spains-next-government",
-   "createdAt": "2026-11-18T02:51:39.166234Z",
-   "endDate": "2026-11-30T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/spainflagcrestcentre-241f86d478.jpg",
-   "volume": 9325.733727,
-   "tags": [
-    "Spain",
-    "World",
-    "Europe",
-    "Politics"
-   ],
-   "outcomes": [
-    [
-     "Alberto N\u00fa\u00f1ez Feij\u00f3o",
-     0.845
-    ],
-    [
-     "Other",
-     0.5
-    ],
-    [
-     "Person 1",
-     0.5
-    ]
-   ],
-   "nMarkets": 101
-  },
-  {
-   "id": "1413728",
-   "title": "Will Israel have an Alternate Prime Minister by February 28, 2027?",
-   "slug": "will-israel-have-an-alternate-prime-minister-by-february-28-2027",
-   "createdAt": "2026-11-18T02:49:10.371638Z",
-   "endDate": "2027-03-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/flag+israel.png",
-   "volume": 3.24718,
-   "tags": [
-    "World",
-    "Israel",
-    "Politics",
-    "Elections"
-   ],
-   "outcomes": [
-    [
-     "No",
-     0.61
-    ],
-    [
-     "Yes",
-     0.39
-    ]
-   ],
-   "nMarkets": 1
-  },
-  {
-   "id": "1413727",
-   "title": "Will anyone flip Le Pen's French presidential odds before the first round?",
-   "slug": "will-anyone-flip-le-pens-french-presidential-odds-before-the-first-round",
-   "createdAt": "2026-11-18T02:47:38.316201Z",
-   "endDate": "2027-04-18T03:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/france-presidential-election-2027-U5QY3acvfubZ.png",
-   "volume": 530.6747700000001,
-   "tags": [
-    "France",
-    "Politics",
-    "Elections",
-    "Derivatives"
-   ],
-   "outcomes": [
-    [
-     "No",
-     0.83
-    ],
-    [
-     "Yes",
-     0.17
-    ]
-   ],
-   "nMarkets": 1
-  },
-  {
-   "id": "1413267",
-   "title": "Kai Cenat finishes GTA VI marathon by...?",
-   "slug": "kai-cenat-finishes-gta-vi-marathon-by",
-   "createdAt": "2026-11-18T01:02:18.268128Z",
-   "endDate": "2026-12-02T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-kai-cenat-hit-1-million-twitch-subscribers-by-september-15th-UXPuOA5d-0WR.jpg",
-   "volume": 32022.735659,
-   "tags": [
-    "GTA",
-    "Kai",
-    "gaming",
-    "Culture"
-   ],
-   "outcomes": [
-    [
-     "December 1",
-     0.865
-    ],
-    [
-     "November 28",
-     0.74
-    ],
-    [
-     "November 26",
-     0.515
-    ]
-   ],
-   "nMarkets": 5
-  },
-  {
-   "id": "1412957",
-   "title": "Which cities will get more snow than average this winter?",
-   "slug": "which-cities-will-get-more-snow-than-average-this-winter-2026-2027",
-   "createdAt": "2026-11-18T00:03:38.269241Z",
-   "endDate": "2027-04-30T12:00:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/which-cities-will-have-a-white-christmas-0-QoxIx_skp0.jpg",
-   "volume": 3420.5119710000004,
-   "tags": [
-    "SNOW",
-    "Weather",
-    "snowfall",
-    "Snow Storm"
-   ],
-   "outcomes": [
-    [
-     "Salt Lake City",
-     0.33
-    ],
-    [
-     "Philadelphia",
-     0.315
-    ],
-    [
-     "New York City",
-     0.3
-    ]
-   ],
-   "nMarkets": 5
-  },
-  {
-   "id": "1412821",
-   "title": "Arctic sea ice max in winter 2026-2027?",
-   "slug": "arctic-sea-ice-max-in-winter-2026-2027",
-   "createdAt": "2026-11-17T23:36:45.188193Z",
-   "endDate": "2027-04-02T03:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/max-arctic-sea-ice-extent-this-winter-F26olrf7CGaV.jpg",
-   "volume": 1.12359,
-   "tags": [
-    "Weather",
-    "climate",
-    "Climate Change"
-   ],
-   "outcomes": [
-    [
-     "14.2m-14.5m",
-     0.43
-    ],
-    [
-     "14.5m-14.8m",
-     0.31
-    ],
-    [
-     "Less than 14.2m",
-     0.26
-    ]
-   ],
-   "nMarkets": 4
-  },
-  {
-   "id": "1412730",
-   "title": "Take-Two (TTWO) Up or Down on Nov 19 (GTA VI launch)?",
-   "slug": "ttwo-up-or-down-on-november-19-2026",
-   "createdAt": "2026-11-17T23:15:59.640012Z",
-   "endDate": "2026-11-19T21:00:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-take-two-q4-net-bookings-be-above-0FJJPaKbY9Rw.png",
-   "volume": 145.18678699999998,
-   "tags": [
-    "Daily",
-    "GTA VI",
-    "Stocks",
-    "Finance"
-   ],
-   "outcomes": [
-    [
-     "Up",
-     0.615
-    ],
-    [
-     "Down",
-     0.385
-    ]
-   ],
-   "nMarkets": 1
   }
  ]
 }

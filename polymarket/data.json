@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T04:53:59.956555+00:00",
+ "generatedAt": "2026-12-05T12:47:46.954617+00:00",
  "questions": [
   {
    "id": "1503991",
@@ -2434,117 +2434,6 @@
     [
      "Lambda",
      0.505
-    ]
-   ],
-   "nMarkets": 11
-  },
-  {
-   "id": "1434648",
-   "title": "Apple releases autonomous AI agent by...?",
-   "slug": "apple-releases-autonomous-ai-agent-byptptpt",
-   "createdAt": "2026-11-21T01:11:43.240111Z",
-   "endDate": "2028-04-01T03:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-apple-release-a-new-product-line-before-2027-x5RqV4dgwX2i.jpg",
-   "volume": 0.0,
-   "tags": [
-    "AI",
-    "Tech",
-    "Apple",
-    "Big Tech"
-   ],
-   "outcomes": [
-    [
-     "March 31, 2028",
-     0.6
-    ],
-    [
-     "December 31, 2027",
-     0.505
-    ]
-   ],
-   "nMarkets": 2
-  },
-  {
-   "id": "1434585",
-   "title": "Will a turkey audibly gobble during the Thanksgiving Turkey Pardon?",
-   "slug": "will-a-turkey-audibly-gobble-during-the-thanksgiving-turkey-pardon-on-november-24",
-   "createdAt": "2026-11-21T00:53:25.965582Z",
-   "endDate": "2026-11-25T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-a-turkey-audibly-gobble-during-the-thanksgiving-turkey-pardon-on-tuesday-G7nyAW4SvG3E.jpg",
-   "volume": 169.75065600000002,
-   "tags": [
-    "Trump",
-    "Politics",
-    "Thanksgiving"
-   ],
-   "outcomes": [
-    [
-     "Yes",
-     0.875
-    ],
-    [
-     "No",
-     0.125
-    ]
-   ],
-   "nMarkets": 1
-  },
-  {
-   "id": "1434557",
-   "title": "What will the 2026 National Thanksgiving Turkeys be named?",
-   "slug": "what-will-the-2026-national-thanksgiving-turkeys-be-named",
-   "createdAt": "2026-11-21T00:49:28.53789Z",
-   "endDate": "2026-11-25T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-a-turkey-audibly-gobble-during-the-thanksgiving-turkey-pardon-on-tuesday-G7nyAW4SvG3E.jpg",
-   "volume": 1621.844828,
-   "tags": [
-    "Trump",
-    "Culture",
-    "White House",
-    "Thanksgiving"
-   ],
-   "outcomes": [
-    [
-     "Other",
-     0.5
-    ],
-    [
-     "Freedom and Feathers",
-     0.38
-    ],
-    [
-     "Commander and Chief",
-     0.36
-    ]
-   ],
-   "nMarkets": 4
-  },
-  {
-   "id": "1434437",
-   "title": "What will Trump or Melania say during the Thanksgiving Turkey Pardon?",
-   "slug": "what-will-trump-or-melania-say-during-the-thanksgiving-turkey-pardon-on-november-24",
-   "createdAt": "2026-11-21T00:04:11.075026Z",
-   "endDate": "2026-11-24T23:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/what-will-trump-say-at-the-thanksgiving-turkey-pardon-on-tuesday-ZdsN1i66dFT-.jpg",
-   "volume": 8638.636019,
-   "tags": [
-    "Trump",
-    "Culture",
-    "Mentions",
-    "Politics"
-   ],
-   "outcomes": [
-    [
-     "West Virginia",
-     0.885
-    ],
-    [
-     "Joe / Biden",
-     0.725
-    ],
-    [
-     "Ballroom",
-     0.685
     ]
    ],
    "nMarkets": 11

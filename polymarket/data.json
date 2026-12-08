@@ -1,6 +1,644 @@
 {
- "generatedAt": "2026-12-07T14:27:15.193669+00:00",
+ "generatedAt": "2026-12-08T15:01:17.729676+00:00",
  "questions": [
+  {
+   "id": "1528783",
+   "title": "Netherlands Provincial Election Winner",
+   "slug": "netherlands-provincial-election-winner",
+   "createdAt": "2026-12-08T14:50:32.207772Z",
+   "endDate": "2027-03-18T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/netherlands-parliamentary-election-XbC9D5OKyQd4.jpg",
+   "volume": 0.0,
+   "tags": [
+    "World",
+    "dutch",
+    "Politics",
+    "Elections"
+   ],
+   "outcomes": [
+    [
+     "PRO",
+     0.505
+    ],
+    [
+     "VVD",
+     0.5
+    ],
+    [
+     "D66",
+     0.5
+    ]
+   ],
+   "nMarkets": 16
+  },
+  {
+   "id": "1526018",
+   "title": "Mike Waltz out as Press Secretary by...?",
+   "slug": "mike-waltz-announced-resignation-or-removal-as-press-secretary-by",
+   "createdAt": "2026-12-08T01:06:44.93416Z",
+   "endDate": "2028-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/mike-waltz-out-of-trump-administration-before-may-jpj6ma06ab3x.png",
+   "volume": 4486.12531,
+   "tags": [
+    "Trump",
+    "resign",
+    "Politics",
+    "Trump Presidency"
+   ],
+   "outcomes": [
+    [
+     "December 31, 2027",
+     0.295
+    ],
+    [
+     "September 30, 2027",
+     0.22
+    ],
+    [
+     "June 30, 2027",
+     0.145
+    ]
+   ],
+   "nMarkets": 4
+  },
+  {
+   "id": "1526009",
+   "title": "Ethereum quantum-resistant signature upgrade activated by...?",
+   "slug": "ethereum-quantum-resistant-signature-upgrade-activated-by",
+   "createdAt": "2026-12-08T01:04:26.816833Z",
+   "endDate": "2029-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/ETH+fullsize.jpg",
+   "volume": 20569.45809,
+   "tags": [
+    "Crypto",
+    "quantum",
+    "Ethereum",
+    "Earn 3.25%"
+   ],
+   "outcomes": [
+    [
+     "December 31, 2028",
+     0.765
+    ],
+    [
+     "December 31, 2027",
+     0.675
+    ]
+   ],
+   "nMarkets": 2
+  },
+  {
+   "id": "1526008",
+   "title": "Solana quantum-resistant signature upgrade activated by...?",
+   "slug": "solana-quantum-resistant-signature-upgrade-activated-by",
+   "createdAt": "2026-12-08T01:03:34.274828Z",
+   "endDate": "2029-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/SOL-logo.png",
+   "volume": 10283.293962,
+   "tags": [
+    "Crypto",
+    "Solana",
+    "quantum",
+    "Cryptography"
+   ],
+   "outcomes": [
+    [
+     "December 31, 2028",
+     0.615
+    ],
+    [
+     "December 31, 2027",
+     0.495
+    ]
+   ],
+   "nMarkets": 2
+  },
+  {
+   "id": "1525946",
+   "title": "Columbus Mayoral Election",
+   "slug": "2027-columbus-mayoral-election",
+   "createdAt": "2026-12-08T00:56:55.410259Z",
+   "endDate": "2027-11-03T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/usmayor-denver-2027-04-06-rPdBPOuhbIqj.png",
+   "volume": 952.823341,
+   "tags": [
+    "ohio",
+    "Politics",
+    "Elections",
+    "US Election"
+   ],
+   "outcomes": [
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Andrew Ginther",
+     0.495
+    ],
+    [
+     "Shannon Hardin",
+     0.35
+    ]
+   ],
+   "nMarkets": 5
+  },
+  {
+   "id": "1525945",
+   "title": "Colorado Springs Mayoral Election",
+   "slug": "2027-colorado-springs-mayoral-election",
+   "createdAt": "2026-12-08T00:56:51.680037Z",
+   "endDate": "2027-04-07T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/usmayor-denver-2027-04-06-7GjnrB8WuKes.png",
+   "volume": 51.11111,
+   "tags": [
+    "colorado",
+    "Politics",
+    "Elections",
+    "US Election"
+   ],
+   "outcomes": [
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "John Tiegen",
+     0.43
+    ],
+    [
+     "Yemi Mobolade",
+     0.415
+    ]
+   ],
+   "nMarkets": 6
+  },
+  {
+   "id": "1525944",
+   "title": "Anchorage Mayoral Election",
+   "slug": "2027-anchorage-mayoral-election",
+   "createdAt": "2026-12-08T00:56:47.208454Z",
+   "endDate": "2027-04-07T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/usmayor-denver-2027-04-06-ESwUF1Q0UdPW.png",
+   "volume": 61.10695,
+   "tags": [
+    "alaska",
+    "Politics",
+    "Elections",
+    "US Election"
+   ],
+   "outcomes": [
+    [
+     "Natasha von Imhof",
+     0.605
+    ],
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Suzanne LaFrance",
+     0.46
+    ]
+   ],
+   "nMarkets": 3
+  },
+  {
+   "id": "1525943",
+   "title": "Houston Mayoral Election",
+   "slug": "2027-houston-mayoral-election",
+   "createdAt": "2026-12-08T00:56:42.556171Z",
+   "endDate": "2027-11-03T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/usmayor-denver-2027-04-06-R98turkH7JXr.png",
+   "volume": 85.03999999999999,
+   "tags": [
+    "texas",
+    "Politics",
+    "Elections",
+    "US Election"
+   ],
+   "outcomes": [
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Neeloy Azad",
+     0.345
+    ],
+    [
+     "John Whitmire",
+     0.335
+    ]
+   ],
+   "nMarkets": 4
+  },
+  {
+   "id": "1525934",
+   "title": "Nashville Mayoral Election",
+   "slug": "2027-nashville-mayoral-election",
+   "createdAt": "2026-12-08T00:54:08.731362Z",
+   "endDate": "2027-08-06T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/usmayor-denver-2027-04-06-rYiE0bf23z8c.png",
+   "volume": 80.04,
+   "tags": [
+    "Politics",
+    "Elections",
+    "tennessee",
+    "US Election"
+   ],
+   "outcomes": [
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Matt Wiltshire",
+     0.395
+    ],
+    [
+     "John Ray Clemmons",
+     0.38
+    ]
+   ],
+   "nMarkets": 7
+  },
+  {
+   "id": "1525932",
+   "title": "Orlando Mayoral Election",
+   "slug": "2027-orlando-mayoral-election",
+   "createdAt": "2026-12-08T00:54:05.980346Z",
+   "endDate": "2027-11-03T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/usmayor-denver-2027-04-06-wnzPzlTIg8qC.png",
+   "volume": 241.350412,
+   "tags": [
+    "Florida",
+    "Politics",
+    "Elections",
+    "US Election"
+   ],
+   "outcomes": [
+    [
+     "Tony Ortiz",
+     0.5
+    ],
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Anna Eskamani",
+     0.445
+    ]
+   ],
+   "nMarkets": 4
+  },
+  {
+   "id": "1525930",
+   "title": "Indianapolis Mayoral Election",
+   "slug": "2027-indianapolis-mayoral-election",
+   "createdAt": "2026-12-08T00:54:00.628885Z",
+   "endDate": "2027-11-03T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/usmayor-denver-2027-04-06-1S0_m2PmA8HR.png",
+   "volume": 40.0,
+   "tags": [
+    "Indiana",
+    "Politics",
+    "Elections",
+    "US Election"
+   ],
+   "outcomes": [
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Will Pritchard",
+     0.47
+    ],
+    [
+     "Vop Osili",
+     0.45
+    ]
+   ],
+   "nMarkets": 8
+  },
+  {
+   "id": "1525929",
+   "title": "Jacksonville Mayoral Election",
+   "slug": "2027-jacksonville-mayoral-election",
+   "createdAt": "2026-12-08T00:53:57.197804Z",
+   "endDate": "2027-03-10T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/usmayor-denver-2027-04-06-3IBSFRSF0bpy.png",
+   "volume": 4855.452575,
+   "tags": [
+    "Florida",
+    "Politics",
+    "Elections",
+    "US Election"
+   ],
+   "outcomes": [
+    [
+     "Donna Deegan",
+     0.655
+    ],
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Wyman Duggan",
+     0.12
+    ]
+   ],
+   "nMarkets": 14
+  },
+  {
+   "id": "1525909",
+   "title": "Philadelphia Mayoral Election",
+   "slug": "2027-philadelphia-mayoral-election",
+   "createdAt": "2026-12-08T00:46:46.001165Z",
+   "endDate": "2027-11-03T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/usmayor-denver-2027-04-06-DLEhc14WKmqj.png",
+   "volume": 2287.670483,
+   "tags": [
+    "Politics",
+    "Elections",
+    "US Election",
+    "pennsylvania"
+   ],
+   "outcomes": [
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Cherelle Parker",
+     0.38
+    ],
+    [
+     "Fareed Abdullah",
+     0.298
+    ]
+   ],
+   "nMarkets": 9
+  },
+  {
+   "id": "1525908",
+   "title": "Salt Lake City Mayoral Election",
+   "slug": "2027-salt-lake-city-mayoral-election",
+   "createdAt": "2026-12-08T00:46:40.646009Z",
+   "endDate": "2027-11-03T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/usmayor-denver-2027-04-06-THCquIz4E2L7.png",
+   "volume": 0.0,
+   "tags": [
+    "utah",
+    "Politics",
+    "Elections",
+    "US Election"
+   ],
+   "outcomes": [
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Derek Kitchen",
+     0.485
+    ],
+    [
+     "Luz Escamilla",
+     0.48
+    ]
+   ],
+   "nMarkets": 7
+  },
+  {
+   "id": "1525907",
+   "title": "Tampa Mayoral Election",
+   "slug": "2027-tampa-mayoral-election",
+   "createdAt": "2026-12-08T00:46:36.684473Z",
+   "endDate": "2027-03-03T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/usmayor-denver-2027-04-06-dnTbHz-eQwmf.png",
+   "volume": 6714.050423000001,
+   "tags": [
+    "Florida",
+    "Politics",
+    "Elections",
+    "US Election"
+   ],
+   "outcomes": [
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Bob Buckhorn",
+     0.43
+    ],
+    [
+     "Ryan Edwards",
+     0.3135
+    ]
+   ],
+   "nMarkets": 13
+  },
+  {
+   "id": "1525906",
+   "title": "Kansas City Mayoral Election",
+   "slug": "2027-kansas-city-mayoral-election",
+   "createdAt": "2026-12-08T00:46:33.177728Z",
+   "endDate": "2027-06-23T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/usmayor-denver-2027-04-06-6mKFojL9N9Ft.png",
+   "volume": 1.11111,
+   "tags": [
+    "Missouri",
+    "Politics",
+    "Elections",
+    "US Election"
+   ],
+   "outcomes": [
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Crispin Rea",
+     0.41
+    ],
+    [
+     "Kenda Tomes McClain",
+     0.405
+    ]
+   ],
+   "nMarkets": 6
+  },
+  {
+   "id": "1525905",
+   "title": "Denver Mayoral Election",
+   "slug": "2027-denver-mayoral-election",
+   "createdAt": "2026-12-08T00:46:11.167288Z",
+   "endDate": "2027-04-07T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/usmayor-denver-2027-04-06-5BWJRMQA8HJK.png",
+   "volume": 3352.012537,
+   "tags": [
+    "Denver",
+    "colorado",
+    "Politics",
+    "Elections"
+   ],
+   "outcomes": [
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Mike Johnston",
+     0.455
+    ],
+    [
+     "Xander Thomas",
+     0.31
+    ]
+   ],
+   "nMarkets": 11
+  },
+  {
+   "id": "1525827",
+   "title": "Rodrigo Duterte guilty of crimes against humanity by December 31, 2027?",
+   "slug": "icc-convicts-duterte-of-crimes-against-humanity-by-december-31-2027",
+   "createdAt": "2026-12-08T00:21:53.700799Z",
+   "endDate": "2028-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/rodrigo-duterte-guilty-at-the-icc-by-december-31-2027-999GCQGryFSK.jpg",
+   "volume": 3.127632,
+   "tags": [
+    "ICC",
+    "Judicial",
+    "Politics",
+    "Philippines"
+   ],
+   "outcomes": [
+    [
+     "No",
+     0.775
+    ],
+    [
+     "Yes",
+     0.225
+    ]
+   ],
+   "nMarkets": 1
+  },
+  {
+   "id": "1525818",
+   "title": "Scott Bessent publicly testifies before Congress by January 31?",
+   "slug": "scott-bessent-publicly-testifies-before-congress-by-january-31",
+   "createdAt": "2026-12-08T00:20:07.96704Z",
+   "endDate": "2027-02-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/what-will-scott-bessent-say-during-the-next-white-house-press-briefing-BsmrbUydXfKu.jpg",
+   "volume": 794.6781900000001,
+   "tags": [
+    "Congress",
+    "Politics",
+    "Scott Bessent"
+   ],
+   "outcomes": [
+    [
+     "No",
+     0.875
+    ],
+    [
+     "Yes",
+     0.125
+    ]
+   ],
+   "nMarkets": 1
+  },
+  {
+   "id": "1525817",
+   "title": "Marco Rubio publicly testifies before Congress by January 31?",
+   "slug": "marco-rubio-publicly-testifies-before-congress-by-january-31",
+   "createdAt": "2026-12-08T00:19:55.933781Z",
+   "endDate": "2027-02-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-marco-rubio-win-the-2028-us-presidential-election-snF_pVUw4Ymx.png",
+   "volume": 1412.066047,
+   "tags": [
+    "Congress",
+    "Politics",
+    "marco rubio"
+   ],
+   "outcomes": [
+    [
+     "No",
+     0.805
+    ],
+    [
+     "Yes",
+     0.195
+    ]
+   ],
+   "nMarkets": 1
+  },
+  {
+   "id": "1525812",
+   "title": "Next Secretary of Defense?",
+   "slug": "next-secretary-of-defense",
+   "createdAt": "2026-12-08T00:18:38.840192Z",
+   "endDate": "2028-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/pete-hegseth-out-as-secretary-of-defense-by-friday-RWimpJbOlkbf.jpg",
+   "volume": 531.397729,
+   "tags": [
+    "Trump",
+    "Politics",
+    "Pete Hegseth",
+    "Trump Cabinet"
+   ],
+   "outcomes": [
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Dan Sullivan",
+     0.34
+    ],
+    [
+     "No replacement by December 31, 2027",
+     0.3
+    ]
+   ],
+   "nMarkets": 8
+  },
+  {
+   "id": "1525788",
+   "title": "2026 Shreveport Mayoral Runoff Winner",
+   "slug": "2026-shreveport-mayoral-runoff-winner",
+   "createdAt": "2026-12-08T00:14:29.823101Z",
+   "endDate": "2026-12-13T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/g-d86250fdcf.png",
+   "volume": 192.1,
+   "tags": [
+    "Politics",
+    "Elections",
+    "Louisiana",
+    "US Election"
+   ],
+   "outcomes": [
+    [
+     "Tom Arceneaux",
+     0.74
+    ],
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Stormy Gage-Watts",
+     0.245
+    ]
+   ],
+   "nMarkets": 3
+  },
   {
    "id": "1520925",
    "title": "Solana's cryptography broken by...?",

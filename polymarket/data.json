@@ -1,6 +1,379 @@
 {
- "generatedAt": "2026-12-08T15:01:17.729676+00:00",
+ "generatedAt": "2026-12-09T17:30:27.208011+00:00",
  "questions": [
+  {
+   "id": "1534850",
+   "title": "PwC out as NVIDIA auditor by...?",
+   "slug": "pwc-out-as-nvidia-auditor-by",
+   "createdAt": "2026-12-09T16:44:14.064244Z",
+   "endDate": "2027-02-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/nvidia-log-a76bc5737f.png",
+   "volume": 33.25,
+   "tags": [
+    "Tech",
+    "NVIDIA",
+    "resign",
+    "Finance"
+   ],
+   "outcomes": [
+    [
+     "December 31, 2026",
+     0.425
+    ],
+    [
+     "January 31, 2027",
+     0.345
+    ]
+   ],
+   "nMarkets": 2
+  },
+  {
+   "id": "1534641",
+   "title": "Hegseth signs Pentagon memo to halt Ukraine support by...?",
+   "slug": "hegseth-signs-pentagon-memo-to-halt-ukraine-support-by",
+   "createdAt": "2026-12-09T15:54:33.824996Z",
+   "endDate": "2027-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/pete-hegseth-out-as-secretary-of-defense-by-friday-RWimpJbOlkbf.jpg",
+   "volume": 567.094292,
+   "tags": [
+    "Trump",
+    "World",
+    "putin",
+    "Russia"
+   ],
+   "outcomes": [
+    [
+     "December 15, 2026",
+     0.115
+    ],
+    [
+     "December 31, 2026",
+     0.105
+    ]
+   ],
+   "nMarkets": 2
+  },
+  {
+   "id": "1531955",
+   "title": "NVIDIA 10-Q filing and NVDA move on Dec. 10?",
+   "slug": "nvidia-10-q-filing-and-nvda-move-on-decpt-10",
+   "createdAt": "2026-12-09T02:34:45.281095Z",
+   "endDate": "2026-12-11T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/market-icons/stocks/nvda-usd/logo-v2.png",
+   "volume": 1665.4666599999998,
+   "tags": [
+    "NVDA",
+    "Tech",
+    "NVIDIA",
+    "Stocks"
+   ],
+   "outcomes": [
+    [
+     "10-Q Filed & NVDA Up 4%+",
+     0.5
+    ],
+    [
+     "10-Q Filed & NVDA Moves <4%",
+     0.255
+    ],
+    [
+     "10-Q Filed & NVDA Down 4%+",
+     0.205
+    ]
+   ],
+   "nMarkets": 6
+  },
+  {
+   "id": "1531713",
+   "title": "Cognition IPO by ___?",
+   "slug": "cognition-ipo-by",
+   "createdAt": "2026-12-09T01:13:03.259644Z",
+   "endDate": "2029-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-cognition-ipo-before-2028-51lI06w2iu6m.png",
+   "volume": 0.0,
+   "tags": [
+    "AI",
+    "IPO",
+    "IPOs",
+    "Finance"
+   ],
+   "outcomes": [
+    [
+     "December 31, 2027",
+     0.53
+    ],
+    [
+     "June 30, 2028",
+     0.515
+    ],
+    [
+     "December 31, 2028",
+     0.515
+    ]
+   ],
+   "nMarkets": 3
+  },
+  {
+   "id": "1531516",
+   "title": "Federico Cina vs. Darwin Blanch - Exact Score",
+   "slug": "atp-cina-blanc-2026-12-09-exact-score",
+   "createdAt": "2026-12-09T00:12:13.586965Z",
+   "endDate": "2026-12-16T18:30:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/atp-tour-b4390c4fb8.jpg",
+   "volume": 0.0,
+   "tags": [
+    "Tennis",
+    "Sports",
+    "Games"
+   ],
+   "outcomes": [
+    [
+     "Federico Cina 3-0",
+     0.48
+    ],
+    [
+     "Federico Cina 3-1",
+     0.48
+    ],
+    [
+     "Federico Cina 3-2",
+     0.48
+    ]
+   ],
+   "nMarkets": 7
+  },
+  {
+   "id": "1531515",
+   "title": "Martin Landaluce vs. Joel Schwaerzler - Exact Score",
+   "slug": "atp-landalu-schwaer-2026-12-09-exact-score",
+   "createdAt": "2026-12-09T00:12:12.180102Z",
+   "endDate": "2026-12-16T20:00:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/atp-tour-b4390c4fb8.jpg",
+   "volume": 0.0,
+   "tags": [
+    "Tennis",
+    "Sports",
+    "Games"
+   ],
+   "outcomes": [
+    [
+     "Martin Landaluce 3-0",
+     0.48
+    ],
+    [
+     "Martin Landaluce 3-1",
+     0.48
+    ],
+    [
+     "Martin Landaluce 3-2",
+     0.48
+    ]
+   ],
+   "nMarkets": 7
+  },
+  {
+   "id": "1531513",
+   "title": "Rei Sakamoto vs. Jan Kumstat - Exact Score",
+   "slug": "atp-sakamot-kumstat-2026-12-09-exact-score",
+   "createdAt": "2026-12-09T00:12:10.436793Z",
+   "endDate": "2026-12-16T13:00:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/atp-tour-b4390c4fb8.jpg",
+   "volume": 0.0,
+   "tags": [
+    "Tennis",
+    "Sports",
+    "Games"
+   ],
+   "outcomes": [
+    [
+     "Jan Kumstat 3-0",
+     0.9
+    ],
+    [
+     "Rei Sakamoto 3-0",
+     0.1
+    ],
+    [
+     "Rei Sakamoto 3-1",
+     0.1
+    ]
+   ],
+   "nMarkets": 7
+  },
+  {
+   "id": "1531512",
+   "title": "Federico Cina vs. Joel Schwaerzler - Exact Score",
+   "slug": "atp-cina-schwaer-2026-12-09-exact-score",
+   "createdAt": "2026-12-09T00:11:58.154923Z",
+   "endDate": "2026-12-16T13:00:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/atp-tour-b4390c4fb8.jpg",
+   "volume": 0.0,
+   "tags": [
+    "Tennis",
+    "Sports",
+    "Games"
+   ],
+   "outcomes": [
+    [
+     "Federico Cina 3-0",
+     0.48
+    ],
+    [
+     "Federico Cina 3-1",
+     0.48
+    ],
+    [
+     "Federico Cina 3-2",
+     0.48
+    ]
+   ],
+   "nMarkets": 7
+  },
+  {
+   "id": "1531511",
+   "title": "Darwin Blanch vs. Joel Schwaerzler - Exact Score",
+   "slug": "atp-blanc-schwaer-2026-12-09-exact-score",
+   "createdAt": "2026-12-09T00:11:58.023724Z",
+   "endDate": "2026-12-16T13:00:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/atp-tour-b4390c4fb8.jpg",
+   "volume": 0.0,
+   "tags": [
+    "Tennis",
+    "Sports",
+    "Games"
+   ],
+   "outcomes": [
+    [
+     "Darwin Blanch 3-0",
+     0.48
+    ],
+    [
+     "Darwin Blanch 3-1",
+     0.48
+    ],
+    [
+     "Darwin Blanch 3-2",
+     0.48
+    ]
+   ],
+   "nMarkets": 7
+  },
+  {
+   "id": "1531510",
+   "title": "Rei Sakamoto vs. Pierluigi Basile - Exact Score",
+   "slug": "atp-sakamot-basile-2026-12-09-exact-score",
+   "createdAt": "2026-12-09T00:11:57.998448Z",
+   "endDate": "2026-12-16T13:00:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/atp-tour-b4390c4fb8.jpg",
+   "volume": 0.0,
+   "tags": [
+    "Tennis",
+    "Sports",
+    "Games"
+   ],
+   "outcomes": [
+    [
+     "Rei Sakamoto 3-0",
+     0.48
+    ],
+    [
+     "Rei Sakamoto 3-1",
+     0.48
+    ],
+    [
+     "Rei Sakamoto 3-2",
+     0.48
+    ]
+   ],
+   "nMarkets": 7
+  },
+  {
+   "id": "1531509",
+   "title": "Jan Kumstat vs. Pierluigi Basile - Exact Score",
+   "slug": "atp-kumstat-basile-2026-12-09-exact-score",
+   "createdAt": "2026-12-09T00:11:57.971437Z",
+   "endDate": "2026-12-16T13:00:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/atp-tour-b4390c4fb8.jpg",
+   "volume": 0.0,
+   "tags": [
+    "Tennis",
+    "Sports",
+    "Games"
+   ],
+   "outcomes": [
+    [
+     "Jan Kumstat 3-0",
+     0.48
+    ],
+    [
+     "Jan Kumstat 3-1",
+     0.48
+    ],
+    [
+     "Jan Kumstat 3-2",
+     0.48
+    ]
+   ],
+   "nMarkets": 7
+  },
+  {
+   "id": "1531508",
+   "title": "Martin Landaluce vs. Darwin Blanch - Exact Score",
+   "slug": "atp-landalu-blanc-2026-12-10-exact-score",
+   "createdAt": "2026-12-09T00:11:57.87649Z",
+   "endDate": "2026-12-17T13:00:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/atp-tour-b4390c4fb8.jpg",
+   "volume": 0.0,
+   "tags": [
+    "Tennis",
+    "Sports",
+    "Games"
+   ],
+   "outcomes": [
+    [
+     "Martin Landaluce 3-0",
+     0.48
+    ],
+    [
+     "Martin Landaluce 3-1",
+     0.48
+    ],
+    [
+     "Martin Landaluce 3-2",
+     0.48
+    ]
+   ],
+   "nMarkets": 7
+  },
+  {
+   "id": "1531507",
+   "title": "Martin Landaluce vs. Federico Cina - Exact Score",
+   "slug": "atp-landalu-cina-2026-12-10-exact-score",
+   "createdAt": "2026-12-09T00:11:57.782885Z",
+   "endDate": "2026-12-17T13:00:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/atp-tour-b4390c4fb8.jpg",
+   "volume": 0.0,
+   "tags": [
+    "Tennis",
+    "Sports",
+    "Games"
+   ],
+   "outcomes": [
+    [
+     "Martin Landaluce 3-0",
+     0.48
+    ],
+    [
+     "Martin Landaluce 3-1",
+     0.48
+    ],
+    [
+     "Martin Landaluce 3-2",
+     0.48
+    ]
+   ],
+   "nMarkets": 7
+  },
   {
    "id": "1528783",
    "title": "Netherlands Provincial Election Winner",
@@ -2822,345 +3195,6 @@
     ]
    ],
    "nMarkets": 16
-  },
-  {
-   "id": "1457643",
-   "title": "Magdalena Andersson announced resignation or removal as Social Democrat leader by...?",
-   "slug": "magdalena-andersson-announced-resignation-or-removal-as-social-democrat-leader-by",
-   "createdAt": "2026-11-25T09:34:05.619501Z",
-   "endDate": "2027-04-01T03:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/sweden-leader-out-magdalena-andersson-e19be6ce1d.jpg",
-   "volume": 2612.4946520000003,
-   "tags": [
-    "World",
-    "Europe",
-    "Sweden",
-    "resign"
-   ],
-   "outcomes": [
-    [
-     "March 31, 2027",
-     0.56
-    ],
-    [
-     "December 31, 2026",
-     0.41
-    ]
-   ],
-   "nMarkets": 2
-  },
-  {
-   "id": "1457642",
-   "title": "Elisabeth Thand Ringqvist announced resignation or removal as Centre Party leader by December 31?",
-   "slug": "elisabeth-thand-ringqvist-announced-resignation-or-removal-as-centre-party-leader-by-december-31",
-   "createdAt": "2026-11-25T09:34:00.361004Z",
-   "endDate": "2027-01-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/sweden-leader-out-elisabeth-thand-ringqvist-f7cc0614bc.jpg",
-   "volume": 199.143077,
-   "tags": [
-    "World",
-    "Europe",
-    "Sweden",
-    "resign"
-   ],
-   "outcomes": [
-    [
-     "No",
-     0.855
-    ],
-    [
-     "Yes",
-     0.145
-    ]
-   ],
-   "nMarkets": 1
-  },
-  {
-   "id": "1457641",
-   "title": "NASA shutdown by December 12?",
-   "slug": "nasa-shutdown-by-december-12",
-   "createdAt": "2026-11-25T09:32:39.258322Z",
-   "endDate": "2026-12-13T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-trump-end-nasa-in-2025-90Jyg0D5vvYw.png",
-   "volume": 375.417708,
-   "tags": [
-    "nasa",
-    "house",
-    "Senate",
-    "Congress"
-   ],
-   "outcomes": [
-    [
-     "No",
-     0.755
-    ],
-    [
-     "Yes",
-     0.245
-    ]
-   ],
-   "nMarkets": 1
-  },
-  {
-   "id": "1457625",
-   "title": "Henri Jayer's \u201cVosne-Roman\u00e9e Cros-Parantoux 1990\u201d Sale Price",
-   "slug": "jayer-cros-parantoux-1990-sale-price",
-   "createdAt": "2026-11-25T09:29:26.094157Z",
-   "endDate": "2026-12-09T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/auction-sale-price-jayer-cros-parantoux-1990-df172e4fef.jpg",
-   "volume": 173.888889,
-   "tags": [
-    "Culture",
-    "auction",
-    "Collectibles"
-   ],
-   "outcomes": [
-    [
-     "$10k-$15k",
-     0.41
-    ],
-    [
-     "<$10k",
-     0.405
-    ],
-    [
-     "$20k+",
-     0.195
-    ]
-   ],
-   "nMarkets": 4
-  },
-  {
-   "id": "1457624",
-   "title": "J.M.W. Turner's \u201cRome, from Mount Aventine\u201d Sale Price",
-   "slug": "turner-rome-from-mount-aventine-sale-price",
-   "createdAt": "2026-11-25T09:29:21.675205Z",
-   "endDate": "2026-12-10T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/auction-sale-price-turner-rome-from-mount-aventine-8ab3765d3c.jpg",
-   "volume": 270.926607,
-   "tags": [
-    "Art",
-    "Culture",
-    "auction",
-    "sotheby's"
-   ],
-   "outcomes": [
-    [
-     "<\u00a350m",
-     0.42
-    ],
-    [
-     "\u00a350m-\u00a355m",
-     0.345
-    ],
-    [
-     "\u00a360m-\u00a365m",
-     0.205
-    ]
-   ],
-   "nMarkets": 5
-  },
-  {
-   "id": "1457623",
-   "title": "Andy Warhol's \u201cJackie\u201d Sale Price",
-   "slug": "warhol-jackie-sale-price",
-   "createdAt": "2026-11-25T09:29:16.040993Z",
-   "endDate": "2026-12-04T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/auction-sale-price-warhol-jackie-1451700fa0.jpg",
-   "volume": 140.0,
-   "tags": [
-    "Art",
-    "Culture",
-    "auction",
-    "art auction"
-   ],
-   "outcomes": [
-    [
-     "\u00a3250k-\u00a3375k",
-     0.465
-    ],
-    [
-     "\u00a3375k-\u00a3500k",
-     0.265
-    ],
-    [
-     "<\u00a3250k",
-     0.23
-    ]
-   ],
-   "nMarkets": 4
-  },
-  {
-   "id": "1457088",
-   "title": "Iraqi government forces clash with Kataib Hezbollah by...?",
-   "slug": "iraqi-government-forces-clash-with-kataib-hezbollah-byptptpt",
-   "createdAt": "2026-11-25T06:26:30.94251Z",
-   "endDate": "2027-01-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/iq-iraq-flag-ce12398bea.jpg",
-   "volume": 0.0,
-   "tags": [
-    "Iraq",
-    "World",
-    "Geopolitics",
-    "Middle East"
-   ],
-   "outcomes": [
-    [
-     "December 31",
-     0.35
-    ],
-    [
-     "November 30",
-     0.185
-    ]
-   ],
-   "nMarkets": 2
-  },
-  {
-   "id": "1457084",
-   "title": "Ali al-Zaidi visits Lebanon by...?",
-   "slug": "ali-al-zaidi-visits-lebanon-byptptpt",
-   "createdAt": "2026-11-25T06:26:12.891164Z",
-   "endDate": "2027-01-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/iq-ali-al-zaidi-1730fc15f6.jpg",
-   "volume": 0.0,
-   "tags": [
-    "Iraq",
-    "Lebanon",
-    "Politics",
-    "Geopolitics"
-   ],
-   "outcomes": [
-    [
-     "December 31",
-     0.53
-    ],
-    [
-     "December 15",
-     0.515
-    ],
-    [
-     "November 30",
-     0.465
-    ]
-   ],
-   "nMarkets": 3
-  },
-  {
-   "id": "1456915",
-   "title": "US-China-Russia Nuclear Deal by\u2026?",
-   "slug": "us-china-russia-nuclear-deal-byptptpt",
-   "createdAt": "2026-11-25T05:21:06.530305Z",
-   "endDate": "2028-01-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/joint-russia-china-usa-meeting-in-march-xEijAK2JsP-b.jpg",
-   "volume": 1251.534627,
-   "tags": [
-    "China",
-    "Trump",
-    "putin",
-    "Russia"
-   ],
-   "outcomes": [
-    [
-     "December 31, 2027",
-     0.26
-    ],
-    [
-     "June 30, 2027",
-     0.1375
-    ],
-    [
-     "December 31, 2026",
-     0.0185
-    ]
-   ],
-   "nMarkets": 3
-  },
-  {
-   "id": "1456909",
-   "title": "Ali al-Zaidi out as Prime Minister of Iraq by...?",
-   "slug": "ali-al-zaidi-out-as-prime-minister-of-iraq-byptptpt",
-   "createdAt": "2026-11-25T05:20:24.873474Z",
-   "endDate": "2027-07-01T03:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/iq-ali-al-zaidi-1730fc15f6.jpg",
-   "volume": 571.123613,
-   "tags": [
-    "Iraq",
-    "Politics",
-    "Middle East",
-    "Jurf Al Sakhar"
-   ],
-   "outcomes": [
-    [
-     "June 30, 2027",
-     0.14
-    ],
-    [
-     "December 31, 2026",
-     0.083
-    ]
-   ],
-   "nMarkets": 2
-  },
-  {
-   "id": "1456908",
-   "title": "Military action against Crimean Bridge by...?",
-   "slug": "military-action-against-crimean-bridge-byptptpt",
-   "createdAt": "2026-11-25T05:19:58.097768Z",
-   "endDate": "2027-01-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/crimean-bridge-hit-in-2024-2k0qMLJzic05.jpg",
-   "volume": 1340.7236879999998,
-   "tags": [
-    "kerch",
-    "Russia",
-    "Ukraine",
-    "Politics"
-   ],
-   "outcomes": [
-    [
-     "December 15",
-     0.36
-    ],
-    [
-     "December 31",
-     0.35
-    ],
-    [
-     "November 30",
-     0.1
-    ]
-   ],
-   "nMarkets": 3
-  },
-  {
-   "id": "1456251",
-   "title": "Which AI companies default before 2028?",
-   "slug": "which-ai-companies-default-before-2028-1",
-   "createdAt": "2026-11-25T02:33:11.581732Z",
-   "endDate": "2028-01-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/which-ai-infrastructure-companies-default-before-2028-IaTAiR3uQiq9.jpg",
-   "volume": 5652.928325,
-   "tags": [
-    "AI",
-    "Tech",
-    "Finance",
-    "Open AI"
-   ],
-   "outcomes": [
-    [
-     "Nscale",
-     0.555
-    ],
-    [
-     "CoreWeave",
-     0.535
-    ],
-    [
-     "Lambda",
-     0.505
-    ]
-   ],
-   "nMarkets": 11
   }
  ]
 }

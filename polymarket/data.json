@@ -1,6 +1,512 @@
 {
- "generatedAt": "2026-12-10T19:03:58.941110+00:00",
+ "generatedAt": "2026-12-11T20:18:06.064399+00:00",
  "questions": [
+  {
+   "id": "1545672",
+   "title": "TIME Person of the Year 2027",
+   "slug": "time-person-of-the-year-2027",
+   "createdAt": "2026-12-11T18:02:25.597352Z",
+   "endDate": "2028-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/time-2024-person-of-the-year-opFCUnLfR7Sv.png",
+   "volume": 7144.474885,
+   "tags": [
+    "poty",
+    "Culture",
+    "magazine",
+    "Time POTY"
+   ],
+   "outcomes": [
+    [
+     "Zohran Mamdani",
+     0.115
+    ],
+    [
+     "Sam Altman",
+     0.095
+    ],
+    [
+     "Artificial Intelligence",
+     0.085
+    ]
+   ],
+   "nMarkets": 20
+  },
+  {
+   "id": "1545251",
+   "title": "Jo Hee-de officially out as Chief Justice of South Korea by...?",
+   "slug": "jo-hee-de-officially-out-as-chief-justice-of-south-korea-by",
+   "createdAt": "2026-12-11T15:59:03.877716Z",
+   "endDate": "2027-06-01T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/kr-jo-hee-de-a6f6ab2865.jpg",
+   "volume": 100.0,
+   "tags": [
+    "Asia",
+    "World",
+    "resign",
+    "Politics"
+   ],
+   "outcomes": [
+    [
+     "May 31, 2027",
+     0.165
+    ],
+    [
+     "March 31, 2027",
+     0.13
+    ]
+   ],
+   "nMarkets": 2
+  },
+  {
+   "id": "1545211",
+   "title": "Steam Awards: Sit Back and Relax Winner",
+   "slug": "steam-awards-2026-sit-back-and-relax-winner",
+   "createdAt": "2026-12-11T15:46:56.880716Z",
+   "endDate": "2027-02-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/steam-awards-vr-game-of-the-year-Q94ofXehCw7t.png",
+   "volume": 0.0,
+   "tags": [
+    "Games",
+    "Steam",
+    "Awards",
+    "Culture"
+   ],
+   "outcomes": [
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Dressmaker",
+     0.495
+    ],
+    [
+     "Big Walk",
+     0.49
+    ]
+   ],
+   "nMarkets": 11
+  },
+  {
+   "id": "1545210",
+   "title": "Steam Awards: Outstanding Story-Rich Game Winner",
+   "slug": "steam-awards-2026-outstanding-story-rich-game-winner",
+   "createdAt": "2026-12-11T15:46:51.469664Z",
+   "endDate": "2027-02-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/steam-awards-vr-game-of-the-year-Q94ofXehCw7t.png",
+   "volume": 0.0,
+   "tags": [
+    "Games",
+    "Steam",
+    "Awards",
+    "Culture"
+   ],
+   "outcomes": [
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Resident Evil Requiem",
+     0.49
+    ],
+    [
+     "007 First Light",
+     0.49
+    ]
+   ],
+   "nMarkets": 11
+  },
+  {
+   "id": "1545209",
+   "title": "Steam Awards: Best Soundtrack Winner",
+   "slug": "steam-awards-2026-best-soundtrack-winner",
+   "createdAt": "2026-12-11T15:46:46.635342Z",
+   "endDate": "2027-02-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/steam-awards-vr-game-of-the-year-Q94ofXehCw7t.png",
+   "volume": 0.0,
+   "tags": [
+    "Games",
+    "Steam",
+    "Awards",
+    "Culture"
+   ],
+   "outcomes": [
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "007 First Light",
+     0.49
+    ],
+    [
+     "Mewgenics",
+     0.49
+    ]
+   ],
+   "nMarkets": 12
+  },
+  {
+   "id": "1545208",
+   "title": "Steam Awards: Best Game You Suck At Winner",
+   "slug": "steam-awards-2026-best-game-you-suck-at-winner",
+   "createdAt": "2026-12-11T15:46:41.69867Z",
+   "endDate": "2027-02-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/steam-awards-vr-game-of-the-year-Q94ofXehCw7t.png",
+   "volume": 0.0,
+   "tags": [
+    "Games",
+    "Steam",
+    "Awards",
+    "Culture"
+   ],
+   "outcomes": [
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Resident Evil Requiem",
+     0.49
+    ],
+    [
+     "Mina the Hollower",
+     0.49
+    ]
+   ],
+   "nMarkets": 11
+  },
+  {
+   "id": "1545207",
+   "title": "Steam Awards: Outstanding Visual Style Winner",
+   "slug": "steam-awards-2026-outstanding-visual-style-winner",
+   "createdAt": "2026-12-11T15:46:37.067732Z",
+   "endDate": "2027-02-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/steam-awards-vr-game-of-the-year-Q94ofXehCw7t.png",
+   "volume": 0.0,
+   "tags": [
+    "Games",
+    "Steam",
+    "Awards",
+    "Culture"
+   ],
+   "outcomes": [
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Resident Evil Requiem",
+     0.495
+    ],
+    [
+     "Phantom Blade Zero",
+     0.48
+    ]
+   ],
+   "nMarkets": 12
+  },
+  {
+   "id": "1545206",
+   "title": "Steam Awards: Better With Friends Winner",
+   "slug": "steam-awards-2026-better-with-friends-winner",
+   "createdAt": "2026-12-11T15:46:31.899245Z",
+   "endDate": "2027-02-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/steam-awards-vr-game-of-the-year-Q94ofXehCw7t.png",
+   "volume": 0.0,
+   "tags": [
+    "Games",
+    "Steam",
+    "Awards",
+    "Culture"
+   ],
+   "outcomes": [
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "AION 2",
+     0.495
+    ],
+    [
+     "How to Fish",
+     0.49
+    ]
+   ],
+   "nMarkets": 14
+  },
+  {
+   "id": "1545205",
+   "title": "Steam Awards: This Is My Job Now Winner",
+   "slug": "steam-awards-2026-this-is-my-job-now-winner",
+   "createdAt": "2026-12-11T15:46:23.968659Z",
+   "endDate": "2027-02-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/steam-awards-vr-game-of-the-year-Q94ofXehCw7t.png",
+   "volume": 0.0,
+   "tags": [
+    "Games",
+    "Steam",
+    "Awards",
+    "Culture"
+   ],
+   "outcomes": [
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Football Manager 27",
+     0.49
+    ],
+    [
+     "Probably Stolen - Cyberpunk Shopkeeper Sim",
+     0.49
+    ]
+   ],
+   "nMarkets": 11
+  },
+  {
+   "id": "1545204",
+   "title": "Steam Awards: Defies Description Winner",
+   "slug": "steam-awards-2026-defies-description-winner",
+   "createdAt": "2026-12-11T15:46:18.527739Z",
+   "endDate": "2027-02-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/steam-awards-vr-game-of-the-year-Q94ofXehCw7t.png",
+   "volume": 0.0,
+   "tags": [
+    "Games",
+    "Steam",
+    "Awards",
+    "Culture"
+   ],
+   "outcomes": [
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Mewgenics",
+     0.495
+    ],
+    [
+     "MECCHA CHAMELEON",
+     0.49
+    ]
+   ],
+   "nMarkets": 12
+  },
+  {
+   "id": "1545203",
+   "title": "Steam Awards: Just Five More Minutes Winner",
+   "slug": "steam-awards-2026-just-five-more-minutes-winner",
+   "createdAt": "2026-12-11T15:46:15.5675Z",
+   "endDate": "2027-02-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/steam-awards-vr-game-of-the-year-Q94ofXehCw7t.png",
+   "volume": 0.0,
+   "tags": [
+    "Games",
+    "Steam",
+    "Awards",
+    "Culture"
+   ],
+   "outcomes": [
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Subnautica 2",
+     0.49
+    ],
+    [
+     "Heroes of Might and Magic: Olden Era",
+     0.49
+    ]
+   ],
+   "nMarkets": 13
+  },
+  {
+   "id": "1545202",
+   "title": "Steam Awards: Best Handheld Game Winner",
+   "slug": "steam-awards-2026-best-handheld-game-winner",
+   "createdAt": "2026-12-11T15:46:08.057772Z",
+   "endDate": "2027-02-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/steam-awards-vr-game-of-the-year-Q94ofXehCw7t.png",
+   "volume": 0.0,
+   "tags": [
+    "Games",
+    "Steam",
+    "Awards",
+    "Culture"
+   ],
+   "outcomes": [
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Final Fantasy Resonance",
+     0.495
+    ],
+    [
+     "Palworld",
+     0.49
+    ]
+   ],
+   "nMarkets": 10
+  },
+  {
+   "id": "1545201",
+   "title": "Steam Awards: Labor of Love Winner",
+   "slug": "steam-awards-2026-labor-of-love-winner",
+   "createdAt": "2026-12-11T15:46:02.359203Z",
+   "endDate": "2027-02-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/steam-awards-vr-game-of-the-year-Q94ofXehCw7t.png",
+   "volume": 0.0,
+   "tags": [
+    "Games",
+    "Steam",
+    "Awards",
+    "Culture"
+   ],
+   "outcomes": [
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Stardew Valley",
+     0.485
+    ],
+    [
+     "Deep Rock Galactic",
+     0.485
+    ]
+   ],
+   "nMarkets": 15
+  },
+  {
+   "id": "1545200",
+   "title": "Steam Awards: VR Game of the Year Winner",
+   "slug": "steam-awards-2026-vr-game-of-the-year-winner",
+   "createdAt": "2026-12-11T15:45:55.94538Z",
+   "endDate": "2027-02-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/steam-awards-vr-game-of-the-year-Q94ofXehCw7t.png",
+   "volume": 20.0,
+   "tags": [
+    "Games",
+    "Steam",
+    "Awards",
+    "Culture"
+   ],
+   "outcomes": [
+    [
+     "Into the Radius 2",
+     0.515
+    ],
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Thief VR: Legacy of Shadow",
+     0.49
+    ]
+   ],
+   "nMarkets": 9
+  },
+  {
+   "id": "1545199",
+   "title": "Steam Awards: Hall of Fame Winner",
+   "slug": "steam-awards-2026-hall-of-fame-winner",
+   "createdAt": "2026-12-11T15:45:50.265685Z",
+   "endDate": "2027-02-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/steam-awards-vr-game-of-the-year-Q94ofXehCw7t.png",
+   "volume": 0.0,
+   "tags": [
+    "Games",
+    "Steam",
+    "Awards",
+    "Culture"
+   ],
+   "outcomes": [
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "The Witcher 3: Wild Hunt",
+     0.495
+    ],
+    [
+     "Red Dead Redemption 2",
+     0.49
+    ]
+   ],
+   "nMarkets": 11
+  },
+  {
+   "id": "1545198",
+   "title": "Steam Awards: Game of the Year Winner",
+   "slug": "steam-awards-2026-game-of-the-year-winner",
+   "createdAt": "2026-12-11T15:45:44.835827Z",
+   "endDate": "2027-02-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/steam-awards-vr-game-of-the-year-Q94ofXehCw7t.png",
+   "volume": 0.0,
+   "tags": [
+    "Games",
+    "Steam",
+    "Awards",
+    "Culture"
+   ],
+   "outcomes": [
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "PRAGMATA",
+     0.495
+    ],
+    [
+     "Crimson Desert",
+     0.49
+    ]
+   ],
+   "nMarkets": 11
+  },
+  {
+   "id": "1545143",
+   "title": "De Beers 2027 Rough Diamond Production Guidance above __?",
+   "slug": "de-beers-2027-rough-diamond-production-guidance",
+   "createdAt": "2026-12-11T15:36:46.512761Z",
+   "endDate": "2027-04-01T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/de-beers-rough-diamonds-0bb32b609f.jpg",
+   "volume": 525.0,
+   "tags": [
+    "KPIs",
+    "Mining",
+    "Finance",
+    "Commodities"
+   ],
+   "outcomes": [
+    [
+     "20 million carats",
+     0.84
+    ],
+    [
+     "22 million carats",
+     0.675
+    ],
+    [
+     "24 million carats",
+     0.6
+    ]
+   ],
+   "nMarkets": 5
+  },
   {
    "id": "1540092",
    "title": "What will Melania say during the G20 Fostering the Future Together event?",

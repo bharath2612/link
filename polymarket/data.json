@@ -1,6 +1,66 @@
 {
- "generatedAt": "2026-12-11T20:18:06.064399+00:00",
+ "generatedAt": "2026-12-12T19:06:53.558102+00:00",
  "questions": [
+  {
+   "id": "1550685",
+   "title": "What will Trump say during his G20 press conference?",
+   "slug": "what-will-trump-say-during-his-g20-press-conference",
+   "createdAt": "2026-12-12T18:37:51.692683Z",
+   "endDate": "2026-12-16T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/leader-6d967049a5.png",
+   "volume": 0.0,
+   "tags": [
+    "Trump",
+    "Mentions",
+    "Politics",
+    "Trump Speech"
+   ],
+   "outcomes": [
+    [
+     "Tariff (3+ times)",
+     0.58
+    ],
+    [
+     "China / Xi (5+ times)",
+     0.5
+    ],
+    [
+     "Iran",
+     0.5
+    ]
+   ],
+   "nMarkets": 10
+  },
+  {
+   "id": "1550180",
+   "title": "What will Fed Rate hit in 2027?",
+   "slug": "what-will-fed-rate-hit-in-2027",
+   "createdAt": "2026-12-12T16:22:35.279297Z",
+   "endDate": "2028-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-rate-cut-in-2025-8aDiUiuri3_D.jpg",
+   "volume": 15759.525449,
+   "tags": [
+    "Fed",
+    "Economy",
+    "Politics",
+    "Fed Rates"
+   ],
+   "outcomes": [
+    [
+     "\u2191 4.5%",
+     0.875
+    ],
+    [
+     "\u2191 4.75%",
+     0.565
+    ],
+    [
+     "\u2191 5.0%",
+     0.285
+    ]
+   ],
+   "nMarkets": 11
+  },
   {
    "id": "1545672",
    "title": "TIME Person of the Year 2027",
@@ -3061,374 +3121,6 @@
     ]
    ],
    "nMarkets": 3
-  },
-  {
-   "id": "1470218",
-   "title": "Anthropic model ranked #1 on Arena by...?",
-   "slug": "anthropic-model-ranked-1-on-arena-byptptpt",
-   "createdAt": "2026-11-27T22:09:29.294601Z",
-   "endDate": "2028-01-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/claude-4pt7-released-by-LSHFPBEUsncm.png",
-   "volume": 265.486295,
-   "tags": [
-    "AI",
-    "Tech",
-    "Claude",
-    "Anthropic"
-   ],
-   "outcomes": [
-    [
-     "December 31, 2027",
-     0.75
-    ],
-    [
-     "March 31, 2027",
-     0.615
-    ],
-    [
-     "June 30, 2027",
-     0.615
-    ]
-   ],
-   "nMarkets": 5
-  },
-  {
-   "id": "1470217",
-   "title": "Chinese model ranked #1 on Arena by...?",
-   "slug": "chinese-model-ranked-1-on-arena-byptptpt",
-   "createdAt": "2026-11-27T22:09:20.889219Z",
-   "endDate": "2028-01-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/best-chinese-ai-company-end-of-april-a_9taJMfZn2f.jpg",
-   "volume": 1929.383234,
-   "tags": [
-    "AI",
-    "Tech",
-    "China",
-    "AI Rankings"
-   ],
-   "outcomes": [
-    [
-     "December 31, 2027",
-     0.295
-    ],
-    [
-     "June 30, 2027",
-     0.285
-    ],
-    [
-     "March 31, 2027",
-     0.23
-    ]
-   ],
-   "nMarkets": 5
-  },
-  {
-   "id": "1470216",
-   "title": "Will Ukraine re-enter Velyka Novosilka by...?",
-   "slug": "will-ukraine-re-enter-velyka-novosilka-by",
-   "createdAt": "2026-11-27T22:07:21.861948Z",
-   "endDate": "2027-04-01T03:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-ukraine-enter-novomykolaivka-by-march-31-jZAp-MOZ1pZ0.jpg",
-   "volume": 257.266358,
-   "tags": [
-    "Geopolitics",
-    "Ukraine Map"
-   ],
-   "outcomes": [
-    [
-     "March 31, 2027",
-     0.535
-    ],
-    [
-     "December 31",
-     0.135
-    ]
-   ],
-   "nMarkets": 2
-  },
-  {
-   "id": "1470215",
-   "title": "Will Russia capture Bilohirya by...?",
-   "slug": "will-russia-capture-bilohirya-by",
-   "createdAt": "2026-11-27T22:07:12.626196Z",
-   "endDate": "2027-04-01T03:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-russia-capture-all-of-prymorske-by-jcMx3oA7tIqU.jpg",
-   "volume": 212.65952399999998,
-   "tags": [
-    "Geopolitics",
-    "Ukraine Map"
-   ],
-   "outcomes": [
-    [
-     "March 31, 2027",
-     0.555
-    ],
-    [
-     "January 31, 2027",
-     0.52
-    ],
-    [
-     "December 31, 2026",
-     0.23
-    ]
-   ],
-   "nMarkets": 3
-  },
-  {
-   "id": "1470214",
-   "title": "Will Russia capture all of Bilohirya by...?",
-   "slug": "will-russia-capture-all-of-bilohirya-by",
-   "createdAt": "2026-11-27T22:06:59.053967Z",
-   "endDate": "2027-04-01T03:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-russia-capture-all-of-kostyantynivka-by-EaTom9xBb9aK.jpg",
-   "volume": 178.112959,
-   "tags": [
-    "Politics",
-    "Geopolitics",
-    "Ukraine Map"
-   ],
-   "outcomes": [
-    [
-     "March 31, 2027",
-     0.405
-    ],
-    [
-     "January 31, 2027",
-     0.305
-    ],
-    [
-     "December 31, 2026",
-     0.275
-    ]
-   ],
-   "nMarkets": 3
-  },
-  {
-   "id": "1470213",
-   "title": "Will Russia capture all of Lobkove by...?",
-   "slug": "will-russia-capture-all-of-lobkove-by",
-   "createdAt": "2026-11-27T22:06:52.276487Z",
-   "endDate": "2027-04-01T03:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-russia-capture-all-of-kostyantynivka-by-EaTom9xBb9aK.jpg",
-   "volume": 40.0,
-   "tags": [
-    "Politics",
-    "Geopolitics",
-    "Ukraine Map"
-   ],
-   "outcomes": [
-    [
-     "January 31, 2027",
-     0.52
-    ],
-    [
-     "March 31, 2027",
-     0.51
-    ],
-    [
-     "December 31, 2026",
-     0.355
-    ]
-   ],
-   "nMarkets": 3
-  },
-  {
-   "id": "1470212",
-   "title": "Will Russia capture all of Stepove by...?",
-   "slug": "will-russia-capture-all-of-stepove-by",
-   "createdAt": "2026-11-27T22:06:47.392177Z",
-   "endDate": "2027-04-01T03:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-russia-capture-all-of-kostyantynivka-by-EaTom9xBb9aK.jpg",
-   "volume": 0.0,
-   "tags": [
-    "Politics",
-    "Geopolitics",
-    "Ukraine Map"
-   ],
-   "outcomes": [
-    [
-     "January 31, 2027",
-     0.52
-    ],
-    [
-     "March 31, 2027",
-     0.495
-    ],
-    [
-     "December 31, 2026",
-     0.445
-    ]
-   ],
-   "nMarkets": 3
-  },
-  {
-   "id": "1470211",
-   "title": "Will Russia capture all of Krasnoyarske by...?",
-   "slug": "will-russia-capture-all-of-krasnoyarske-by",
-   "createdAt": "2026-11-27T22:06:41.751672Z",
-   "endDate": "2027-04-01T03:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-russia-capture-all-of-kostyantynivka-by-EaTom9xBb9aK.jpg",
-   "volume": 34.716154,
-   "tags": [
-    "Politics",
-    "Geopolitics",
-    "Ukraine Map"
-   ],
-   "outcomes": [
-    [
-     "January 31, 2027",
-     0.53
-    ],
-    [
-     "March 31, 2027",
-     0.53
-    ],
-    [
-     "December 31, 2026",
-     0.335
-    ]
-   ],
-   "nMarkets": 3
-  },
-  {
-   "id": "1470199",
-   "title": "Will Russia capture all of Krasnopodillya by...?",
-   "slug": "will-russia-capture-all-of-krasnopodillya-by",
-   "createdAt": "2026-11-27T22:06:29.498894Z",
-   "endDate": "2027-04-01T03:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-russia-capture-all-of-kostyantynivka-by-EaTom9xBb9aK.jpg",
-   "volume": 100.0,
-   "tags": [
-    "Politics",
-    "Geopolitics",
-    "Ukraine Map"
-   ],
-   "outcomes": [
-    [
-     "March 31, 2027",
-     0.525
-    ],
-    [
-     "January 31, 2027",
-     0.43
-    ],
-    [
-     "December 31, 2026",
-     0.275
-    ]
-   ],
-   "nMarkets": 3
-  },
-  {
-   "id": "1470196",
-   "title": "Will Russia capture all of Dobropillia by...?",
-   "slug": "will-russia-capture-all-of-dobropillia-by",
-   "createdAt": "2026-11-27T22:06:15.024462Z",
-   "endDate": "2027-07-01T03:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-russia-enter-dobropillia-by-january-31-GU2PagMoy9yk.jpg",
-   "volume": 40.459567,
-   "tags": [
-    "Politics",
-    "Geopolitics",
-    "Ukraine Map"
-   ],
-   "outcomes": [
-    [
-     "June 30, 2027",
-     0.175
-    ],
-    [
-     "March 31, 2027",
-     0.095
-    ]
-   ],
-   "nMarkets": 2
-  },
-  {
-   "id": "1470189",
-   "title": "Riyadh airport closed to departures for 24 hours by...?",
-   "slug": "riyadh-airport-closed-to-departures-for-24-hours-byptptpt-20261126",
-   "createdAt": "2026-11-27T22:05:00.177734Z",
-   "endDate": "2027-02-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/saudi+arabia+skyline+riyadh.png",
-   "volume": 238.925926,
-   "tags": [
-    "Iran",
-    "Yemen",
-    "Houthis",
-    "Politics"
-   ],
-   "outcomes": [
-    [
-     "January 31, 2027",
-     0.485
-    ],
-    [
-     "December 31, 2026",
-     0.44
-    ],
-    [
-     "December 15, 2026",
-     0.205
-    ]
-   ],
-   "nMarkets": 3
-  },
-  {
-   "id": "1470188",
-   "title": "Military action against Saudi Oil Pipeline (East-West) by...?",
-   "slug": "military-action-against-saudi-oil-pipeline-east-west-byptptpt-20261127",
-   "createdAt": "2026-11-27T22:04:33.837017Z",
-   "endDate": "2027-01-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/saudi-oil-pipeline-east-west-restarts-byptptpt-K7iGFsFHJcu_.jpg",
-   "volume": 370.008182,
-   "tags": [
-    "Oil",
-    "Iran",
-    "Yemen",
-    "Houthis"
-   ],
-   "outcomes": [
-    [
-     "December 31",
-     0.485
-    ],
-    [
-     "December 15",
-     0.24
-    ]
-   ],
-   "nMarkets": 2
-  },
-  {
-   "id": "1470179",
-   "title": "Next General Secretary of the Chinese Communist Party?",
-   "slug": "next-general-secretary-of-the-chinese-communist-party",
-   "createdAt": "2026-11-27T22:02:10.604011Z",
-   "endDate": "2028-01-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/who-will-xi-jinping-purge-in-2026-tSQa4Zrbct59.jpg",
-   "volume": 3679.844472,
-   "tags": [
-    "Xi",
-    "China",
-    "World",
-    "purges"
-   ],
-   "outcomes": [
-    [
-     "Xi Jinping",
-     0.945
-    ],
-    [
-     "Person A",
-     0.5
-    ],
-    [
-     "Person B",
-     0.5
-    ]
-   ],
-   "nMarkets": 64
   }
  ]
 }

@@ -1,6 +1,441 @@
 {
- "generatedAt": "2026-12-12T19:06:53.558102+00:00",
+ "generatedAt": "2026-12-13T18:40:26.550913+00:00",
  "questions": [
+  {
+   "id": "1554803",
+   "title": "Republican Senate seats after the 2028 election?",
+   "slug": "republican-senate-seats-after-the-2028-election",
+   "createdAt": "2026-12-13T13:27:35.692566Z",
+   "endDate": "2028-11-07T17:00:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-republicans-lose-a-seat-in-the-us-senate-for-any-state-trump-won-in-2024-36T8qr8R2Va9.jpg",
+   "volume": 182.123816,
+   "tags": [
+    "Congress",
+    "Politics",
+    "Elections",
+    "US Election"
+   ],
+   "outcomes": [
+    [
+     "40",
+     0.14
+    ],
+    [
+     "42",
+     0.125
+    ],
+    [
+     "41",
+     0.12
+    ]
+   ],
+   "nMarkets": 13
+  },
+  {
+   "id": "1554773",
+   "title": "2028 Vermont Senate Election Winner",
+   "slug": "2028-vermont-senate-election-winner",
+   "createdAt": "2026-12-13T13:22:10.55432Z",
+   "endDate": "2028-11-08T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/j-4320664233.png",
+   "volume": 31.752685,
+   "tags": [
+    "Senate",
+    "vermont",
+    "Politics",
+    "Elections"
+   ],
+   "outcomes": [
+    [
+     "Democrat",
+     0.91
+    ],
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Republican",
+     0.06
+    ]
+   ],
+   "nMarkets": 3
+  },
+  {
+   "id": "1554772",
+   "title": "2028 Illinois Senate Election Winner",
+   "slug": "2028-illinois-senate-election-winner",
+   "createdAt": "2026-12-13T13:21:43.938633Z",
+   "endDate": "2028-11-08T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/illinois-senate-election-winner-BXxYPjV_YRfY.png",
+   "volume": 0.0,
+   "tags": [
+    "Senate",
+    "Illinois",
+    "Politics",
+    "Elections"
+   ],
+   "outcomes": [
+    [
+     "Democrat",
+     0.92
+    ],
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Republican",
+     0.065
+    ]
+   ],
+   "nMarkets": 3
+  },
+  {
+   "id": "1554771",
+   "title": "2028 Hawaii Senate Election Winner",
+   "slug": "2028-hawaii-senate-election-winner",
+   "createdAt": "2026-12-13T13:20:41.510224Z",
+   "endDate": "2028-11-08T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/hw-e50fb783e6.png",
+   "volume": 62.0,
+   "tags": [
+    "Hawaii",
+    "Senate",
+    "Politics",
+    "Elections"
+   ],
+   "outcomes": [
+    [
+     "Democrat",
+     0.91
+    ],
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Republican",
+     0.09
+    ]
+   ],
+   "nMarkets": 3
+  },
+  {
+   "id": "1554770",
+   "title": "2028 South Dakota Senate Election Winner",
+   "slug": "2028-south-dakota-senate-election-winner",
+   "createdAt": "2026-12-13T13:20:12.755424Z",
+   "endDate": "2028-11-08T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/d-a69febd8f0.png",
+   "volume": 0.0,
+   "tags": [
+    "Senate",
+    "Politics",
+    "Elections",
+    "US Election"
+   ],
+   "outcomes": [
+    [
+     "Republican",
+     0.915
+    ],
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Democrat",
+     0.065
+    ]
+   ],
+   "nMarkets": 3
+  },
+  {
+   "id": "1554727",
+   "title": "Raphael Warnock 2028 election exact outcome?",
+   "slug": "raphael-warnock-2028-election-exact-outcome",
+   "createdAt": "2026-12-13T13:06:24.929223Z",
+   "endDate": "2028-11-08T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/Raphael_Warnock.png",
+   "volume": 170.0,
+   "tags": [
+    "Politics",
+    "Elections",
+    "US Election",
+    "2028 Election"
+   ],
+   "outcomes": [
+    [
+     "Doesn't announce Dem run before 2028",
+     0.57
+    ],
+    [
+     "Runs and loses Dem nomination",
+     0.425
+    ],
+    [
+     "Wins Dem nomination and loses general",
+     0.055
+    ]
+   ],
+   "nMarkets": 4
+  },
+  {
+   "id": "1554639",
+   "title": "Will the Doomsday Clock move 30+ seconds closer to midnight?",
+   "slug": "will-the-doomsday-clock-move-30-seconds-closer-to-midnight-20261211",
+   "createdAt": "2026-12-13T12:49:21.722121Z",
+   "endDate": "2027-04-01T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/doomsday+clock.png",
+   "volume": 48.244666,
+   "tags": [
+    "Culture",
+    "Politics",
+    "Geopolitics"
+   ],
+   "outcomes": [
+    [
+     "No",
+     0.945
+    ],
+    [
+     "Yes",
+     0.055
+    ]
+   ],
+   "nMarkets": 1
+  },
+  {
+   "id": "1554637",
+   "title": "How much will the Doomsday Clock move?",
+   "slug": "how-much-will-the-doomsday-clock-move-20261211",
+   "createdAt": "2026-12-13T12:49:05.979832Z",
+   "endDate": "2027-04-01T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/doomsday+clock.png",
+   "volume": 355.3,
+   "tags": [
+    "Culture",
+    "Politics",
+    "Geopolitics"
+   ],
+   "outcomes": [
+    [
+     "5\u20136 seconds closer",
+     0.355
+    ],
+    [
+     "1\u20132 seconds closer",
+     0.205
+    ],
+    [
+     "3\u20134 seconds closer",
+     0.205
+    ]
+   ],
+   "nMarkets": 8
+  },
+  {
+   "id": "1554636",
+   "title": "Will the Doomsday Clock move closer to midnight?",
+   "slug": "will-the-doomsday-clock-move-closer-to-midnight-20261211",
+   "createdAt": "2026-12-13T12:48:44.781989Z",
+   "endDate": "2027-04-01T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/doomsday+clock.png",
+   "volume": 3165.20964,
+   "tags": [
+    "Culture",
+    "Politics",
+    "Geopolitics"
+   ],
+   "outcomes": [
+    [
+     "Yes",
+     0.845
+    ],
+    [
+     "No",
+     0.155
+    ]
+   ],
+   "nMarkets": 1
+  },
+  {
+   "id": "1554603",
+   "title": "Trump announces China tariff decrease by December 18?",
+   "slug": "trump-announces-china-tariff-decrease-by-december-18",
+   "createdAt": "2026-12-13T12:40:49.961353Z",
+   "endDate": "2026-12-19T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/trump-xi-summit-what-will-trump-announce-by-may-22-dnHPwUKytUMR.jpg",
+   "volume": 107.633588,
+   "tags": [
+    "China",
+    "Tariffs",
+    "Politics",
+    "Trade War"
+   ],
+   "outcomes": [
+    [
+     "No",
+     0.9
+    ],
+    [
+     "Yes",
+     0.1
+    ]
+   ],
+   "nMarkets": 1
+  },
+  {
+   "id": "1554560",
+   "title": "Will the Spanish government pardon \u00c1lvaro Garc\u00eda Ortiz by...?",
+   "slug": "will-the-spanish-government-pardon-alvaro-garcia-ortiz-by",
+   "createdAt": "2026-12-13T12:28:06.78617Z",
+   "endDate": "2028-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/garcia-ortiz-pardon-alvaro-garcia-ortiz-ec0d9852b2.jpg",
+   "volume": 3876.662432,
+   "tags": [
+    "Spain",
+    "World",
+    "Courts",
+    "pardon"
+   ],
+   "outcomes": [
+    [
+     "December 31, 2027",
+     0.505
+    ],
+    [
+     "June 30, 2027",
+     0.435
+    ],
+    [
+     "March 31, 2027",
+     0.42
+    ]
+   ],
+   "nMarkets": 4
+  },
+  {
+   "id": "1554520",
+   "title": "Who will win the Sanremo 2027 Cover Night?",
+   "slug": "who-will-win-the-sanremo-2027-cover-night",
+   "createdAt": "2026-12-13T12:12:36.857013Z",
+   "endDate": "2027-02-19T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/sanremo-2027-event-4e7d215a27.jpg",
+   "volume": 0.0,
+   "tags": [
+    "Italy",
+    "Music",
+    "Culture",
+    "sanremo"
+   ],
+   "outcomes": [
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Annalisa",
+     0.145
+    ],
+    [
+     "Achille Lauro",
+     0.1
+    ]
+   ],
+   "nMarkets": 26
+  },
+  {
+   "id": "1554519",
+   "title": "Who will win Sanremo 2027?",
+   "slug": "who-will-win-sanremo-2027",
+   "createdAt": "2026-12-13T12:12:33.634801Z",
+   "endDate": "2027-02-21T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/sanremo-2027-event-4e7d215a27.jpg",
+   "volume": 20.0,
+   "tags": [
+    "Italy",
+    "Music",
+    "Culture",
+    "sanremo"
+   ],
+   "outcomes": [
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Achille Lauro",
+     0.165
+    ],
+    [
+     "Annalisa",
+     0.135
+    ]
+   ],
+   "nMarkets": 26
+  },
+  {
+   "id": "1554518",
+   "title": "Who will represent Italy at Eurovision 2027?",
+   "slug": "who-will-represent-italy-at-eurovision-2027",
+   "createdAt": "2026-12-13T12:12:28.594255Z",
+   "endDate": "2027-02-20T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-italy-win-eurovision-2026-k53NnOjBwG1Y.png",
+   "volume": 0.0,
+   "tags": [
+    "Italy",
+    "Music",
+    "Culture",
+    "sanremo"
+   ],
+   "outcomes": [
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Achille Lauro",
+     0.15
+    ],
+    [
+     "Annalisa",
+     0.145
+    ]
+   ],
+   "nMarkets": 26
+  },
+  {
+   "id": "1554213",
+   "title": "Next President of Israel?",
+   "slug": "next-president-of-israel",
+   "createdAt": "2026-12-13T10:39:56.193474Z",
+   "endDate": "2029-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/flag+israel.png",
+   "volume": 383.47918400000003,
+   "tags": [
+    "Israel",
+    "Politics",
+    "Elections",
+    "Main Election"
+   ],
+   "outcomes": [
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Benjamin Netanyahu",
+     0.215
+    ],
+    [
+     "Yuli Edelstein",
+     0.085
+    ]
+   ],
+   "nMarkets": 34
+  },
   {
    "id": "1550685",
    "title": "What will Trump say during his G20 press conference?",

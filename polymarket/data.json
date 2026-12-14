@@ -1,6 +1,162 @@
 {
- "generatedAt": "2026-12-13T18:40:26.550913+00:00",
+ "generatedAt": "2026-12-14T20:13:46.341772+00:00",
  "questions": [
+  {
+   "id": "1560714",
+   "title": "Stripe IPO by ___?",
+   "slug": "stripe-ipo-by",
+   "createdAt": "2026-12-14T15:29:44.14864Z",
+   "endDate": "2028-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/stripe-ipo-in-2025-GG3PqVSh0Iil.png",
+   "volume": 0.0,
+   "tags": [
+    "IPO",
+    "IPOs",
+    "Stripe",
+    "Finance"
+   ],
+   "outcomes": [
+    [
+     "December 31, 2027",
+     0.52
+    ],
+    [
+     "June 30, 2027",
+     0.51
+    ]
+   ],
+   "nMarkets": 2
+  },
+  {
+   "id": "1560713",
+   "title": "Revolut IPO by ___?",
+   "slug": "revolut-ipo-by",
+   "createdAt": "2026-12-14T15:29:34.338099Z",
+   "endDate": "2028-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/revolut-ipo-before-2027-IfFF_Y0Lgp4t.png",
+   "volume": 0.0,
+   "tags": [
+    "IPO",
+    "IPOs",
+    "Finance",
+    "Revolut"
+   ],
+   "outcomes": [
+    [
+     "December 31, 2027",
+     0.53
+    ],
+    [
+     "June 30, 2027",
+     0.49
+    ]
+   ],
+   "nMarkets": 2
+  },
+  {
+   "id": "1560712",
+   "title": "Ramp IPO by ___?",
+   "slug": "ramp-ipo-by",
+   "createdAt": "2026-12-14T15:29:10.735536Z",
+   "endDate": "2028-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/ramp-ipo-in-2025-BH71iQdWUZ7P.png",
+   "volume": 0.0,
+   "tags": [
+    "IPO",
+    "IPOs",
+    "Finance",
+    "Big Tech"
+   ],
+   "outcomes": [
+    [
+     "December 31, 2027",
+     0.21
+    ],
+    [
+     "June 30, 2027",
+     0.095
+    ]
+   ],
+   "nMarkets": 2
+  },
+  {
+   "id": "1560708",
+   "title": "Anduril IPO by ___?",
+   "slug": "anduril-ipo-by",
+   "createdAt": "2026-12-14T15:28:57.744432Z",
+   "endDate": "2028-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/anduril-ipo-in-2025-jjiEGWY2PI37.png",
+   "volume": 0.0,
+   "tags": [
+    "IPO",
+    "IPOs",
+    "Anduril",
+    "Finance"
+   ],
+   "outcomes": [
+    [
+     "December 31, 2027",
+     0.155
+    ],
+    [
+     "June 30, 2027",
+     0.095
+    ]
+   ],
+   "nMarkets": 2
+  },
+  {
+   "id": "1560707",
+   "title": "Perplexity IPO by ___?",
+   "slug": "perplexity-ipo-by",
+   "createdAt": "2026-12-14T15:28:40.4459Z",
+   "endDate": "2028-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/-perplexity-874411c851.jpg",
+   "volume": 0.0,
+   "tags": [
+    "AI",
+    "IPO",
+    "IPOs",
+    "Finance"
+   ],
+   "outcomes": [
+    [
+     "December 31, 2027",
+     0.255
+    ],
+    [
+     "June 30, 2027",
+     0.11
+    ]
+   ],
+   "nMarkets": 2
+  },
+  {
+   "id": "1560706",
+   "title": "Databricks IPO by ___?",
+   "slug": "databricks-ipo-by",
+   "createdAt": "2026-12-14T15:27:50.417248Z",
+   "endDate": "2028-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/databricks-ipo-in-2025-WZT_juwaYKmp.png",
+   "volume": 0.0,
+   "tags": [
+    "AI",
+    "IPO",
+    "IPOs",
+    "Finance"
+   ],
+   "outcomes": [
+    [
+     "December 31, 2027",
+     0.265
+    ],
+    [
+     "June 30, 2027",
+     0.125
+    ]
+   ],
+   "nMarkets": 2
+  },
   {
    "id": "1554803",
    "title": "Republican Senate seats after the 2028 election?",
@@ -3440,122 +3596,6 @@
     ]
    ],
    "nMarkets": 25
-  },
-  {
-   "id": "1483354",
-   "title": "Belgian government falls by...?",
-   "slug": "belgian-government-falls-by",
-   "createdAt": "2026-11-30T10:23:07.833113Z",
-   "endDate": "2027-07-01T03:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/belgium-snap-election-called-by-december-31-belgium-flag-13f8e539fc.jpg",
-   "volume": 3743.2867300000003,
-   "tags": [
-    "World",
-    "Europe",
-    "Belgium",
-    "Politics"
-   ],
-   "outcomes": [
-    [
-     "June 30, 2027",
-     0.385
-    ],
-    [
-     "March 31, 2027",
-     0.275
-    ],
-    [
-     "December 31, 2026",
-     0.145
-    ]
-   ],
-   "nMarkets": 3
-  },
-  {
-   "id": "1482030",
-   "title": "Will RSA-2048 be factored by...?",
-   "slug": "will-rsa-2048-be-factored-by",
-   "createdAt": "2026-11-30T03:22:55.909943Z",
-   "endDate": "2028-01-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-rsa-2048-be-factored-by-aF8iWGax7or_.png",
-   "volume": 38648.580924,
-   "tags": [
-    "AI",
-    "Tech",
-    "Crypto",
-    "Science"
-   ],
-   "outcomes": [
-    [
-     "December 31, 2028",
-     0.5
-    ],
-    [
-     "December 31, 2027",
-     0.115
-    ],
-    [
-     "March 31, 2027",
-     0.11
-    ]
-   ],
-   "nMarkets": 4
-  },
-  {
-   "id": "1481853",
-   "title": "Netanyahu Alternate Prime Minister by February 28?",
-   "slug": "will-benjamin-netanyahu-be-alternate-prime-minister-of-israel-by-february-28-2027",
-   "createdAt": "2026-11-30T02:17:36.017852Z",
-   "endDate": "2027-03-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/flag+israel.png",
-   "volume": 1543.7927789999999,
-   "tags": [
-    "World",
-    "Israel",
-    "Politics",
-    "Elections"
-   ],
-   "outcomes": [
-    [
-     "No",
-     0.87
-    ],
-    [
-     "Yes",
-     0.13
-    ]
-   ],
-   "nMarkets": 1
-  },
-  {
-   "id": "1481835",
-   "title": "Netanyahu-Eisenkot rotation deal signed by...?",
-   "slug": "netanyahu-eisenkot-rotation-deal-signed-by",
-   "createdAt": "2026-11-30T02:13:59.960261Z",
-   "endDate": "2027-01-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/flag+israel.png",
-   "volume": 5255.006064,
-   "tags": [
-    "World",
-    "Israel",
-    "Politics",
-    "Elections"
-   ],
-   "outcomes": [
-    [
-     "December 31",
-     0.12
-    ],
-    [
-     "December 6",
-     0.036
-    ],
-    [
-     "December 15",
-     0.031
-    ]
-   ],
-   "nMarkets": 3
   }
  ]
 }

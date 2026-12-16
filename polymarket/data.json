@@ -1,6 +1,559 @@
 {
- "generatedAt": "2026-12-15T23:56:51.814638+00:00",
+ "generatedAt": "2026-12-16T14:58:31.445677+00:00",
  "questions": [
+  {
+   "id": "1569264",
+   "title": "2028 Oklahoma Senate Election Winner",
+   "slug": "2028-oklahoma-senate-election-winner",
+   "createdAt": "2026-12-16T02:46:48.666073Z",
+   "endDate": "2028-11-08T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/z-81f0312be2.png",
+   "volume": 228.173914,
+   "tags": [
+    "Senate",
+    "oklahoma",
+    "Politics",
+    "Elections"
+   ],
+   "outcomes": [
+    [
+     "Republican",
+     0.645
+    ],
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Democrat",
+     0.175
+    ]
+   ],
+   "nMarkets": 3
+  },
+  {
+   "id": "1569263",
+   "title": "2028 Missouri Senate Election Winner",
+   "slug": "2028-missouri-senate-election-winner",
+   "createdAt": "2026-12-16T02:46:40.751819Z",
+   "endDate": "2028-11-08T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/missouri-senate-election-winner-3a7d2081-b967-45b1-9bcf-5a2f1e71dcbb.png",
+   "volume": 240.04762,
+   "tags": [
+    "Senate",
+    "Missouri",
+    "Politics",
+    "Elections"
+   ],
+   "outcomes": [
+    [
+     "Republican",
+     0.775
+    ],
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Democrat",
+     0.205
+    ]
+   ],
+   "nMarkets": 3
+  },
+  {
+   "id": "1569262",
+   "title": "2028 Louisiana Senate Election Winner",
+   "slug": "2028-louisiana-senate-election-winner",
+   "createdAt": "2026-12-16T02:46:29.056385Z",
+   "endDate": "2028-11-08T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/g-d86250fdcf.png",
+   "volume": 50.0,
+   "tags": [
+    "Senate",
+    "Politics",
+    "Elections",
+    "Louisiana"
+   ],
+   "outcomes": [
+    [
+     "Republican",
+     0.72
+    ],
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Democrat",
+     0.255
+    ]
+   ],
+   "nMarkets": 3
+  },
+  {
+   "id": "1569261",
+   "title": "2028 California Senate Election Winner",
+   "slug": "2028-california-senate-election-winner",
+   "createdAt": "2026-12-16T02:46:18.70392Z",
+   "endDate": "2028-11-08T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/california-senate-election-winner-0c35d707-d8ae-40c7-8982-a6ec163d864b.png",
+   "volume": 163.3,
+   "tags": [
+    "Senate",
+    "Politics",
+    "Elections",
+    "California"
+   ],
+   "outcomes": [
+    [
+     "Democrat",
+     0.815
+    ],
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Republican",
+     0.16
+    ]
+   ],
+   "nMarkets": 3
+  },
+  {
+   "id": "1569260",
+   "title": "2028 Arkansas Senate Election Winner",
+   "slug": "2028-arkansas-senate-election-winner",
+   "createdAt": "2026-12-16T02:45:44.116159Z",
+   "endDate": "2028-11-08T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/arkansas-senate-election-winner-yQ3PLofgHGlc.png",
+   "volume": 40.0,
+   "tags": [
+    "Senate",
+    "arkansas",
+    "Politics",
+    "Elections"
+   ],
+   "outcomes": [
+    [
+     "Republican",
+     0.515
+    ],
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Democrat",
+     0.495
+    ]
+   ],
+   "nMarkets": 3
+  },
+  {
+   "id": "1569259",
+   "title": "2028 New York Senate Republican Primary Winner",
+   "slug": "2028-new-york-senate-republican-primary-winner",
+   "createdAt": "2026-12-16T02:45:37.446496Z",
+   "endDate": "2028-06-28T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/state_flags/NY.png",
+   "volume": 0.0,
+   "tags": [
+    "New York",
+    "Politics",
+    "Elections",
+    "Primaries"
+   ],
+   "outcomes": [
+    [
+     "Mike Lawler",
+     0.525
+    ],
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Nicole Malliotakis",
+     0.495
+    ]
+   ],
+   "nMarkets": 12
+  },
+  {
+   "id": "1569258",
+   "title": "2028 New Hampshire Senate Republican Primary Winner",
+   "slug": "2028-new-hampshire-senate-republican-primary-winner",
+   "createdAt": "2026-12-16T02:45:27.619935Z",
+   "endDate": "2028-09-13T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/hn-36333d31b8.png",
+   "volume": 0.0,
+   "tags": [
+    "Politics",
+    "Elections",
+    "Primaries",
+    "US Election"
+   ],
+   "outcomes": [
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "John E. Sununu",
+     0.475
+    ],
+    [
+     "Chris Sununu",
+     0.47
+    ]
+   ],
+   "nMarkets": 7
+  },
+  {
+   "id": "1569257",
+   "title": "2028 Nevada Senate Republican Primary Winner",
+   "slug": "2028-nevada-senate-republican-primary-winner",
+   "createdAt": "2026-12-16T02:45:20.107322Z",
+   "endDate": "2028-06-14T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/state_flags/NV.png",
+   "volume": 0.0,
+   "tags": [
+    "Nevada",
+    "Politics",
+    "Elections",
+    "Primaries"
+   ],
+   "outcomes": [
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Sam Brown",
+     0.495
+    ],
+    [
+     "Stavros Anthony",
+     0.495
+    ]
+   ],
+   "nMarkets": 6
+  },
+  {
+   "id": "1569102",
+   "title": "Bird flu (HPAI) confirmed in an Iowa commercial flock by...?",
+   "slug": "bird-flu-hpai-confirmed-in-an-iowa-commercial-flock-by",
+   "createdAt": "2026-12-16T01:57:28.367375Z",
+   "endDate": "2027-03-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/100-bird-flu-cases-in-us-before-april-_od28JG2gybG.jpg",
+   "volume": 1134.367313,
+   "tags": [
+    "H5N1",
+    "Iowa",
+    "Science",
+    "Bird Flu"
+   ],
+   "outcomes": [
+    [
+     "January 31, 2027",
+     0.52
+    ],
+    [
+     "February 28, 2027",
+     0.37
+    ]
+   ],
+   "nMarkets": 2
+  },
+  {
+   "id": "1569075",
+   "title": "Highest AI model score on the Vals Index by June 30?",
+   "slug": "highest-ai-model-score-on-the-vals-index-by-june-30",
+   "createdAt": "2026-12-16T01:49:05.159658Z",
+   "endDate": "2027-07-01T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/vals-labs-vals-be67cf6c68.jpg",
+   "volume": 1308.1,
+   "tags": [
+    "AI",
+    "Tech",
+    "AI Benchmarks"
+   ],
+   "outcomes": [
+    [
+     "75%",
+     0.735
+    ],
+    [
+     "80%",
+     0.505
+    ],
+    [
+     "85%",
+     0.255
+    ]
+   ],
+   "nMarkets": 4
+  },
+  {
+   "id": "1569074",
+   "title": "Highest AI model score on the Vals Index by March 31?",
+   "slug": "highest-ai-model-score-on-the-vals-index-by-march-31",
+   "createdAt": "2026-12-16T01:48:53.438363Z",
+   "endDate": "2027-04-01T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/vals-labs-vals-be67cf6c68.jpg",
+   "volume": 511.19,
+   "tags": [
+    "AI",
+    "Tech",
+    "AI Benchmarks"
+   ],
+   "outcomes": [
+    [
+     "75%",
+     0.67
+    ],
+    [
+     "80%",
+     0.285
+    ],
+    [
+     "85%",
+     0.105
+    ]
+   ],
+   "nMarkets": 4
+  },
+  {
+   "id": "1569073",
+   "title": "Open-weights model on Vals Index top __ by March 31?",
+   "slug": "open-weights-model-on-vals-index-top-by-march-31",
+   "createdAt": "2026-12-16T01:48:17.084021Z",
+   "endDate": "2027-04-01T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/vals-labs-vals-be67cf6c68.jpg",
+   "volume": 204.0,
+   "tags": [
+    "AI",
+    "Tech",
+    "AI Benchmarks"
+   ],
+   "outcomes": [
+    [
+     "Top 10",
+     0.295
+    ],
+    [
+     "Top 5",
+     0.19
+    ],
+    [
+     "Top 3",
+     0.125
+    ]
+   ],
+   "nMarkets": 4
+  },
+  {
+   "id": "1569072",
+   "title": "Which company will be first to reach 80% on the Vals Index by June 30?",
+   "slug": "which-company-will-be-first-to-reach-80-on-the-vals-index-by-june-30",
+   "createdAt": "2026-12-16T01:45:28.905644Z",
+   "endDate": "2027-07-01T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/vals-labs-vals-be67cf6c68.jpg",
+   "volume": 127.0,
+   "tags": [
+    "AI",
+    "Tech",
+    "AI Benchmarks"
+   ],
+   "outcomes": [
+    [
+     "None by June 30",
+     0.51
+    ],
+    [
+     "Anthropic",
+     0.5
+    ],
+    [
+     "Other",
+     0.5
+    ]
+   ],
+   "nMarkets": 17
+  },
+  {
+   "id": "1569049",
+   "title": "Will any AI model reach 80% on the Vals Index by...?",
+   "slug": "will-any-ai-model-reach-80-on-the-vals-index-by",
+   "createdAt": "2026-12-16T01:44:16.36378Z",
+   "endDate": "2027-04-01T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/vals-labs-vals-be67cf6c68.jpg",
+   "volume": 978.768523,
+   "tags": [
+    "AI",
+    "Tech",
+    "AI Benchmarks"
+   ],
+   "outcomes": [
+    [
+     "March 31, 2027",
+     0.235
+    ],
+    [
+     "January 31, 2027",
+     0.086
+    ],
+    [
+     "December 31, 2026",
+     0.07
+    ]
+   ],
+   "nMarkets": 3
+  },
+  {
+   "id": "1569048",
+   "title": "Best AI Lab on Vals Science Index end of January?",
+   "slug": "best-ai-lab-on-vals-science-index-end-of-january",
+   "createdAt": "2026-12-16T01:42:47.96224Z",
+   "endDate": "2027-02-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/vals-labs-vals-be67cf6c68.jpg",
+   "volume": 80.08,
+   "tags": [
+    "AI",
+    "Tech",
+    "AI Rankings"
+   ],
+   "outcomes": [
+    [
+     "Xiaomi",
+     0.5
+    ],
+    [
+     "StepFun",
+     0.5
+    ],
+    [
+     "Other",
+     0.5
+    ]
+   ],
+   "nMarkets": 15
+  },
+  {
+   "id": "1569047",
+   "title": "Best AI Lab on Vals Science Index end of December?",
+   "slug": "best-ai-lab-on-vals-science-index-end-of-december",
+   "createdAt": "2026-12-16T01:42:40.484249Z",
+   "endDate": "2027-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/vals-labs-vals-be67cf6c68.jpg",
+   "volume": 80.04,
+   "tags": [
+    "AI",
+    "Tech",
+    "AI Rankings"
+   ],
+   "outcomes": [
+    [
+     "Reflection",
+     0.5
+    ],
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "DeepSeek",
+     0.499
+    ]
+   ],
+   "nMarkets": 15
+  },
+  {
+   "id": "1569046",
+   "title": "Best AI Lab on Vals Index end of January?",
+   "slug": "best-ai-lab-on-vals-index-end-of-january",
+   "createdAt": "2026-12-16T01:42:19.113893Z",
+   "endDate": "2027-02-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/vals-labs-vals-be67cf6c68.jpg",
+   "volume": 100.1,
+   "tags": [
+    "AI",
+    "Tech",
+    "AI Rankings"
+   ],
+   "outcomes": [
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "MiniMax",
+     0.455
+    ],
+    [
+     "DeepSeek",
+     0.455
+    ]
+   ],
+   "nMarkets": 16
+  },
+  {
+   "id": "1569044",
+   "title": "Best AI Lab on Vals Index end of December?",
+   "slug": "best-ai-lab-on-vals-index-end-of-december",
+   "createdAt": "2026-12-16T01:41:43.411702Z",
+   "endDate": "2027-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/vals-labs-vals-be67cf6c68.jpg",
+   "volume": 1692.380595,
+   "tags": [
+    "AI",
+    "Tech",
+    "AI Rankings"
+   ],
+   "outcomes": [
+    [
+     "OpenAI",
+     0.55
+    ],
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Anthropic",
+     0.33
+    ]
+   ],
+   "nMarkets": 16
+  },
+  {
+   "id": "1568690",
+   "title": "Who will win the 2026 Golf Channel Games?",
+   "slug": "golf-channel-games-2026-who-will-win",
+   "createdAt": "2026-12-16T00:00:04.350218Z",
+   "endDate": "2026-12-17T12:00:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/league-images/golf-v2.png",
+   "volume": 0.0,
+   "tags": [
+    "Golf",
+    "Sports",
+    "Rory McIlroy",
+    "Scottie Scheffler"
+   ],
+   "outcomes": [
+    [
+     "Team McIlroy",
+     0.5
+    ],
+    [
+     "Team Scheffler",
+     0.5
+    ]
+   ],
+   "nMarkets": 1
+  },
   {
    "id": "1568456",
    "title": "Luigi Mangione federal prison sentence?",

@@ -1,6 +1,362 @@
 {
- "generatedAt": "2026-12-16T14:58:31.445677+00:00",
+ "generatedAt": "2026-12-17T10:42:01.113231+00:00",
  "questions": [
+  {
+   "id": "1575605",
+   "title": "How Many House Members Vote to Override Trump's Veto of Epstein Files Transparency Act II?",
+   "slug": "how-many-house-members-vote-to-override-trumps-veto-of-epstein-files-transparency-act-ii",
+   "createdAt": "2026-12-17T05:40:55.764636Z",
+   "endDate": "2027-01-04T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/trump-vetoes-epstein-disclosure-billresolution-in-2025-XCwZxhhJw6fM.jpg",
+   "volume": 9818.502813,
+   "tags": [
+    "Trump",
+    "Epstein",
+    "Congress",
+    "Politics"
+   ],
+   "outcomes": [
+    [
+     "340+",
+     0.93
+    ],
+    [
+     "350+",
+     0.86
+    ],
+    [
+     "360+",
+     0.8
+    ]
+   ],
+   "nMarkets": 9
+  },
+  {
+   "id": "1575317",
+   "title": "Senate Votes to Override Trump's Veto of Epstein Files Transparency Act II?",
+   "slug": "senate-votes-to-override-trumps-veto-of-epstein-files-transparency-act-ii",
+   "createdAt": "2026-12-17T05:04:54.81147Z",
+   "endDate": "2027-01-04T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/trump-vetoes-epstein-disclosure-billresolution-in-2025-XCwZxhhJw6fM.jpg",
+   "volume": 10211.37031,
+   "tags": [
+    "Trump",
+    "Epstein",
+    "Congress",
+    "Politics"
+   ],
+   "outcomes": [
+    [
+     "Yes",
+     0.865
+    ],
+    [
+     "No",
+     0.135
+    ]
+   ],
+   "nMarkets": 1
+  },
+  {
+   "id": "1575316",
+   "title": "House Votes to Override Trump's Veto of Epstein Files Transparency Act II?",
+   "slug": "house-votes-to-override-trumps-veto-of-epstein-files-transparency-act-ii",
+   "createdAt": "2026-12-17T05:04:40.410974Z",
+   "endDate": "2027-01-04T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/trump-vetoes-epstein-disclosure-billresolution-in-2025-XCwZxhhJw6fM.jpg",
+   "volume": 8997.531062,
+   "tags": [
+    "Trump",
+    "Epstein",
+    "Congress",
+    "Politics"
+   ],
+   "outcomes": [
+    [
+     "Yes",
+     0.949
+    ],
+    [
+     "No",
+     0.051
+    ]
+   ],
+   "nMarkets": 1
+  },
+  {
+   "id": "1575315",
+   "title": "Congress Overrides Trump's Veto of Epstein Files Transparency Act II?",
+   "slug": "congress-overrides-trumps-veto-of-epstein-files-transparency-act-ii",
+   "createdAt": "2026-12-17T05:04:11.24958Z",
+   "endDate": "2027-01-04T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/trump-vetoes-epstein-disclosure-billresolution-in-2025-XCwZxhhJw6fM.jpg",
+   "volume": 15462.29727,
+   "tags": [
+    "Trump",
+    "Epstein",
+    "Congress",
+    "Politics"
+   ],
+   "outcomes": [
+    [
+     "Yes",
+     0.865
+    ],
+    [
+     "No",
+     0.135
+    ]
+   ],
+   "nMarkets": 1
+  },
+  {
+   "id": "1574069",
+   "title": "Best AI Lab on Vals RSI Index end of January?",
+   "slug": "best-ai-lab-on-vals-rsi-index-end-of-january",
+   "createdAt": "2026-12-16T22:58:04.845016Z",
+   "endDate": "2027-02-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/vals-labs-vals-be67cf6c68.jpg",
+   "volume": 8.733931,
+   "tags": [
+    "AI",
+    "Tech",
+    "AI Rankings"
+   ],
+   "outcomes": [
+    [
+     "Anthropic",
+     0.77
+    ],
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "OpenAI",
+     0.14
+    ]
+   ],
+   "nMarkets": 10
+  },
+  {
+   "id": "1574068",
+   "title": "Best AI Lab on Vals RSI Index end of December?",
+   "slug": "best-ai-lab-on-vals-rsi-index-end-of-december",
+   "createdAt": "2026-12-16T22:57:58.320281Z",
+   "endDate": "2027-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/vals-labs-vals-be67cf6c68.jpg",
+   "volume": 96.5,
+   "tags": [
+    "AI",
+    "Tech",
+    "AI Rankings"
+   ],
+   "outcomes": [
+    [
+     "Anthropic",
+     0.845
+    ],
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Google",
+     0.085
+    ]
+   ],
+   "nMarkets": 10
+  },
+  {
+   "id": "1574056",
+   "title": "Which Cubans will visit T\u00fcrkiye by June 30, 2027?",
+   "slug": "which-cubans-will-visit-turkiye-by-june-30-2027",
+   "createdAt": "2026-12-16T22:53:27.110612Z",
+   "endDate": "2027-07-01T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/cuban-regime-falls-in-2026-MKyeGIfY1O2c.jpg",
+   "volume": 359.989283,
+   "tags": [
+    "Cuba",
+    "Trump",
+    "World",
+    "Turkey"
+   ],
+   "outcomes": [
+    [
+     "Miguel D\u00edaz-Canel",
+     0.125
+    ],
+    [
+     "Roberto Morales Ojeda",
+     0.115
+    ],
+    [
+     "Manuel Marrero Cruz",
+     0.11
+    ]
+   ],
+   "nMarkets": 12
+  },
+  {
+   "id": "1574044",
+   "title": "Open-weight models above 50% of OpenRouter spend by December 31, 2027?",
+   "slug": "open-weight-models-above-50pct-of-openrouter-spend-by-december-31-2027",
+   "createdAt": "2026-12-16T22:52:24.655614Z",
+   "endDate": "2028-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/openrouter-token-usage-week-of-august-31-sIGmJXCjyDEV.jpg",
+   "volume": 377.397032,
+   "tags": [
+    "AI",
+    "Tech",
+    "openrouter",
+    "AI Rankings"
+   ],
+   "outcomes": [
+    [
+     "No",
+     0.53
+    ],
+    [
+     "Yes",
+     0.47
+    ]
+   ],
+   "nMarkets": 1
+  },
+  {
+   "id": "1574043",
+   "title": "Will fomo.family be acquired in 2027?",
+   "slug": "will-fomofamily-be-acquired-in-2027",
+   "createdAt": "2026-12-16T22:52:07.138991Z",
+   "endDate": "2028-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-fomofamily-launch-a-token-by-oKYLlu03QuRV.png",
+   "volume": 0.0,
+   "tags": [
+    "buy",
+    "Crypto",
+    "Earn 5%",
+    "Business"
+   ],
+   "outcomes": [
+    [
+     "Yes",
+     0.5
+    ],
+    [
+     "No",
+     0.5
+    ]
+   ],
+   "nMarkets": 1
+  },
+  {
+   "id": "1573954",
+   "title": "Will Starbucks acquire Chipotle in 2027?",
+   "slug": "will-starbucks-acquire-chipotle-in-2027",
+   "createdAt": "2026-12-16T22:18:57.850617Z",
+   "endDate": "2028-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-starbucks-acquire-chipotle-in-2026-TVoq7Qy-jz5E.jpg",
+   "volume": 11.21052,
+   "tags": [
+    "Earn 5%",
+    "Economy",
+    "Finance",
+    "acquire"
+   ],
+   "outcomes": [
+    [
+     "No",
+     0.815
+    ],
+    [
+     "Yes",
+     0.185
+    ]
+   ],
+   "nMarkets": 1
+  },
+  {
+   "id": "1573953",
+   "title": "T-Mobile US & SpaceX merger/acquisition announced by...?",
+   "slug": "t-mobile-us-spacex-mergeracquisition-announced-by",
+   "createdAt": "2026-12-16T22:17:21.818084Z",
+   "endDate": "2028-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/spcxtmus-50cb927239.png",
+   "volume": 8.0833,
+   "tags": [
+    "MA",
+    "Elon",
+    "SPCX",
+    "TMUS"
+   ],
+   "outcomes": [
+    [
+     "No",
+     0.53
+    ],
+    [
+     "Yes",
+     0.47
+    ]
+   ],
+   "nMarkets": 1
+  },
+  {
+   "id": "1573952",
+   "title": "NVIDIA above Jensen-return close ($165.05) by...?",
+   "slug": "nvidia-above-jensen-return-close-by",
+   "createdAt": "2026-12-16T22:16:28.244294Z",
+   "endDate": "2027-04-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/nvidia-log-a76bc5737f.png",
+   "volume": 6409.854852,
+   "tags": [
+    "NVDA",
+    "NVIDIA",
+    "Stocks",
+    "Finance"
+   ],
+   "outcomes": [
+    [
+     "March 31, 2027",
+     0.325
+    ],
+    [
+     "February 26, 2027",
+     0.255
+    ],
+    [
+     "January 29, 2027",
+     0.18
+    ]
+   ],
+   "nMarkets": 4
+  },
+  {
+   "id": "1573951",
+   "title": "Will Stripe acquire or merge with PayPal in 2027?",
+   "slug": "will-stripe-acquire-or-merge-with-paypal-in-2027",
+   "createdAt": "2026-12-16T22:16:05.193357Z",
+   "endDate": "2028-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-stripe-acquire-paypal-in-2026--gGYjppHStfU.png",
+   "volume": 1.04165,
+   "tags": [
+    "buy",
+    "Tech",
+    "Economy",
+    "Big Tech"
+   ],
+   "outcomes": [
+    [
+     "No",
+     0.72
+    ],
+    [
+     "Yes",
+     0.28
+    ]
+   ],
+   "nMarkets": 1
+  },
   {
    "id": "1569264",
    "title": "2028 Oklahoma Senate Election Winner",

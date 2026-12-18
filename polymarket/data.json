@@ -1,6 +1,378 @@
 {
- "generatedAt": "2026-12-17T10:42:01.113231+00:00",
+ "generatedAt": "2026-12-18T10:12:25.671945+00:00",
  "questions": [
+  {
+   "id": "1580032",
+   "title": "Serbia blames arms factory explosion on Russia by...?",
+   "slug": "serbia-blames-arms-factory-explosion-on-russia-byptptpt",
+   "createdAt": "2026-12-18T01:02:53.48259Z",
+   "endDate": "2027-07-01T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/serbia-blames-arms-factory-explosion-on-sabotage-by-QLpzqRt_SRU-.jpg",
+   "volume": 2742.459773,
+   "tags": [
+    "World",
+    "Europe",
+    "Russia",
+    "Serbia"
+   ],
+   "outcomes": [
+    [
+     "No",
+     0.765
+    ],
+    [
+     "Yes",
+     0.235
+    ]
+   ],
+   "nMarkets": 1
+  },
+  {
+   "id": "1580031",
+   "title": "Supreme Court Rules for Trump in E. Jean Carroll Case?",
+   "slug": "supreme-court-rules-for-trump-in-e-jean-carroll-case",
+   "createdAt": "2026-12-18T01:01:38.723217Z",
+   "endDate": "2027-08-01T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/how-many-scotus-justices-rule-in-favor-of-trumps-tarriffs-ysSaG6GurCGW.jpg",
+   "volume": 61.449274,
+   "tags": [
+    "Trump",
+    "Courts",
+    "SCOTUS",
+    "Judicial"
+   ],
+   "outcomes": [
+    [
+     "Yes",
+     0.665
+    ],
+    [
+     "No",
+     0.335
+    ]
+   ],
+   "nMarkets": 1
+  },
+  {
+   "id": "1579999",
+   "title": "UK replaces House of Lords with Senate by...?",
+   "slug": "uk-replaces-house-of-lords-with-senate-by",
+   "createdAt": "2026-12-18T01:00:11.143764Z",
+   "endDate": "2029-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/next-uk-election-when-ED7iLluoTiFU.png",
+   "volume": 930.909555,
+   "tags": [
+    "UK",
+    "Politics",
+    "Andy Burnham"
+   ],
+   "outcomes": [
+    [
+     "December 31, 2028",
+     0.075
+    ],
+    [
+     "December 31, 2027",
+     0.0545
+    ]
+   ],
+   "nMarkets": 2
+  },
+  {
+   "id": "1579971",
+   "title": "Next Nominee for US Secretary of State before 2028?",
+   "slug": "next-nominee-for-us-secretary-of-state",
+   "createdAt": "2026-12-18T00:49:37.975603Z",
+   "endDate": "2028-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-marco-rubio-win-the-2028-us-presidential-election-snF_pVUw4Ymx.png",
+   "volume": 378.994817,
+   "tags": [
+    "Trump",
+    "rubio",
+    "Politics",
+    "Trump Cabinet"
+   ],
+   "outcomes": [
+    [
+     "No nominee by Dec 31, 2027",
+     0.5
+    ],
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Sergio Gor",
+     0.17
+    ]
+   ],
+   "nMarkets": 10
+  },
+  {
+   "id": "1579970",
+   "title": "Will Trump veto another bill by February 1, 2027?",
+   "slug": "will-trump-veto-another-bill-by-february-1-2027",
+   "createdAt": "2026-12-18T00:48:45.767023Z",
+   "endDate": "2027-02-02T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-trump-veto-a-bill-by-february-1-2027-nCvlBkAkUQgJ.jpg",
+   "volume": 692.862632,
+   "tags": [
+    "veto",
+    "Trump",
+    "Congress",
+    "Politics"
+   ],
+   "outcomes": [
+    [
+     "Yes",
+     0.665
+    ],
+    [
+     "No",
+     0.335
+    ]
+   ],
+   "nMarkets": 1
+  },
+  {
+   "id": "1579969",
+   "title": "Michigan Republican Presidential Primary Winner 2028",
+   "slug": "michigan-presidential-republican-primary-winner-2028",
+   "createdAt": "2026-12-18T00:48:07.968961Z",
+   "endDate": "2028-11-08T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/flag+michigan.png",
+   "volume": 0.0,
+   "tags": [
+    "Politics",
+    "Elections",
+    "Primaries",
+    "US Election"
+   ],
+   "outcomes": [
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "J.D. Vance",
+     0.34
+    ],
+    [
+     "Marco Rubio",
+     0.225
+    ]
+   ],
+   "nMarkets": 22
+  },
+  {
+   "id": "1579968",
+   "title": "New Hampshire Republican Presidential Primary Winner 2028",
+   "slug": "new-hampshire-presidential-republican-primary-winner-2028",
+   "createdAt": "2026-12-18T00:48:02.109914Z",
+   "endDate": "2028-11-08T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/flag+new+hampshire.png",
+   "volume": 0.0,
+   "tags": [
+    "Politics",
+    "Elections",
+    "Primaries",
+    "US Election"
+   ],
+   "outcomes": [
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Marco Rubio",
+     0.305
+    ],
+    [
+     "J.D. Vance",
+     0.195
+    ]
+   ],
+   "nMarkets": 22
+  },
+  {
+   "id": "1579967",
+   "title": "Nevada Republican Presidential Caucus Winner 2028",
+   "slug": "nevada-presidential-republican-caucus-winner-2028",
+   "createdAt": "2026-12-18T00:47:56.395162Z",
+   "endDate": "2028-11-08T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/flag+nevada.png",
+   "volume": 0.0,
+   "tags": [
+    "Politics",
+    "Elections",
+    "Primaries",
+    "US Election"
+   ],
+   "outcomes": [
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "J.D. Vance",
+     0.2
+    ],
+    [
+     "Marco Rubio",
+     0.175
+    ]
+   ],
+   "nMarkets": 22
+  },
+  {
+   "id": "1579841",
+   "title": "Open-weight share of OpenRouter tokens week of December 20, 2027?",
+   "slug": "open-weight-share-of-openrouter-tokens-week-of-december-20-2027",
+   "createdAt": "2026-12-18T00:03:07.93864Z",
+   "endDate": "2027-12-27T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/openrouter-token-usage-week-of-august-31-sIGmJXCjyDEV.jpg",
+   "volume": 1.0204,
+   "tags": [
+    "AI",
+    "Tech",
+    "openrouter",
+    "AI Rankings"
+   ],
+   "outcomes": [
+    [
+     "70-75%",
+     0.49
+    ],
+    [
+     "<60%",
+     0.485
+    ],
+    [
+     "60-65%",
+     0.48
+    ]
+   ],
+   "nMarkets": 8
+  },
+  {
+   "id": "1579840",
+   "title": "Open-weight share of OpenRouter tokens week of June 21, 2027?",
+   "slug": "open-weight-share-of-openrouter-tokens-week-of-june-21-2027",
+   "createdAt": "2026-12-18T00:02:50.430239Z",
+   "endDate": "2027-06-28T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/openrouter-token-usage-week-of-august-31-sIGmJXCjyDEV.jpg",
+   "volume": 0.0,
+   "tags": [
+    "AI",
+    "Tech",
+    "openrouter",
+    "AI Rankings"
+   ],
+   "outcomes": [
+    [
+     "<60%",
+     0.495
+    ],
+    [
+     "60-65%",
+     0.495
+    ],
+    [
+     "65-70%",
+     0.48
+    ]
+   ],
+   "nMarkets": 8
+  },
+  {
+   "id": "1579839",
+   "title": "Open-weight share of OpenRouter tokens week of March 22, 2027?",
+   "slug": "open-weight-share-of-openrouter-tokens-week-of-march-22-2027",
+   "createdAt": "2026-12-18T00:02:33.105015Z",
+   "endDate": "2027-03-29T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/openrouter-token-usage-week-of-august-31-sIGmJXCjyDEV.jpg",
+   "volume": 0.0,
+   "tags": [
+    "AI",
+    "Tech",
+    "openrouter",
+    "AI Rankings"
+   ],
+   "outcomes": [
+    [
+     "60-65%",
+     0.5
+    ],
+    [
+     "75-80%",
+     0.485
+    ],
+    [
+     "85-90%",
+     0.485
+    ]
+   ],
+   "nMarkets": 8
+  },
+  {
+   "id": "1579780",
+   "title": "Trump admin releases or unredacts new Epstein files by...?",
+   "slug": "trump-admin-releases-or-unredacts-new-epstein-files-byptptpt",
+   "createdAt": "2026-12-17T23:50:49.342584Z",
+   "endDate": "2027-07-01T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-trump-admin-release-any-more-epstein-related-files-by-december-31-oGTscbpU8nQB.jpg",
+   "volume": 1639.055559,
+   "tags": [
+    "Trump",
+    "Epstein",
+    "Politics"
+   ],
+   "outcomes": [
+    [
+     "June 30, 2027",
+     0.65
+    ],
+    [
+     "March 31, 2027",
+     0.635
+    ],
+    [
+     "January 31, 2027",
+     0.415
+    ]
+   ],
+   "nMarkets": 3
+  },
+  {
+   "id": "1579687",
+   "title": "Who will testify to congress about Epstein by June 30, 2027?",
+   "slug": "who-will-testify-to-congress-about-epstein-by-june-30-2027",
+   "createdAt": "2026-12-17T23:11:23.552961Z",
+   "endDate": "2027-07-01T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/who-will-testify-to-congress-about-epstein-sdvbyqnYVuyz.jpg",
+   "volume": 2477.371166,
+   "tags": [
+    "Epstein",
+    "clinton",
+    "Politics",
+    "Jeffrey Epstein"
+   ],
+   "outcomes": [
+    [
+     "Reid Hoffman",
+     0.545
+    ],
+    [
+     "Hillary Clinton",
+     0.495
+    ],
+    [
+     "Leon Black",
+     0.25
+    ]
+   ],
+   "nMarkets": 15
+  },
   {
    "id": "1575605",
    "title": "How Many House Members Vote to Override Trump's Veto of Epstein Files Transparency Act II?",
@@ -3617,398 +3989,6 @@
     [
      "June 30, 2027",
      0.075
-    ]
-   ],
-   "nMarkets": 3
-  },
-  {
-   "id": "1503991",
-   "title": "Howard Lutnick pleads the Fifth at Senate Banking hearing?",
-   "slug": "howard-lutnick-pleads-the-fifth-in-public-senate-banking-hearing",
-   "createdAt": "2026-12-04T02:26:54.770246Z",
-   "endDate": "2027-01-18T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/howard-lutnick-out-as-secretary-of-commerce-by-march-31-cRpf0x7C77h-.jpg",
-   "volume": 140.18,
-   "tags": [
-    "Congress",
-    "Politics",
-    "Howard Lutnick"
-   ],
-   "outcomes": [
-    [
-     "No",
-     0.51
-    ],
-    [
-     "Yes",
-     0.49
-    ]
-   ],
-   "nMarkets": 1
-  },
-  {
-   "id": "1503793",
-   "title": "OpenAI's Broadcom chip serves a public model before 2028?",
-   "slug": "openais-broadcom-chip-serves-a-public-model-before-2028",
-   "createdAt": "2026-12-04T01:09:59.526626Z",
-   "endDate": "2028-01-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/openai-ipo-closing-market-cap-RiLs850YpL5k.png",
-   "volume": 209.636364,
-   "tags": [
-    "AI",
-    "OpenAI",
-    "Tech",
-    "chatgpt"
-   ],
-   "outcomes": [
-    [
-     "No",
-     0.535
-    ],
-    [
-     "Yes",
-     0.465
-    ]
-   ],
-   "nMarkets": 1
-  },
-  {
-   "id": "1503792",
-   "title": "Anthropic announces its own chip before 2028?",
-   "slug": "anthropic-announces-its-own-chip-before-2028",
-   "createdAt": "2026-12-04T01:09:24.091308Z",
-   "endDate": "2028-01-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/anthropic-acquired-in-2025-kX0mpsBdqxEL.png",
-   "volume": 0.0,
-   "tags": [
-    "AI",
-    "Anthropic",
-    "Tech",
-    "Big Tech"
-   ],
-   "outcomes": [
-    [
-     "Yes",
-     0.5
-    ],
-    [
-     "No",
-     0.5
-    ]
-   ],
-   "nMarkets": 1
-  },
-  {
-   "id": "1503791",
-   "title": "Etched deal with a major AI lab announced before 2028?",
-   "slug": "etched-deal-with-a-major-ai-lab-announced-before-2028",
-   "createdAt": "2026-12-04T01:08:32.69283Z",
-   "endDate": "2028-01-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/etched-names-a-second-customer-by-march-31-2027-Mv7k2mb4eab_.jpg",
-   "volume": 90.0,
-   "tags": [
-    "AI",
-    "Tech",
-    "Compute",
-    "Privates"
-   ],
-   "outcomes": [
-    [
-     "No",
-     0.505
-    ],
-    [
-     "Yes",
-     0.495
-    ]
-   ],
-   "nMarkets": 1
-  },
-  {
-   "id": "1503747",
-   "title": "Virginia enacts data center moratorium before 2028?",
-   "slug": "virginia-enacts-data-center-moratorium-before-2028",
-   "createdAt": "2026-12-04T00:56:14.055238Z",
-   "endDate": "2028-01-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/virginia-enacts-data-center-moratorium-before-2028-iHwMdu5gWZxY.jpg",
-   "volume": 0.0,
-   "tags": [
-    "AI",
-    "Tech",
-    "states",
-    "Compute"
-   ],
-   "outcomes": [
-    [
-     "No",
-     0.855
-    ],
-    [
-     "Yes",
-     0.145
-    ]
-   ],
-   "nMarkets": 1
-  },
-  {
-   "id": "1503746",
-   "title": "Which Chinese AI companies added to the Entity List before 2028?",
-   "slug": "which-chinese-ai-companies-added-to-the-entity-list-before-2028",
-   "createdAt": "2026-12-04T00:56:04.584248Z",
-   "endDate": "2028-01-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/event-update-HWIdnn5lAJFY.png",
-   "volume": 635.9300000000001,
-   "tags": [
-    "AI",
-    "Tech",
-    "China",
-    "Politics"
-   ],
-   "outcomes": [
-    [
-     "DeepSeek",
-     0.41
-    ],
-    [
-     "Alibaba",
-     0.365
-    ],
-    [
-     "Moonshot AI",
-     0.35
-    ]
-   ],
-   "nMarkets": 4
-  },
-  {
-   "id": "1503682",
-   "title": "Total commitments for the TownSquare public sale on Legion",
-   "slug": "total-commitments-for-the-townsquare-public-sale-on-legion",
-   "createdAt": "2026-12-04T00:35:08.88779Z",
-   "endDate": "2026-12-15T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-townsquare-launch-a-token-by-20260720193329907-N8cJUJa9ACCq.jpg",
-   "volume": 290.4025,
-   "tags": [
-    "Crypto",
-    "TownSquare",
-    "Public Sales"
-   ],
-   "outcomes": [
-    [
-     "$1M",
-     0.74
-    ],
-    [
-     "$2M",
-     0.475
-    ],
-    [
-     "$3M",
-     0.475
-    ]
-   ],
-   "nMarkets": 5
-  },
-  {
-   "id": "1502569",
-   "title": "Who will attend The Game Awards 2026?",
-   "slug": "who-will-attend-the-game-awards-2026",
-   "createdAt": "2026-12-03T20:58:35.589668Z",
-   "endDate": "2026-12-11T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/the-game-awards-game-of-the-year-20260804145650-Z-b3ZJ_plQEt.jpg",
-   "volume": 811.26,
-   "tags": [
-    "Games",
-    "Awards",
-    "Culture",
-    "Celebrities"
-   ],
-   "outcomes": [
-    [
-     "Linkin Park",
-     0.5
-    ],
-    [
-     "Snoop Dogg",
-     0.5
-    ],
-    [
-     "Twenty One Pilots",
-     0.47
-    ]
-   ],
-   "nMarkets": 10
-  },
-  {
-   "id": "1502556",
-   "title": "Which companies will deploy post-quantum signatures before 2028?",
-   "slug": "which-companies-will-deploy-post-quantum-signatures-before-2028",
-   "createdAt": "2026-12-03T20:54:05.671491Z",
-   "endDate": "2028-01-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-rsa-2048-be-factored-by-aF8iWGax7or_.png",
-   "volume": 283.938408,
-   "tags": [
-    "AI",
-    "Tech",
-    "Big Tech",
-    "Cryptography"
-   ],
-   "outcomes": [
-    [
-     "Cloudflare",
-     0.675
-    ],
-    [
-     "Alphabet",
-     0.585
-    ],
-    [
-     "Signal",
-     0.535
-    ]
-   ],
-   "nMarkets": 14
-  },
-  {
-   "id": "1502449",
-   "title": "2027 PDC World Darts Championship Winner",
-   "slug": "pdc-world-darts-championship-winner-2027",
-   "createdAt": "2026-12-03T20:25:53.218213Z",
-   "endDate": "2027-01-04T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/world-dart-championship-D8fgmXXrYsFV.png",
-   "volume": 1698.92,
-   "tags": [
-    "Darts",
-    "Sports"
-   ],
-   "outcomes": [
-    [
-     "Other",
-     0.5
-    ],
-    [
-     "Luke Littler",
-     0.395
-    ],
-    [
-     "Luke Humphries",
-     0.21
-    ]
-   ],
-   "nMarkets": 125
-  },
-  {
-   "id": "1502439",
-   "title": "Will Manchester United be in the Premier League relegation zone on December 31, 2026?",
-   "slug": "will-manchester-united-be-in-the-premier-league-relegation-zone-on-december-31-2026",
-   "createdAt": "2026-12-03T20:20:31.51104Z",
-   "endDate": "2027-01-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/Manchester%20United%20FC-05ec8891f0.png",
-   "volume": 512.7047180000001,
-   "tags": [
-    "EPL",
-    "Soccer",
-    "Sports",
-    "man united"
-   ],
-   "outcomes": [
-    [
-     "No",
-     0.56
-    ],
-    [
-     "Yes",
-     0.44
-    ]
-   ],
-   "nMarkets": 1
-  },
-  {
-   "id": "1502387",
-   "title": "HQC broken by...?",
-   "slug": "hqc-broken-by",
-   "createdAt": "2026-12-03T20:02:24.917048Z",
-   "endDate": "2029-01-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/hqc-broken-by-730582b301.png",
-   "volume": 0.0,
-   "tags": [
-    "AI",
-    "Tech",
-    "Science",
-    "Encryption"
-   ],
-   "outcomes": [
-    [
-     "June 30, 2027",
-     0.505
-    ],
-    [
-     "December 31, 2028",
-     0.505
-    ],
-    [
-     "December 31, 2027",
-     0.5
-    ]
-   ],
-   "nMarkets": 3
-  },
-  {
-   "id": "1502386",
-   "title": "ML-KEM broken by...?",
-   "slug": "ml-kem-broken-by",
-   "createdAt": "2026-12-03T20:02:20.631838Z",
-   "endDate": "2029-01-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/ml-kem-broken-by-215a90d63c.png",
-   "volume": 0.0,
-   "tags": [
-    "AI",
-    "Tech",
-    "Science",
-    "Encryption"
-   ],
-   "outcomes": [
-    [
-     "December 31, 2027",
-     0.5
-    ],
-    [
-     "December 31, 2028",
-     0.5
-    ],
-    [
-     "June 30, 2027",
-     0.495
-    ]
-   ],
-   "nMarkets": 3
-  },
-  {
-   "id": "1502385",
-   "title": "ChaCha20 broken by...?",
-   "slug": "chacha20-broken-by",
-   "createdAt": "2026-12-03T20:02:13.579116Z",
-   "endDate": "2029-01-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/chacha20-broken-by-8d6d2982ea.png",
-   "volume": 0.0,
-   "tags": [
-    "AI",
-    "Tech",
-    "Science",
-    "Encryption"
-   ],
-   "outcomes": [
-    [
-     "June 30, 2027",
-     0.515
-    ],
-    [
-     "December 31, 2027",
-     0.505
-    ],
-    [
-     "December 31, 2028",
-     0.5
     ]
    ],
    "nMarkets": 3

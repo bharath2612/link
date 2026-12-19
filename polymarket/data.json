@@ -1,6 +1,62 @@
 {
- "generatedAt": "2026-12-18T10:12:25.671945+00:00",
+ "generatedAt": "2026-12-19T09:45:07.695473+00:00",
  "questions": [
+  {
+   "id": "1584294",
+   "title": "What level will the Dubai Real Estate Index hit in 2027?",
+   "slug": "what-level-will-the-dubai-real-estate-index-hit-in-2027",
+   "createdAt": "2026-12-18T23:39:32.083325Z",
+   "endDate": "2028-01-01T05:00:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/what-level-will-the-dubai-real-estate-index-hit-in-2026-V0vDNE9Ao2Ph.jpg",
+   "volume": 6.933797,
+   "tags": [
+    "Dubai",
+    "Earn 5%",
+    "Finance",
+    "Indicies"
+   ],
+   "outcomes": [
+    [
+     "\u2193 13,000",
+     0.86
+    ],
+    [
+     "\u2191 14,500",
+     0.84
+    ],
+    [
+     "\u2191 15,000",
+     0.775
+    ]
+   ],
+   "nMarkets": 8
+  },
+  {
+   "id": "1584285",
+   "title": "Situational Awareness announces fund wind-down by...?",
+   "slug": "situational-awareness-announces-fund-wind-down-by-2027",
+   "createdAt": "2026-12-18T23:32:13.72337Z",
+   "endDate": "2028-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/situational-awareness-announces-fund-wind-down-byptptpt-20260730181230095-8SXoPnVI498z.jpg",
+   "volume": 541.231112,
+   "tags": [
+    "AI",
+    "Tech",
+    "Earn 5%",
+    "Finance"
+   ],
+   "outcomes": [
+    [
+     "December 31, 2027",
+     0.37
+    ],
+    [
+     "June 30, 2027",
+     0.26
+    ]
+   ],
+   "nMarkets": 2
+  },
   {
    "id": "1580032",
    "title": "Serbia blames arms factory explosion on Russia by...?",

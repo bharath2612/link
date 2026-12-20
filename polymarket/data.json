@@ -1,6 +1,36 @@
 {
- "generatedAt": "2026-12-19T09:45:07.695473+00:00",
+ "generatedAt": "2026-12-20T09:50:05.662053+00:00",
  "questions": [
+  {
+   "id": "1588363",
+   "title": "Next Gemini Helium released by...?",
+   "slug": "next-gemini-helium-released-by",
+   "createdAt": "2026-12-19T20:25:26.906424Z",
+   "endDate": "2027-04-01T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/gemini-3pt0-released-by-Jgab86ADS9yM.png",
+   "volume": 1752.003222,
+   "tags": [
+    "AI",
+    "Tech",
+    "Gemini",
+    "google"
+   ],
+   "outcomes": [
+    [
+     "March 31",
+     0.245
+    ],
+    [
+     "February 28",
+     0.21
+    ],
+    [
+     "January 31",
+     0.0275
+    ]
+   ],
+   "nMarkets": 3
+  },
   {
    "id": "1584294",
    "title": "What level will the Dubai Real Estate Index hit in 2027?",

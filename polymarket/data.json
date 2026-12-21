@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T09:50:05.662053+00:00",
+ "generatedAt": "2026-12-21T11:22:34.444926+00:00",
  "questions": [
   {
    "id": "1588363",
@@ -3989,92 +3989,6 @@
     [
      "Stormy Gage-Watts",
      0.245
-    ]
-   ],
-   "nMarkets": 3
-  },
-  {
-   "id": "1520925",
-   "title": "Solana's cryptography broken by...?",
-   "slug": "solana-cryptography-broken-by",
-   "createdAt": "2026-12-07T04:46:08.748083Z",
-   "endDate": "2029-01-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/solana-cryptography-broken-by-9ef6647056.png",
-   "volume": 413.234243,
-   "tags": [
-    "Tech",
-    "Crypto",
-    "Solana",
-    "Science"
-   ],
-   "outcomes": [
-    [
-     "December 31, 2028",
-     0.255
-    ],
-    [
-     "December 31, 2027",
-     0.11
-    ]
-   ],
-   "nMarkets": 2
-  },
-  {
-   "id": "1520902",
-   "title": "Ethereum's cryptography broken by...?",
-   "slug": "ethereum-cryptography-broken-by",
-   "createdAt": "2026-12-07T04:42:37.895228Z",
-   "endDate": "2029-01-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/ethereum-cryptography-broken-by-8db30027d5.png",
-   "volume": 245.022109,
-   "tags": [
-    "Tech",
-    "Crypto",
-    "Science",
-    "quantum"
-   ],
-   "outcomes": [
-    [
-     "June 30, 2027",
-     0.5
-    ],
-    [
-     "December 31, 2028",
-     0.275
-    ],
-    [
-     "December 31, 2027",
-     0.105
-    ]
-   ],
-   "nMarkets": 3
-  },
-  {
-   "id": "1520581",
-   "title": "Bitcoin's cryptography broken by...?",
-   "slug": "bitcoin-cryptography-broken-by",
-   "createdAt": "2026-12-07T02:59:07.311347Z",
-   "endDate": "2029-01-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/bitcoin-encryption-broken-by-b0d25246e7.png",
-   "volume": 5432.669609,
-   "tags": [
-    "Tech",
-    "Crypto",
-    "Bitcoin",
-    "Science"
-   ],
-   "outcomes": [
-    [
-     "December 31, 2028",
-     0.235
-    ],
-    [
-     "December 31, 2027",
-     0.1
-    ],
-    [
-     "June 30, 2027",
-     0.075
     ]
    ],
    "nMarkets": 3

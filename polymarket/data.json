@@ -1,6 +1,358 @@
 {
- "generatedAt": "2026-12-22T10:55:21.909833+00:00",
+ "generatedAt": "2026-12-23T11:03:21.951179+00:00",
  "questions": [
+  {
+   "id": "1605494",
+   "title": "McEntee's Republican nomination odds hit __ by March 31?",
+   "slug": "mcentees-republican-nomination-odds-hit-by-march-31-2027",
+   "createdAt": "2026-12-23T04:43:34.478202Z",
+   "endDate": "2027-04-01T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/pf26-john-mcentee-r-0e92a7b298.jpg",
+   "volume": 2.0404,
+   "tags": [
+    "Politics",
+    "Elections",
+    "Primaries",
+    "Derivatives"
+   ],
+   "outcomes": [
+    [
+     "\u2191 12%",
+     0.3
+    ],
+    [
+     "\u2193 5%",
+     0.285
+    ],
+    [
+     "\u2191 20%",
+     0.205
+    ]
+   ],
+   "nMarkets": 4
+  },
+  {
+   "id": "1605055",
+   "title": "Will Anthropic be the world's largest company before 2028?",
+   "slug": "will-anthropic-be-the-worlds-largest-company-before-2028",
+   "createdAt": "2026-12-23T02:02:57.741234Z",
+   "endDate": "2028-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/anthropic-ipo-closing-market-cap-jdfele1g0krx.png",
+   "volume": 5343.554253,
+   "tags": [
+    "Claude",
+    "Finance",
+    "Big Tech",
+    "Anthropic"
+   ],
+   "outcomes": [
+    [
+     "No",
+     0.865
+    ],
+    [
+     "Yes",
+     0.135
+    ]
+   ],
+   "nMarkets": 1
+  },
+  {
+   "id": "1604707",
+   "title": "Which airlines will file for bankruptcy by December 31, 2027?",
+   "slug": "which-airlines-will-file-for-bankruptcy-by-december-31-2027",
+   "createdAt": "2026-12-23T00:14:05.239665Z",
+   "endDate": "2028-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/which-airlines-will-announce-bankruptcy-by-december-31--jtCxoOf2wZp.jpg",
+   "volume": 2417.816593,
+   "tags": [
+    "Oil",
+    "Earn 5%",
+    "Finance",
+    "transit"
+   ],
+   "outcomes": [
+    [
+     "JetBlue",
+     0.175
+    ],
+    [
+     "Southwest Airlines",
+     0.099
+    ],
+    [
+     "Ryanair",
+     0.0955
+    ]
+   ],
+   "nMarkets": 15
+  },
+  {
+   "id": "1604566",
+   "title": "USD/JPY: Close Price End of 2027",
+   "slug": "usd-jpy-close-price-end-of-2027",
+   "createdAt": "2026-12-22T23:24:02.811786Z",
+   "endDate": "2028-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/jpy-ae3a7ae256.png",
+   "volume": 57.693262,
+   "tags": [
+    "Jpy",
+    "forex",
+    "USDJPY",
+    "Earn 5%"
+   ],
+   "outcomes": [
+    [
+     "<150",
+     0.54
+    ],
+    [
+     "170+",
+     0.415
+    ],
+    [
+     "160-165",
+     0.16
+    ]
+   ],
+   "nMarkets": 6
+  },
+  {
+   "id": "1604519",
+   "title": "Will USD/CAD hit __ before 2028?",
+   "slug": "will-usd-cad-hit-before-2028",
+   "createdAt": "2026-12-22T23:02:16.882961Z",
+   "endDate": "2028-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-usdcad-hit-in-2026-xFEiTT5XoLkY.png",
+   "volume": 0.0,
+   "tags": [
+    "FX",
+    "F X",
+    "Yen",
+    "forex"
+   ],
+   "outcomes": [
+    [
+     "\u21911.49",
+     0.725
+    ],
+    [
+     "\u21931.38",
+     0.715
+    ],
+    [
+     "\u21911.50",
+     0.5
+    ]
+   ],
+   "nMarkets": 8
+  },
+  {
+   "id": "1604518",
+   "title": "Will USD/BRL hit __ before 2028?",
+   "slug": "will-usd-brl-hit-before-2028",
+   "createdAt": "2026-12-22T23:02:08.523113Z",
+   "endDate": "2028-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/usdbrl.png",
+   "volume": 0.0,
+   "tags": [
+    "FX",
+    "USD",
+    "forex",
+    "Brazil"
+   ],
+   "outcomes": [
+    [
+     "\u21916.30",
+     0.5
+    ],
+    [
+     "\u21916.50",
+     0.245
+    ],
+    [
+     "\u21935.00",
+     0.23
+    ]
+   ],
+   "nMarkets": 7
+  },
+  {
+   "id": "1604517",
+   "title": "Will USD/JPY hit __ before 2028?",
+   "slug": "will-usd-jpy-hit-before-2028",
+   "createdAt": "2026-12-22T23:01:44.549308Z",
+   "endDate": "2028-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/jpy-ae3a7ae256.png",
+   "volume": 0.0,
+   "tags": [
+    "FX",
+    "F X",
+    "Yen",
+    "Japan"
+   ],
+   "outcomes": [
+    [
+     "\u2193150",
+     0.315
+    ],
+    [
+     "\u2191172.5",
+     0.295
+    ],
+    [
+     "\u2191175",
+     0.245
+    ]
+   ],
+   "nMarkets": 7
+  },
+  {
+   "id": "1604516",
+   "title": "Will EUR/USD hit __ before 2028?",
+   "slug": "will-eur-usd-hit-before-2028",
+   "createdAt": "2026-12-22T23:01:36.835392Z",
+   "endDate": "2028-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-eurusd-hit-in-2026-cCR04TRgqTQY.png",
+   "volume": 213.068175,
+   "tags": [
+    "FX",
+    "F X",
+    "Euro",
+    "forex"
+   ],
+   "outcomes": [
+    [
+     "\u2193 1.02",
+     0.575
+    ],
+    [
+     "\u2191 1.12",
+     0.51
+    ],
+    [
+     "\u2193 1.00",
+     0.465
+    ]
+   ],
+   "nMarkets": 9
+  },
+  {
+   "id": "1604515",
+   "title": "Will USD/KRW hit __ before 2028?",
+   "slug": "will-usd-krw-hit-before-2028",
+   "createdAt": "2026-12-22T23:01:13.133954Z",
+   "endDate": "2028-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-usdkrw-hit-in-2026-2HzuYeELYW6p.png",
+   "volume": 385.49,
+   "tags": [
+    "FX",
+    "F X",
+    "Won",
+    "forex"
+   ],
+   "outcomes": [
+    [
+     "\u21911425",
+     0.55
+    ],
+    [
+     "\u21931250",
+     0.455
+    ],
+    [
+     "\u21911450",
+     0.265
+    ]
+   ],
+   "nMarkets": 9
+  },
+  {
+   "id": "1604514",
+   "title": "Will GBP/USD hit __ before 2028?",
+   "slug": "will-gbp-usd-hit-before-2028",
+   "createdAt": "2026-12-22T23:00:37.467104Z",
+   "endDate": "2028-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/gbp-c1c03846b3.png",
+   "volume": 0.0,
+   "tags": [
+    "FX",
+    "UK",
+    "forex",
+    "pound"
+   ],
+   "outcomes": [
+    [
+     "\u21931.21",
+     0.52
+    ],
+    [
+     "\u21911.34",
+     0.51
+    ],
+    [
+     "\u21931.20",
+     0.3
+    ]
+   ],
+   "nMarkets": 8
+  },
+  {
+   "id": "1604414",
+   "title": "Will the US nationalize AI compute by...?",
+   "slug": "will-the-us-nationalize-ai-compute-by",
+   "createdAt": "2026-12-22T22:29:10.540651Z",
+   "endDate": "2030-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-any-state-enact-a-data-center-moratorium-by-december-31-20260707003733282-HXYfuWKbOnSt.jpg",
+   "volume": 11794.72443,
+   "tags": [
+    "AI",
+    "Tech",
+    "Compute",
+    "Earn 5%"
+   ],
+   "outcomes": [
+    [
+     "December 31, 2029",
+     0.255
+    ],
+    [
+     "December 31, 2028",
+     0.195
+    ],
+    [
+     "December 31, 2027",
+     0.105
+    ]
+   ],
+   "nMarkets": 3
+  },
+  {
+   "id": "1604229",
+   "title": "NVIDIA confirms leasing Vera Rubin to cloud providers by...?",
+   "slug": "nvidia-confirms-leasing-vera-rubin-to-cloud-providers-by",
+   "createdAt": "2026-12-22T21:37:10.031999Z",
+   "endDate": "2027-07-01T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/nvidia-log-a76bc5737f.png",
+   "volume": 0.0,
+   "tags": [
+    "AI",
+    "NVDA",
+    "Tech",
+    "NVIDIA"
+   ],
+   "outcomes": [
+    [
+     "June 30, 2027",
+     0.685
+    ],
+    [
+     "March 31, 2027",
+     0.565
+    ]
+   ],
+   "nMarkets": 2
+  },
   {
    "id": "1599905",
    "title": "Who will be the interim UN Secretary-General?",
@@ -3499,357 +3851,6 @@
     ]
    ],
    "nMarkets": 2
-  },
-  {
-   "id": "1531955",
-   "title": "NVIDIA 10-Q filing and NVDA move on Dec. 10?",
-   "slug": "nvidia-10-q-filing-and-nvda-move-on-decpt-10",
-   "createdAt": "2026-12-09T02:34:45.281095Z",
-   "endDate": "2026-12-11T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/market-icons/stocks/nvda-usd/logo-v2.png",
-   "volume": 1665.4666599999998,
-   "tags": [
-    "NVDA",
-    "Tech",
-    "NVIDIA",
-    "Stocks"
-   ],
-   "outcomes": [
-    [
-     "10-Q Filed & NVDA Up 4%+",
-     0.5
-    ],
-    [
-     "10-Q Filed & NVDA Moves <4%",
-     0.255
-    ],
-    [
-     "10-Q Filed & NVDA Down 4%+",
-     0.205
-    ]
-   ],
-   "nMarkets": 6
-  },
-  {
-   "id": "1531713",
-   "title": "Cognition IPO by ___?",
-   "slug": "cognition-ipo-by",
-   "createdAt": "2026-12-09T01:13:03.259644Z",
-   "endDate": "2029-01-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-cognition-ipo-before-2028-51lI06w2iu6m.png",
-   "volume": 0.0,
-   "tags": [
-    "AI",
-    "IPO",
-    "IPOs",
-    "Finance"
-   ],
-   "outcomes": [
-    [
-     "December 31, 2027",
-     0.53
-    ],
-    [
-     "June 30, 2028",
-     0.515
-    ],
-    [
-     "December 31, 2028",
-     0.515
-    ]
-   ],
-   "nMarkets": 3
-  },
-  {
-   "id": "1531516",
-   "title": "Federico Cina vs. Darwin Blanch - Exact Score",
-   "slug": "atp-cina-blanc-2026-12-09-exact-score",
-   "createdAt": "2026-12-09T00:12:13.586965Z",
-   "endDate": "2026-12-16T18:30:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/atp-tour-b4390c4fb8.jpg",
-   "volume": 0.0,
-   "tags": [
-    "Tennis",
-    "Sports",
-    "Games"
-   ],
-   "outcomes": [
-    [
-     "Federico Cina 3-0",
-     0.48
-    ],
-    [
-     "Federico Cina 3-1",
-     0.48
-    ],
-    [
-     "Federico Cina 3-2",
-     0.48
-    ]
-   ],
-   "nMarkets": 7
-  },
-  {
-   "id": "1531515",
-   "title": "Martin Landaluce vs. Joel Schwaerzler - Exact Score",
-   "slug": "atp-landalu-schwaer-2026-12-09-exact-score",
-   "createdAt": "2026-12-09T00:12:12.180102Z",
-   "endDate": "2026-12-16T20:00:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/atp-tour-b4390c4fb8.jpg",
-   "volume": 0.0,
-   "tags": [
-    "Tennis",
-    "Sports",
-    "Games"
-   ],
-   "outcomes": [
-    [
-     "Martin Landaluce 3-0",
-     0.48
-    ],
-    [
-     "Martin Landaluce 3-1",
-     0.48
-    ],
-    [
-     "Martin Landaluce 3-2",
-     0.48
-    ]
-   ],
-   "nMarkets": 7
-  },
-  {
-   "id": "1531513",
-   "title": "Rei Sakamoto vs. Jan Kumstat - Exact Score",
-   "slug": "atp-sakamot-kumstat-2026-12-09-exact-score",
-   "createdAt": "2026-12-09T00:12:10.436793Z",
-   "endDate": "2026-12-16T13:00:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/atp-tour-b4390c4fb8.jpg",
-   "volume": 0.0,
-   "tags": [
-    "Tennis",
-    "Sports",
-    "Games"
-   ],
-   "outcomes": [
-    [
-     "Jan Kumstat 3-0",
-     0.9
-    ],
-    [
-     "Rei Sakamoto 3-0",
-     0.1
-    ],
-    [
-     "Rei Sakamoto 3-1",
-     0.1
-    ]
-   ],
-   "nMarkets": 7
-  },
-  {
-   "id": "1531512",
-   "title": "Federico Cina vs. Joel Schwaerzler - Exact Score",
-   "slug": "atp-cina-schwaer-2026-12-09-exact-score",
-   "createdAt": "2026-12-09T00:11:58.154923Z",
-   "endDate": "2026-12-16T13:00:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/atp-tour-b4390c4fb8.jpg",
-   "volume": 0.0,
-   "tags": [
-    "Tennis",
-    "Sports",
-    "Games"
-   ],
-   "outcomes": [
-    [
-     "Federico Cina 3-0",
-     0.48
-    ],
-    [
-     "Federico Cina 3-1",
-     0.48
-    ],
-    [
-     "Federico Cina 3-2",
-     0.48
-    ]
-   ],
-   "nMarkets": 7
-  },
-  {
-   "id": "1531511",
-   "title": "Darwin Blanch vs. Joel Schwaerzler - Exact Score",
-   "slug": "atp-blanc-schwaer-2026-12-09-exact-score",
-   "createdAt": "2026-12-09T00:11:58.023724Z",
-   "endDate": "2026-12-16T13:00:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/atp-tour-b4390c4fb8.jpg",
-   "volume": 0.0,
-   "tags": [
-    "Tennis",
-    "Sports",
-    "Games"
-   ],
-   "outcomes": [
-    [
-     "Darwin Blanch 3-0",
-     0.48
-    ],
-    [
-     "Darwin Blanch 3-1",
-     0.48
-    ],
-    [
-     "Darwin Blanch 3-2",
-     0.48
-    ]
-   ],
-   "nMarkets": 7
-  },
-  {
-   "id": "1531510",
-   "title": "Rei Sakamoto vs. Pierluigi Basile - Exact Score",
-   "slug": "atp-sakamot-basile-2026-12-09-exact-score",
-   "createdAt": "2026-12-09T00:11:57.998448Z",
-   "endDate": "2026-12-16T13:00:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/atp-tour-b4390c4fb8.jpg",
-   "volume": 0.0,
-   "tags": [
-    "Tennis",
-    "Sports",
-    "Games"
-   ],
-   "outcomes": [
-    [
-     "Rei Sakamoto 3-0",
-     0.48
-    ],
-    [
-     "Rei Sakamoto 3-1",
-     0.48
-    ],
-    [
-     "Rei Sakamoto 3-2",
-     0.48
-    ]
-   ],
-   "nMarkets": 7
-  },
-  {
-   "id": "1531509",
-   "title": "Jan Kumstat vs. Pierluigi Basile - Exact Score",
-   "slug": "atp-kumstat-basile-2026-12-09-exact-score",
-   "createdAt": "2026-12-09T00:11:57.971437Z",
-   "endDate": "2026-12-16T13:00:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/atp-tour-b4390c4fb8.jpg",
-   "volume": 0.0,
-   "tags": [
-    "Tennis",
-    "Sports",
-    "Games"
-   ],
-   "outcomes": [
-    [
-     "Jan Kumstat 3-0",
-     0.48
-    ],
-    [
-     "Jan Kumstat 3-1",
-     0.48
-    ],
-    [
-     "Jan Kumstat 3-2",
-     0.48
-    ]
-   ],
-   "nMarkets": 7
-  },
-  {
-   "id": "1531508",
-   "title": "Martin Landaluce vs. Darwin Blanch - Exact Score",
-   "slug": "atp-landalu-blanc-2026-12-10-exact-score",
-   "createdAt": "2026-12-09T00:11:57.87649Z",
-   "endDate": "2026-12-17T13:00:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/atp-tour-b4390c4fb8.jpg",
-   "volume": 0.0,
-   "tags": [
-    "Tennis",
-    "Sports",
-    "Games"
-   ],
-   "outcomes": [
-    [
-     "Martin Landaluce 3-0",
-     0.48
-    ],
-    [
-     "Martin Landaluce 3-1",
-     0.48
-    ],
-    [
-     "Martin Landaluce 3-2",
-     0.48
-    ]
-   ],
-   "nMarkets": 7
-  },
-  {
-   "id": "1531507",
-   "title": "Martin Landaluce vs. Federico Cina - Exact Score",
-   "slug": "atp-landalu-cina-2026-12-10-exact-score",
-   "createdAt": "2026-12-09T00:11:57.782885Z",
-   "endDate": "2026-12-17T13:00:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/atp-tour-b4390c4fb8.jpg",
-   "volume": 0.0,
-   "tags": [
-    "Tennis",
-    "Sports",
-    "Games"
-   ],
-   "outcomes": [
-    [
-     "Martin Landaluce 3-0",
-     0.48
-    ],
-    [
-     "Martin Landaluce 3-1",
-     0.48
-    ],
-    [
-     "Martin Landaluce 3-2",
-     0.48
-    ]
-   ],
-   "nMarkets": 7
-  },
-  {
-   "id": "1528783",
-   "title": "Netherlands Provincial Election Winner",
-   "slug": "netherlands-provincial-election-winner",
-   "createdAt": "2026-12-08T14:50:32.207772Z",
-   "endDate": "2027-03-18T03:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/netherlands-parliamentary-election-XbC9D5OKyQd4.jpg",
-   "volume": 0.0,
-   "tags": [
-    "World",
-    "dutch",
-    "Politics",
-    "Elections"
-   ],
-   "outcomes": [
-    [
-     "PRO",
-     0.505
-    ],
-    [
-     "VVD",
-     0.5
-    ],
-    [
-     "D66",
-     0.5
-    ]
-   ],
-   "nMarkets": 16
   }
  ]
 }

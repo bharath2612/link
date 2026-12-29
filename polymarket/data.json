@@ -1,6 +1,823 @@
 {
- "generatedAt": "2026-12-28T12:40:50.109491+00:00",
+ "generatedAt": "2026-12-29T11:51:05.953250+00:00",
  "questions": [
+  {
+   "id": "1633830",
+   "title": "Miguel D\u00edaz-Canel leaves Cuba by...?",
+   "slug": "miguel-diaz-canel-leaves-cuba-by",
+   "createdAt": "2026-12-29T00:34:34.587506Z",
+   "endDate": "2027-07-01T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/miguel-daz-canel-out-as-leader-of-iran-by-june-30-96SHtIpplmhV.jpg",
+   "volume": 10786.178227,
+   "tags": [
+    "Cuba",
+    "Trump",
+    "World",
+    "Politics"
+   ],
+   "outcomes": [
+    [
+     "June 30, 2027",
+     0.375
+    ],
+    [
+     "March 31, 2027",
+     0.235
+    ],
+    [
+     "January 31, 2027",
+     0.125
+    ]
+   ],
+   "nMarkets": 3
+  },
+  {
+   "id": "1633829",
+   "title": "US announces evacuation of Havana Embassy by...?",
+   "slug": "us-announces-evacuation-of-havana-embassy-by",
+   "createdAt": "2026-12-29T00:34:18.245299Z",
+   "endDate": "2027-02-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-announces-evacuation-of-havana-embassy-by-dCeBLUlXEE25.jpg",
+   "volume": 15595.227694,
+   "tags": [
+    "Cuba",
+    "Trump",
+    "World",
+    "Politics"
+   ],
+   "outcomes": [
+    [
+     "January 31, 2027",
+     0.58
+    ],
+    [
+     "January 15, 2027",
+     0.49
+    ],
+    [
+     "December 31, 2026",
+     0.265
+    ]
+   ],
+   "nMarkets": 3
+  },
+  {
+   "id": "1633543",
+   "title": "US-Cuba effective ceasefire continues through...?",
+   "slug": "us-cuba-effective-ceasefire-continues-through",
+   "createdAt": "2026-12-28T23:02:30.61583Z",
+   "endDate": "2027-02-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-strike-on-cuba-by-EstR5MqlPUOe.jpg",
+   "volume": 364296.7141,
+   "tags": [
+    "Cuba",
+    "Trump",
+    "Military",
+    "Politics"
+   ],
+   "outcomes": [
+    [
+     "December 29, 2026",
+     0.9665
+    ],
+    [
+     "December 30, 2026",
+     0.905
+    ],
+    [
+     "December 31, 2026",
+     0.86
+    ]
+   ],
+   "nMarkets": 5
+  },
+  {
+   "id": "1633492",
+   "title": "Cuba declares general mobilization by January 31?",
+   "slug": "cuba-declares-general-mobilization-by-january-31-1",
+   "createdAt": "2026-12-28T22:46:07.167952Z",
+   "endDate": "2027-02-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/cuban-regime-falls-in-2026-MKyeGIfY1O2c.jpg",
+   "volume": 7411.191824,
+   "tags": [
+    "Cuba",
+    "World",
+    "Politics",
+    "Geopolitics"
+   ],
+   "outcomes": [
+    [
+     "No",
+     0.895
+    ],
+    [
+     "Yes",
+     0.105
+    ]
+   ],
+   "nMarkets": 1
+  },
+  {
+   "id": "1633475",
+   "title": "Cuba declares state of emergency by January 31?",
+   "slug": "cuba-declares-state-of-emergency-by-january-31",
+   "createdAt": "2026-12-28T22:43:34.409769Z",
+   "endDate": "2027-02-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/cuban-regime-falls-in-2026-MKyeGIfY1O2c.jpg",
+   "volume": 5870.210833,
+   "tags": [
+    "Cuba",
+    "World",
+    "Politics",
+    "Geopolitics"
+   ],
+   "outcomes": [
+    [
+     "No",
+     0.855
+    ],
+    [
+     "Yes",
+     0.145
+    ]
+   ],
+   "nMarkets": 1
+  },
+  {
+   "id": "1633474",
+   "title": "Cuba declares state of war by January 31?",
+   "slug": "cuba-declares-state-of-war-by-january-31",
+   "createdAt": "2026-12-28T22:43:01.352555Z",
+   "endDate": "2027-02-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/cuban-regime-falls-in-2026-MKyeGIfY1O2c.jpg",
+   "volume": 5786.747288,
+   "tags": [
+    "Cuba",
+    "World",
+    "Politics",
+    "Geopolitics"
+   ],
+   "outcomes": [
+    [
+     "No",
+     0.875
+    ],
+    [
+     "Yes",
+     0.125
+    ]
+   ],
+   "nMarkets": 1
+  },
+  {
+   "id": "1633464",
+   "title": "Will the US officially declare war on Cuba by...?",
+   "slug": "will-the-us-officially-declare-war-on-cuba-by",
+   "createdAt": "2026-12-28T22:38:36.666569Z",
+   "endDate": "2027-07-01T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-strike-on-cuba-by-EstR5MqlPUOe.jpg",
+   "volume": 7765.711322,
+   "tags": [
+    "Cuba",
+    "World",
+    "Military",
+    "Politics"
+   ],
+   "outcomes": [
+    [
+     "June 30, 2027",
+     0.075
+    ],
+    [
+     "March 31, 2027",
+     0.0355
+    ]
+   ],
+   "nMarkets": 2
+  },
+  {
+   "id": "1633454",
+   "title": "D\u00edaz-Canel meets with Xi by March 31?",
+   "slug": "diaz-canel-meets-with-xi-by-march-31",
+   "createdAt": "2026-12-28T22:34:01.725558Z",
+   "endDate": "2027-04-01T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/cuban-regime-falls-in-2026-MKyeGIfY1O2c.jpg",
+   "volume": 7657.983323,
+   "tags": [
+    "Cuba",
+    "China",
+    "World",
+    "Politics"
+   ],
+   "outcomes": [
+    [
+     "No",
+     0.935
+    ],
+    [
+     "Yes",
+     0.065
+    ]
+   ],
+   "nMarkets": 1
+  },
+  {
+   "id": "1633453",
+   "title": "D\u00edaz-Canel meets with Putin by March 31?",
+   "slug": "diaz-canel-meets-with-putin-by-march-31",
+   "createdAt": "2026-12-28T22:33:55.724575Z",
+   "endDate": "2027-04-01T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/cuban-regime-falls-in-2026-MKyeGIfY1O2c.jpg",
+   "volume": 7192.377576,
+   "tags": [
+    "Cuba",
+    "putin",
+    "World",
+    "Russia"
+   ],
+   "outcomes": [
+    [
+     "No",
+     0.905
+    ],
+    [
+     "Yes",
+     0.095
+    ]
+   ],
+   "nMarkets": 1
+  },
+  {
+   "id": "1633451",
+   "title": "US vetoes UN Security Council resolution on Cuba by January 31?",
+   "slug": "us-vetoes-un-security-council-resolution-on-cuba-by-january-31",
+   "createdAt": "2026-12-28T22:32:06.499702Z",
+   "endDate": "2027-02-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/cuban-regime-falls-in-2026-MKyeGIfY1O2c.jpg",
+   "volume": 3613.770828,
+   "tags": [
+    "Cuba",
+    "World",
+    "Politics",
+    "Geopolitics"
+   ],
+   "outcomes": [
+    [
+     "No",
+     0.62
+    ],
+    [
+     "Yes",
+     0.38
+    ]
+   ],
+   "nMarkets": 1
+  },
+  {
+   "id": "1633434",
+   "title": "Trump invokes war powers against Cuba by December 30?",
+   "slug": "trump-invokes-war-powers-against-cuba-by-december-30",
+   "createdAt": "2026-12-28T22:25:37.286367Z",
+   "endDate": "2026-12-31T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-strike-on-cuba-by-EstR5MqlPUOe.jpg",
+   "volume": 2569.061402,
+   "tags": [
+    "Cuba",
+    "Trump",
+    "Politics",
+    "Geopolitics"
+   ],
+   "outcomes": [
+    [
+     "Yes",
+     0.75
+    ],
+    [
+     "No",
+     0.25
+    ]
+   ],
+   "nMarkets": 1
+  },
+  {
+   "id": "1633417",
+   "title": "Congress Passes Cuba War Powers Resolution by...?",
+   "slug": "congress-passes-cuba-war-powers-resolution-by",
+   "createdAt": "2026-12-28T22:18:52.958982Z",
+   "endDate": "2027-04-01T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-strike-on-cuba-by-EstR5MqlPUOe.jpg",
+   "volume": 6089.574447,
+   "tags": [
+    "Cuba",
+    "Trump",
+    "Congress",
+    "Politics"
+   ],
+   "outcomes": [
+    [
+     "March 31, 2027",
+     0.825
+    ],
+    [
+     "January 31, 2027",
+     0.63
+    ]
+   ],
+   "nMarkets": 2
+  },
+  {
+   "id": "1633280",
+   "title": "House Holds Votes on Trump Impeachment by...?",
+   "slug": "house-holds-votes-on-trump-impeachment-byptptpt",
+   "createdAt": "2026-12-28T21:32:54.3266Z",
+   "endDate": "2028-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-trump-be-impeached-in-2025-bm5xwPQil7AC.jpg",
+   "volume": 6497.602976,
+   "tags": [
+    "Trump",
+    "Congress",
+    "Politics",
+    "Trump Presidency"
+   ],
+   "outcomes": [
+    [
+     "December 31, 2027",
+     0.755
+    ],
+    [
+     "June 30, 2027",
+     0.665
+    ],
+    [
+     "March 31, 2027",
+     0.525
+    ]
+   ],
+   "nMarkets": 7
+  },
+  {
+   "id": "1633279",
+   "title": "Pete Hegseth publicly testifies before Congress by January 31?",
+   "slug": "pete-hegseth-publicly-testifies-before-congress-by-january-31",
+   "createdAt": "2026-12-28T21:32:48.348248Z",
+   "endDate": "2027-02-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/pete-hegseth-out-as-secretary-of-defense-by-friday-RWimpJbOlkbf.jpg",
+   "volume": 1136.789825,
+   "tags": [
+    "Congress",
+    "Politics",
+    "Pete Hegseth"
+   ],
+   "outcomes": [
+    [
+     "Yes",
+     0.89
+    ],
+    [
+     "No",
+     0.11
+    ]
+   ],
+   "nMarkets": 1
+  },
+  {
+   "id": "1633256",
+   "title": "Red Cross Headquarters Sale Closes by March 31, 2027?",
+   "slug": "red-cross-headquarters-sale-closes-by-march-31-2027",
+   "createdAt": "2026-12-28T21:29:38.628317Z",
+   "endDate": "2027-04-01T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-draft-NhXSRb1bIZOj.jpg",
+   "volume": 2677.870554,
+   "tags": [
+    "Trump",
+    "Politics",
+    "Red Cross",
+    "Washington DC"
+   ],
+   "outcomes": [
+    [
+     "No",
+     0.825
+    ],
+    [
+     "Yes",
+     0.175
+    ]
+   ],
+   "nMarkets": 1
+  },
+  {
+   "id": "1633251",
+   "title": "2028 AL-01 House Election Winner",
+   "slug": "2028-al-01-house-election-winner",
+   "createdAt": "2026-12-28T21:25:46.902283Z",
+   "endDate": "2028-11-08T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/state_flags/AL.png",
+   "volume": 281.05682,
+   "tags": [
+    "alabama",
+    "Politics",
+    "Elections",
+    "US Election"
+   ],
+   "outcomes": [
+    [
+     "Republican",
+     0.835
+    ],
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Democrat",
+     0.085
+    ]
+   ],
+   "nMarkets": 3
+  },
+  {
+   "id": "1633238",
+   "title": "US Enacts 20% Credit Card Interest Rate Cap by...?",
+   "slug": "us-enacts-20-credit-card-interest-rate-cap-by",
+   "createdAt": "2026-12-28T21:22:24.055039Z",
+   "endDate": "2028-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/credit-card-interest-rate-cap-signed-into-law-by-czHipKtVDd7F.jpg",
+   "volume": 101.136358,
+   "tags": [
+    "APR",
+    "Finance",
+    "Congress",
+    "Politics"
+   ],
+   "outcomes": [
+    [
+     "December 31, 2027",
+     0.19
+    ],
+    [
+     "June 30, 2027",
+     0.115
+    ]
+   ],
+   "nMarkets": 2
+  },
+  {
+   "id": "1633235",
+   "title": "MN-03 Special Election Winner",
+   "slug": "mn-03-special-election-winner",
+   "createdAt": "2026-12-28T21:22:09.980975Z",
+   "endDate": "2027-05-26T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/state_flags/MN.png",
+   "volume": 40.0,
+   "tags": [
+    "Politics",
+    "Elections",
+    "minnesota",
+    "US Election"
+   ],
+   "outcomes": [
+    [
+     "Democrat",
+     0.54
+    ],
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Republican",
+     0.125
+    ]
+   ],
+   "nMarkets": 3
+  },
+  {
+   "id": "1633234",
+   "title": "MN-03 Special Election Republican Primary Winner",
+   "slug": "mn-03-special-election-republican-primary-winner",
+   "createdAt": "2026-12-28T21:21:59.120256Z",
+   "endDate": "2027-03-10T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/state_flags/MN.png",
+   "volume": 361.347956,
+   "tags": [
+    "Politics",
+    "Elections",
+    "minnesota",
+    "US Election"
+   ],
+   "outcomes": [
+    [
+     "Tyler Bass",
+     0.565
+    ],
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Quentin Wittrock",
+     0.4
+    ]
+   ],
+   "nMarkets": 3
+  },
+  {
+   "id": "1633233",
+   "title": "MN-03 Special Election Democratic Primary Winner",
+   "slug": "mn-03-special-election-democratic-primary-winner",
+   "createdAt": "2026-12-28T21:21:49.961504Z",
+   "endDate": "2027-03-10T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/state_flags/MN.png",
+   "volume": 40.0,
+   "tags": [
+    "Politics",
+    "Elections",
+    "minnesota",
+    "US Election"
+   ],
+   "outcomes": [
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Heather Edelson",
+     0.415
+    ],
+    [
+     "Huldah Momanyi-Hiltsley",
+     0.35
+    ]
+   ],
+   "nMarkets": 6
+  },
+  {
+   "id": "1633230",
+   "title": "2028 Utah Senate Republican Primary Winner",
+   "slug": "2028-utah-senate-republican-primary-winner",
+   "createdAt": "2026-12-28T21:21:05.275543Z",
+   "endDate": "2028-06-28T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/state_flags/UT.png",
+   "volume": 77.219777,
+   "tags": [
+    "utah",
+    "Politics",
+    "Elections",
+    "Primaries"
+   ],
+   "outcomes": [
+    [
+     "Mike Lee",
+     0.72
+    ],
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Trent Staggs",
+     0.085
+    ]
+   ],
+   "nMarkets": 6
+  },
+  {
+   "id": "1633229",
+   "title": "2028 Kansas Senate Republican Primary Winner",
+   "slug": "2028-kansas-senate-republican-primary-winner",
+   "createdAt": "2026-12-28T21:20:51.449215Z",
+   "endDate": "2028-08-02T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/state_flags/KS.png",
+   "volume": 75.105556,
+   "tags": [
+    "Kansas",
+    "Politics",
+    "Elections",
+    "Primaries"
+   ],
+   "outcomes": [
+    [
+     "Jerry Moran",
+     0.55
+    ],
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Scott Schwab",
+     0.41
+    ]
+   ],
+   "nMarkets": 8
+  },
+  {
+   "id": "1633228",
+   "title": "2028 Connecticut Senate Democratic Primary Winner",
+   "slug": "2028-connecticut-senate-democratic-primary-winner",
+   "createdAt": "2026-12-28T21:20:42.973852Z",
+   "endDate": "2028-08-09T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/state_flags/CT.png",
+   "volume": 330.0,
+   "tags": [
+    "Politics",
+    "Elections",
+    "Primaries",
+    "Connecticut"
+   ],
+   "outcomes": [
+    [
+     "Richard Blumenthal",
+     0.58
+    ],
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Luke Bronin",
+     0.15
+    ]
+   ],
+   "nMarkets": 8
+  },
+  {
+   "id": "1633227",
+   "title": "2028 Arizona Senate Democratic Primary Winner",
+   "slug": "2028-arizona-senate-democratic-primary-winner",
+   "createdAt": "2026-12-28T21:20:31.788979Z",
+   "endDate": "2028-07-19T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/state_flags/AZ.png",
+   "volume": 0.0,
+   "tags": [
+    "arizona",
+    "Politics",
+    "Elections",
+    "Primaries"
+   ],
+   "outcomes": [
+    [
+     "Mark Kelly",
+     0.63
+    ],
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Greg Stanton",
+     0.28
+    ]
+   ],
+   "nMarkets": 7
+  },
+  {
+   "id": "1633226",
+   "title": "2028 Colorado Senate Democratic Primary Winner",
+   "slug": "2028-colorado-senate-democratic-primary-winner",
+   "createdAt": "2026-12-28T21:20:22.299905Z",
+   "endDate": "2028-06-28T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/state_flags/CO.png",
+   "volume": 47.035156,
+   "tags": [
+    "colorado",
+    "Politics",
+    "Elections",
+    "Primaries"
+   ],
+   "outcomes": [
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Jena Griswold",
+     0.39
+    ],
+    [
+     "Jason Crow",
+     0.205
+    ]
+   ],
+   "nMarkets": 8
+  },
+  {
+   "id": "1633213",
+   "title": "John McEntee 2028 election exact outcome?",
+   "slug": "john-mcentee-2028-election-exact-outcome",
+   "createdAt": "2026-12-28T21:16:41.912826Z",
+   "endDate": "2028-11-08T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/pf26-john-mcentee-r-0e92a7b298.jpg",
+   "volume": 111.944445,
+   "tags": [
+    "Politics",
+    "Elections",
+    "US Election",
+    "2028 Election"
+   ],
+   "outcomes": [
+    [
+     "Runs and loses GOP nomination",
+     0.585
+    ],
+    [
+     "Doesn't announce GOP run before 2028",
+     0.33
+    ],
+    [
+     "Wins GOP nomination and loses general",
+     0.07
+    ]
+   ],
+   "nMarkets": 4
+  },
+  {
+   "id": "1633212",
+   "title": "Which CEOs will be announced out before 2028?",
+   "slug": "which-ceos-will-be-announced-out-before-2028",
+   "createdAt": "2026-12-28T21:15:48.821186Z",
+   "endDate": "2028-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/ceosout-2027-2E11LqOiqQcd.png",
+   "volume": 30.20405,
+   "tags": [
+    "AI",
+    "Tech",
+    "Earn 5%",
+    "Economy"
+   ],
+   "outcomes": [
+    [
+     "Brian Armstrong - Coinbase",
+     0.51
+    ],
+    [
+     "Josh D'Amaro - Disney",
+     0.51
+    ],
+    [
+     "Lip-Bu Tan - Intel",
+     0.51
+    ]
+   ],
+   "nMarkets": 20
+  },
+  {
+   "id": "1633109",
+   "title": "Federal Court Blocks Epstein Files Transparency Act II by June 30, 2027?",
+   "slug": "federal-court-blocks-epstein-files-transparency-act-ii-by-june-30-2027",
+   "createdAt": "2026-12-28T20:59:25.07563Z",
+   "endDate": "2027-07-01T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-trump-release-epstein-files-by-1D_iBMrzbQj2.jpg",
+   "volume": 882.853339,
+   "tags": [
+    "Trump",
+    "Epstein",
+    "Judicial",
+    "Politics"
+   ],
+   "outcomes": [
+    [
+     "No",
+     0.79
+    ],
+    [
+     "Yes",
+     0.21
+    ]
+   ],
+   "nMarkets": 1
+  },
+  {
+   "id": "1633042",
+   "title": "2027 Taiwanese Legislative By-Elections: Party Winner?",
+   "slug": "2027-taiwanese-legislative-by-elections-party-winner",
+   "createdAt": "2026-12-28T20:55:28.124437Z",
+   "endDate": "2027-03-14T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/2026-taiwanese-local-elections-party-winner-xa504WGpUTD4.jpg",
+   "volume": 2014.777206,
+   "tags": [
+    "Taiwan",
+    "Politics",
+    "Elections",
+    "Global Elections"
+   ],
+   "outcomes": [
+    [
+     "Democratic Progressive Party (DPP)",
+     0.9535
+    ],
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Kuomintang (KMT)",
+     0.0385
+    ]
+   ],
+   "nMarkets": 4
+  },
   {
    "id": "1630154",
    "title": "Cuban airspace closed by...?",
@@ -2852,162 +3669,6 @@
     [
      "December 31, 2026",
      0.48
-    ]
-   ],
-   "nMarkets": 2
-  },
-  {
-   "id": "1560714",
-   "title": "Stripe IPO by ___?",
-   "slug": "stripe-ipo-by",
-   "createdAt": "2026-12-14T15:29:44.14864Z",
-   "endDate": "2028-01-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/stripe-ipo-in-2025-GG3PqVSh0Iil.png",
-   "volume": 0.0,
-   "tags": [
-    "IPO",
-    "IPOs",
-    "Stripe",
-    "Finance"
-   ],
-   "outcomes": [
-    [
-     "December 31, 2027",
-     0.52
-    ],
-    [
-     "June 30, 2027",
-     0.51
-    ]
-   ],
-   "nMarkets": 2
-  },
-  {
-   "id": "1560713",
-   "title": "Revolut IPO by ___?",
-   "slug": "revolut-ipo-by",
-   "createdAt": "2026-12-14T15:29:34.338099Z",
-   "endDate": "2028-01-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/revolut-ipo-before-2027-IfFF_Y0Lgp4t.png",
-   "volume": 0.0,
-   "tags": [
-    "IPO",
-    "IPOs",
-    "Finance",
-    "Revolut"
-   ],
-   "outcomes": [
-    [
-     "December 31, 2027",
-     0.53
-    ],
-    [
-     "June 30, 2027",
-     0.49
-    ]
-   ],
-   "nMarkets": 2
-  },
-  {
-   "id": "1560712",
-   "title": "Ramp IPO by ___?",
-   "slug": "ramp-ipo-by",
-   "createdAt": "2026-12-14T15:29:10.735536Z",
-   "endDate": "2028-01-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/ramp-ipo-in-2025-BH71iQdWUZ7P.png",
-   "volume": 0.0,
-   "tags": [
-    "IPO",
-    "IPOs",
-    "Finance",
-    "Big Tech"
-   ],
-   "outcomes": [
-    [
-     "December 31, 2027",
-     0.21
-    ],
-    [
-     "June 30, 2027",
-     0.095
-    ]
-   ],
-   "nMarkets": 2
-  },
-  {
-   "id": "1560708",
-   "title": "Anduril IPO by ___?",
-   "slug": "anduril-ipo-by",
-   "createdAt": "2026-12-14T15:28:57.744432Z",
-   "endDate": "2028-01-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/anduril-ipo-in-2025-jjiEGWY2PI37.png",
-   "volume": 0.0,
-   "tags": [
-    "IPO",
-    "IPOs",
-    "Anduril",
-    "Finance"
-   ],
-   "outcomes": [
-    [
-     "December 31, 2027",
-     0.155
-    ],
-    [
-     "June 30, 2027",
-     0.095
-    ]
-   ],
-   "nMarkets": 2
-  },
-  {
-   "id": "1560707",
-   "title": "Perplexity IPO by ___?",
-   "slug": "perplexity-ipo-by",
-   "createdAt": "2026-12-14T15:28:40.4459Z",
-   "endDate": "2028-01-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/-perplexity-874411c851.jpg",
-   "volume": 0.0,
-   "tags": [
-    "AI",
-    "IPO",
-    "IPOs",
-    "Finance"
-   ],
-   "outcomes": [
-    [
-     "December 31, 2027",
-     0.255
-    ],
-    [
-     "June 30, 2027",
-     0.11
-    ]
-   ],
-   "nMarkets": 2
-  },
-  {
-   "id": "1560706",
-   "title": "Databricks IPO by ___?",
-   "slug": "databricks-ipo-by",
-   "createdAt": "2026-12-14T15:27:50.417248Z",
-   "endDate": "2028-01-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/databricks-ipo-in-2025-WZT_juwaYKmp.png",
-   "volume": 0.0,
-   "tags": [
-    "AI",
-    "IPO",
-    "IPOs",
-    "Finance"
-   ],
-   "outcomes": [
-    [
-     "December 31, 2027",
-     0.265
-    ],
-    [
-     "June 30, 2027",
-     0.125
     ]
    ],
    "nMarkets": 2

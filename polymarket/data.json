@@ -1,6 +1,1082 @@
 {
- "generatedAt": "2026-12-29T11:51:05.953250+00:00",
+ "generatedAt": "2026-12-30T11:26:55.380972+00:00",
  "questions": [
+  {
+   "id": "1639450",
+   "title": "US lifts Cuba OFAC sanctions by...?",
+   "slug": "us-lifts-cuba-ofac-sanctions-by",
+   "createdAt": "2026-12-30T02:46:44.767365Z",
+   "endDate": "2027-07-01T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/cuban-regime-falls-in-2026-MKyeGIfY1O2c.jpg",
+   "volume": 395.702701,
+   "tags": [
+    "Cuba",
+    "Trump",
+    "Politics",
+    "Sanctions"
+   ],
+   "outcomes": [
+    [
+     "June 30, 2027",
+     0.305
+    ],
+    [
+     "March 31, 2027",
+     0.24
+    ]
+   ],
+   "nMarkets": 2
+  },
+  {
+   "id": "1639449",
+   "title": "US imposes new sanctions on Cuba by...?",
+   "slug": "us-imposes-new-sanctions-on-cuba-by",
+   "createdAt": "2026-12-30T02:45:34.650565Z",
+   "endDate": "2027-04-01T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/cuban-regime-falls-in-2026-MKyeGIfY1O2c.jpg",
+   "volume": 3347.746229,
+   "tags": [
+    "Cuba",
+    "Trump",
+    "Economy",
+    "Politics"
+   ],
+   "outcomes": [
+    [
+     "March 31, 2027",
+     0.7
+    ],
+    [
+     "January 31, 2027",
+     0.525
+    ]
+   ],
+   "nMarkets": 2
+  },
+  {
+   "id": "1639428",
+   "title": "US authorizes fuel shipments to Cuba's power sector by...?",
+   "slug": "us-authorizes-fuel-shipments-to-cubas-power-sector-by",
+   "createdAt": "2026-12-30T02:43:53.176547Z",
+   "endDate": "2027-07-01T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/cuban-regime-falls-in-2026-MKyeGIfY1O2c.jpg",
+   "volume": 563.111829,
+   "tags": [
+    "Cuba",
+    "Trump",
+    "World",
+    "Sanctions"
+   ],
+   "outcomes": [
+    [
+     "June 30, 2027",
+     0.355
+    ],
+    [
+     "March 31, 2027",
+     0.255
+    ]
+   ],
+   "nMarkets": 2
+  },
+  {
+   "id": "1638914",
+   "title": "OpenAI $1T+ IPO before 2028?",
+   "slug": "openai-1t-ipo-before-2028",
+   "createdAt": "2026-12-29T23:52:14.316791Z",
+   "endDate": "2028-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/openai-1t-ipo-before-2027-bsxipObKgnS9.jpg",
+   "volume": 218.632347,
+   "tags": [
+    "IPO",
+    "IPOs",
+    "OpenAI",
+    "Earn 5%"
+   ],
+   "outcomes": [
+    [
+     "Yes",
+     0.65
+    ],
+    [
+     "No",
+     0.35
+    ]
+   ],
+   "nMarkets": 1
+  },
+  {
+   "id": "1638883",
+   "title": "Lorenzo Musetti vs. Novak Djokovic - Exact Score",
+   "slug": "sixkings-musetti-djokovi-2026-12-30-exact-score",
+   "createdAt": "2026-12-29T23:44:00.599513Z",
+   "endDate": "2027-01-06T18:00:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/league-icons/sixkings-2026-952dbb75.png",
+   "volume": 0.0,
+   "tags": [
+    "Tennis",
+    "Sports",
+    "Games",
+    "Six Kings Slam"
+   ],
+   "outcomes": [
+    [
+     "Lorenzo Musetti 2-0",
+     0.49
+    ],
+    [
+     "Lorenzo Musetti 2-1",
+     0.49
+    ],
+    [
+     "Novak Djokovic 2-0",
+     0.49
+    ]
+   ],
+   "nMarkets": 4
+  },
+  {
+   "id": "1638882",
+   "title": "Carlos Alcaraz vs. Alexander Zverev - Exact Score",
+   "slug": "sixkings-alcaraz-zverev-2026-12-30-exact-score",
+   "createdAt": "2026-12-29T23:44:00.563743Z",
+   "endDate": "2027-01-06T16:30:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/league-icons/sixkings-2026-952dbb75.png",
+   "volume": 0.0,
+   "tags": [
+    "Tennis",
+    "Sports",
+    "Games",
+    "Six Kings Slam"
+   ],
+   "outcomes": [
+    [
+     "Carlos Alcaraz 2-1",
+     0.49
+    ],
+    [
+     "Alexander Zverev 2-0",
+     0.49
+    ],
+    [
+     "Alexander Zverev 2-1",
+     0.49
+    ]
+   ],
+   "nMarkets": 4
+  },
+  {
+   "id": "1638701",
+   "title": "US offers a reward for Diaz-Canel by...?",
+   "slug": "us-offers-a-reward-for-diaz-canel-by",
+   "createdAt": "2026-12-29T22:32:18.521395Z",
+   "endDate": "2028-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/miguel-diaz-canel-cuban-president-charged-in-the-us-Ai5PHSHl8E8D.jpg",
+   "volume": 4078.963552,
+   "tags": [
+    "Cuba",
+    "Trump",
+    "President",
+    "Venezuela"
+   ],
+   "outcomes": [
+    [
+     "December 31, 2027",
+     0.43
+    ],
+    [
+     "June 30, 2027",
+     0.19
+    ],
+    [
+     "March 31, 2027",
+     0.165
+    ]
+   ],
+   "nMarkets": 3
+  },
+  {
+   "id": "1638668",
+   "title": "Military action in Kaliningrad Oblast by...?",
+   "slug": "military-action-in-kaliningrad-oblast-by",
+   "createdAt": "2026-12-29T22:18:09.723721Z",
+   "endDate": "2028-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/kaliningrad-oblast-parliament-election-party-winner-I707slCWvvc5.jpg",
+   "volume": 4018.054825,
+   "tags": [
+    "NATO",
+    "World",
+    "Europe",
+    "Russia"
+   ],
+   "outcomes": [
+    [
+     "December 31, 2027",
+     0.175
+    ],
+    [
+     "June 30, 2027",
+     0.115
+    ]
+   ],
+   "nMarkets": 2
+  },
+  {
+   "id": "1638524",
+   "title": "Saudi-Houthi ceasefire agreement announced by...?",
+   "slug": "saudi-houthi-ceasefire-agreement-announced-byptptpt-20261127",
+   "createdAt": "2026-12-29T21:34:02.214304Z",
+   "endDate": "2027-07-01T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/saudi-houthi-ceasefire-agreement-announced-by-nr_B4_vRYXsz.jpg",
+   "volume": 1893.315299,
+   "tags": [
+    "Yemen",
+    "Houthis",
+    "ceasefire",
+    "Peace Deal"
+   ],
+   "outcomes": [
+    [
+     "June 30, 2027",
+     0.305
+    ],
+    [
+     "March 31, 2027",
+     0.23
+    ],
+    [
+     "February 28, 2027",
+     0.15
+    ]
+   ],
+   "nMarkets": 4
+  },
+  {
+   "id": "1638457",
+   "title": "2028 AL-03 House Election Winner",
+   "slug": "2028-al-03-house-election-winner",
+   "createdAt": "2026-12-29T21:13:00.855852Z",
+   "endDate": "2028-11-08T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/state_flags/AL.png",
+   "volume": 470.392409,
+   "tags": [
+    "alabama",
+    "Politics",
+    "Elections",
+    "US Election"
+   ],
+   "outcomes": [
+    [
+     "Republican",
+     0.925
+    ],
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Democrat",
+     0.085
+    ]
+   ],
+   "nMarkets": 3
+  },
+  {
+   "id": "1638456",
+   "title": "2028 AL-04 House Election Winner",
+   "slug": "2028-al-04-house-election-winner",
+   "createdAt": "2026-12-29T21:12:57.120183Z",
+   "endDate": "2028-11-08T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/state_flags/AL.png",
+   "volume": 1609.955456,
+   "tags": [
+    "alabama",
+    "Politics",
+    "Elections",
+    "US Election"
+   ],
+   "outcomes": [
+    [
+     "Republican",
+     0.925
+    ],
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Democrat",
+     0.035
+    ]
+   ],
+   "nMarkets": 3
+  },
+  {
+   "id": "1638455",
+   "title": "2028 AL-05 House Election Winner",
+   "slug": "2028-al-05-house-election-winner",
+   "createdAt": "2026-12-29T21:12:52.510194Z",
+   "endDate": "2028-11-08T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/state_flags/AL.png",
+   "volume": 162.139159,
+   "tags": [
+    "alabama",
+    "Politics",
+    "Elections",
+    "US Election"
+   ],
+   "outcomes": [
+    [
+     "Republican",
+     0.875
+    ],
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Democrat",
+     0.085
+    ]
+   ],
+   "nMarkets": 3
+  },
+  {
+   "id": "1638454",
+   "title": "2028 AL-06 House Election Winner",
+   "slug": "2028-al-06-house-election-winner",
+   "createdAt": "2026-12-29T21:12:48.642312Z",
+   "endDate": "2028-11-08T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/state_flags/AL.png",
+   "volume": 182.678042,
+   "tags": [
+    "alabama",
+    "Politics",
+    "Elections",
+    "US Election"
+   ],
+   "outcomes": [
+    [
+     "Republican",
+     0.69
+    ],
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Democrat",
+     0.25
+    ]
+   ],
+   "nMarkets": 3
+  },
+  {
+   "id": "1638453",
+   "title": "2028 AL-07 House Election Winner",
+   "slug": "2028-al-07-house-election-winner",
+   "createdAt": "2026-12-29T21:12:45.366333Z",
+   "endDate": "2028-11-08T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/state_flags/AL.png",
+   "volume": 11.130827,
+   "tags": [
+    "alabama",
+    "Politics",
+    "Elections",
+    "US Election"
+   ],
+   "outcomes": [
+    [
+     "Democrat",
+     0.86
+    ],
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Republican",
+     0.095
+    ]
+   ],
+   "nMarkets": 3
+  },
+  {
+   "id": "1638452",
+   "title": "2028 AK-AL House Election Winner",
+   "slug": "2028-ak-al-house-election-winner",
+   "createdAt": "2026-12-29T21:12:40.941675Z",
+   "endDate": "2028-11-08T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/state_flags/AK.png",
+   "volume": 640.320236,
+   "tags": [
+    "alaska",
+    "Politics",
+    "Elections",
+    "US Election"
+   ],
+   "outcomes": [
+    [
+     "Republican",
+     0.545
+    ],
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Democrat",
+     0.335
+    ]
+   ],
+   "nMarkets": 3
+  },
+  {
+   "id": "1638451",
+   "title": "2028 AZ-01 House Election Winner",
+   "slug": "2028-az-01-house-election-winner",
+   "createdAt": "2026-12-29T21:12:36.567789Z",
+   "endDate": "2028-11-08T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/state_flags/AZ.png",
+   "volume": 0.0,
+   "tags": [
+    "arizona",
+    "Politics",
+    "Elections",
+    "US Election"
+   ],
+   "outcomes": [
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Republican",
+     0.35
+    ],
+    [
+     "Democrat",
+     0.345
+    ]
+   ],
+   "nMarkets": 3
+  },
+  {
+   "id": "1638450",
+   "title": "2028 AZ-02 House Election Winner",
+   "slug": "2028-az-02-house-election-winner",
+   "createdAt": "2026-12-29T21:12:33.042274Z",
+   "endDate": "2028-11-08T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/state_flags/AZ.png",
+   "volume": 147.371482,
+   "tags": [
+    "arizona",
+    "Politics",
+    "Elections",
+    "US Election"
+   ],
+   "outcomes": [
+    [
+     "Republican",
+     0.665
+    ],
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Democrat",
+     0.255
+    ]
+   ],
+   "nMarkets": 3
+  },
+  {
+   "id": "1638449",
+   "title": "2028 AZ-03 House Election Winner",
+   "slug": "2028-az-03-house-election-winner",
+   "createdAt": "2026-12-29T21:12:28.284708Z",
+   "endDate": "2028-11-08T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/state_flags/AZ.png",
+   "volume": 174.566667,
+   "tags": [
+    "arizona",
+    "Politics",
+    "Elections",
+    "US Election"
+   ],
+   "outcomes": [
+    [
+     "Democrat",
+     0.805
+    ],
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Republican",
+     0.15
+    ]
+   ],
+   "nMarkets": 3
+  },
+  {
+   "id": "1638447",
+   "title": "2028 AL-02 House Election Winner",
+   "slug": "2028-al-02-house-election-winner",
+   "createdAt": "2026-12-29T21:11:37.998457Z",
+   "endDate": "2028-11-08T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/state_flags/AL.png",
+   "volume": 0.0,
+   "tags": [
+    "alabama",
+    "Politics",
+    "Elections",
+    "US Election"
+   ],
+   "outcomes": [
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Republican",
+     0.425
+    ],
+    [
+     "Democrat",
+     0.37
+    ]
+   ],
+   "nMarkets": 3
+  },
+  {
+   "id": "1638436",
+   "title": "Pennsylvania Republican Presidential Primary Winner 2028",
+   "slug": "pennsylvania-presidential-republican-primary-winner-2028",
+   "createdAt": "2026-12-29T21:07:31.102848Z",
+   "endDate": "2028-04-26T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/state_flags/PA.png",
+   "volume": 727.466664,
+   "tags": [
+    "Politics",
+    "Elections",
+    "Primaries",
+    "US Election"
+   ],
+   "outcomes": [
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "J.D. Vance",
+     0.275
+    ],
+    [
+     "Marco Rubio",
+     0.21
+    ]
+   ],
+   "nMarkets": 22
+  },
+  {
+   "id": "1638435",
+   "title": "Pennsylvania Democratic Presidential Primary Winner 2028",
+   "slug": "pennsylvania-presidential-democratic-primary-winner-2028",
+   "createdAt": "2026-12-29T21:07:28.188576Z",
+   "endDate": "2028-04-26T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/state_flags/PA.png",
+   "volume": 1763.917625,
+   "tags": [
+    "Politics",
+    "Elections",
+    "Primaries",
+    "US Election"
+   ],
+   "outcomes": [
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Jon Ossoff",
+     0.205
+    ],
+    [
+     "Cory Booker",
+     0.09
+    ]
+   ],
+   "nMarkets": 23
+  },
+  {
+   "id": "1638434",
+   "title": "Texas Republican Presidential Primary Winner 2028",
+   "slug": "texas-presidential-republican-primary-winner-2028",
+   "createdAt": "2026-12-29T21:07:24.826832Z",
+   "endDate": "2028-03-08T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/state_flags/TX.png",
+   "volume": 315.0,
+   "tags": [
+    "Politics",
+    "Elections",
+    "Primaries",
+    "US Election"
+   ],
+   "outcomes": [
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "J.D. Vance",
+     0.31
+    ],
+    [
+     "Marco Rubio",
+     0.15
+    ]
+   ],
+   "nMarkets": 22
+  },
+  {
+   "id": "1638433",
+   "title": "Texas Democratic Presidential Primary Winner 2028",
+   "slug": "texas-presidential-democratic-primary-winner-2028",
+   "createdAt": "2026-12-29T21:07:23.203942Z",
+   "endDate": "2028-03-08T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/state_flags/TX.png",
+   "volume": 949.486831,
+   "tags": [
+    "Politics",
+    "Elections",
+    "Primaries",
+    "US Election"
+   ],
+   "outcomes": [
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Jon Ossoff",
+     0.25
+    ],
+    [
+     "Kamala Harris",
+     0.12
+    ]
+   ],
+   "nMarkets": 23
+  },
+  {
+   "id": "1638432",
+   "title": "California Republican Presidential Primary Winner 2028",
+   "slug": "california-presidential-republican-primary-winner-2028",
+   "createdAt": "2026-12-29T21:07:14.381168Z",
+   "endDate": "2028-03-08T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/state_flags/CA.png",
+   "volume": 671.1373,
+   "tags": [
+    "Politics",
+    "Elections",
+    "Primaries",
+    "US Election"
+   ],
+   "outcomes": [
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "J.D. Vance",
+     0.28
+    ],
+    [
+     "Marco Rubio",
+     0.225
+    ]
+   ],
+   "nMarkets": 22
+  },
+  {
+   "id": "1638431",
+   "title": "California Democratic Presidential Primary Winner 2028",
+   "slug": "california-presidential-democratic-primary-winner-2028",
+   "createdAt": "2026-12-29T21:06:57.01269Z",
+   "endDate": "2028-03-08T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/state_flags/CA.png",
+   "volume": 488.9613,
+   "tags": [
+    "Politics",
+    "Elections",
+    "Primaries",
+    "US Election"
+   ],
+   "outcomes": [
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Jon Ossoff",
+     0.2
+    ],
+    [
+     "Gavin Newsom",
+     0.185
+    ]
+   ],
+   "nMarkets": 23
+  },
+  {
+   "id": "1638430",
+   "title": "Mark Kelly 2028 election exact outcome?",
+   "slug": "mark-kelly-2028-election-exact-outcome",
+   "createdAt": "2026-12-29T21:06:46.609108Z",
+   "endDate": "2028-11-08T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/pf26-mark-kelly-d-8782f9cab0.jpg",
+   "volume": 765.725624,
+   "tags": [
+    "Politics",
+    "Elections",
+    "US Election",
+    "2028 Election"
+   ],
+   "outcomes": [
+    [
+     "Runs and loses Dem nomination",
+     0.66
+    ],
+    [
+     "Doesn't announce Dem run before 2028",
+     0.215
+    ],
+    [
+     "Wins Dem nomination and loses general",
+     0.08
+    ]
+   ],
+   "nMarkets": 4
+  },
+  {
+   "id": "1638418",
+   "title": "NYC Enacts $20 Minimum Wage by December 31, 2027?",
+   "slug": "nyc-enacts-20-minimum-wage-by-december-31-2027",
+   "createdAt": "2026-12-29T21:05:06.109386Z",
+   "endDate": "2028-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-mamdani-raise-the-minimum-wage-to-30-before-2027-MfedQlxki60R.jpg",
+   "volume": 344.357895,
+   "tags": [
+    "Mamdani",
+    "Politics",
+    "NYC Mayor",
+    "New York City"
+   ],
+   "outcomes": [
+    [
+     "No",
+     0.875
+    ],
+    [
+     "Yes",
+     0.125
+    ]
+   ],
+   "nMarkets": 1
+  },
+  {
+   "id": "1638417",
+   "title": "Will Cuba become a US territory or state before 2028?",
+   "slug": "will-cuba-become-a-us-territory-or-state-before-2028",
+   "createdAt": "2026-12-29T21:04:08.103987Z",
+   "endDate": "2028-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-x-cuba-economic-deal-by-CoPRjPAYY6ql.jpg",
+   "volume": 3381.836962,
+   "tags": [
+    "Cuba",
+    "World",
+    "Politics",
+    "Geopolitics"
+   ],
+   "outcomes": [
+    [
+     "No",
+     0.961
+    ],
+    [
+     "Yes",
+     0.039
+    ]
+   ],
+   "nMarkets": 1
+  },
+  {
+   "id": "1638411",
+   "title": "How Many House Votes for Cuba War Powers Resolution by January 31?",
+   "slug": "how-many-house-votes-for-cuba-war-powers-resolution-by-january-31",
+   "createdAt": "2026-12-29T21:00:11.895868Z",
+   "endDate": "2027-02-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-strike-on-cuba-by-EstR5MqlPUOe.jpg",
+   "volume": 12292.298731,
+   "tags": [
+    "Cuba",
+    "Trump",
+    "Congress",
+    "Politics"
+   ],
+   "outcomes": [
+    [
+     "250+",
+     0.87
+    ],
+    [
+     "260+",
+     0.215
+    ],
+    [
+     "270+",
+     0.075
+    ]
+   ],
+   "nMarkets": 11
+  },
+  {
+   "id": "1638360",
+   "title": "Best AI Lab on Vals Science Index end of February?",
+   "slug": "best-ai-lab-on-vals-science-index-end-of-february",
+   "createdAt": "2026-12-29T20:54:59.181073Z",
+   "endDate": "2027-03-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/vals-labs-vals-be67cf6c68.jpg",
+   "volume": 4662.812463,
+   "tags": [
+    "AI",
+    "Tech",
+    "AI Rankings"
+   ],
+   "outcomes": [
+    [
+     "OpenAI",
+     0.525
+    ],
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Anthropic",
+     0.235
+    ]
+   ],
+   "nMarkets": 15
+  },
+  {
+   "id": "1638359",
+   "title": "Best AI Lab on Vals Index end of February?",
+   "slug": "best-ai-lab-on-vals-index-end-of-february",
+   "createdAt": "2026-12-29T20:54:54.040538Z",
+   "endDate": "2027-03-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/vals-labs-vals-be67cf6c68.jpg",
+   "volume": 7158.164893,
+   "tags": [
+    "AI",
+    "Tech",
+    "AI Rankings"
+   ],
+   "outcomes": [
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "OpenAI",
+     0.38
+    ],
+    [
+     "Anthropic",
+     0.305
+    ]
+   ],
+   "nMarkets": 16
+  },
+  {
+   "id": "1638257",
+   "title": "Next Kimi K Pro model (3.2+) released by...?",
+   "slug": "next-kimi-k-pro-model-3pt2-released-by",
+   "createdAt": "2026-12-29T20:52:17.266934Z",
+   "endDate": "2027-04-01T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/kimi-k3-released-by-1F1VsyMXhK4q.jpg",
+   "volume": 0.0,
+   "tags": [
+    "AI",
+    "Kimi",
+    "Tech",
+    "Moonshot"
+   ],
+   "outcomes": [
+    [
+     "March 31",
+     0.66
+    ],
+    [
+     "January 31",
+     0.225
+    ]
+   ],
+   "nMarkets": 2
+  },
+  {
+   "id": "1638247",
+   "title": "Next Grok Model (4.8+): Text Arena Rank Debut?",
+   "slug": "next-grok-model-4pt8-text-arena-rank-debut-20261229",
+   "createdAt": "2026-12-29T20:52:05.189516Z",
+   "endDate": "2027-07-01T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/grok-4pt20-released-by-FREAnoCYA7aN.jpg",
+   "volume": 3011.165692,
+   "tags": [
+    "AI",
+    "xAI",
+    "Grok",
+    "Tech"
+   ],
+   "outcomes": [
+    [
+     "Top 20",
+     0.27
+    ],
+    [
+     "Top 10",
+     0.115
+    ],
+    [
+     "Top 5",
+     0.105
+    ]
+   ],
+   "nMarkets": 4
+  },
+  {
+   "id": "1638244",
+   "title": "Next Grok Model (4.8+): HLE-Diamond Debut?",
+   "slug": "next-grok-model-4pt8-hle-diamond-debut-20261229",
+   "createdAt": "2026-12-29T20:51:55.680773Z",
+   "endDate": "2027-07-01T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/grok-4pt20-released-by-FREAnoCYA7aN.jpg",
+   "volume": 3373.578269,
+   "tags": [
+    "AI",
+    "xAI",
+    "Grok",
+    "Tech"
+   ],
+   "outcomes": [
+    [
+     "20%+",
+     0.92
+    ],
+    [
+     "25%+",
+     0.825
+    ],
+    [
+     "35%+",
+     0.67
+    ]
+   ],
+   "nMarkets": 5
+  },
+  {
+   "id": "1638243",
+   "title": "Next DeepSeek Pro Model: HLE-Diamond Debut?",
+   "slug": "next-deepseek-pro-model-hle-diamond-debut-20261229",
+   "createdAt": "2026-12-29T20:51:50.423273Z",
+   "endDate": "2027-07-01T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/deepseek-ipo-byptptpt-20260714175933543-43fMFYI_xXu5.png",
+   "volume": 1438.965715,
+   "tags": [
+    "AI",
+    "Tech",
+    "DeepSeek",
+    "AI Releases"
+   ],
+   "outcomes": [
+    [
+     "5%+",
+     0.785
+    ],
+    [
+     "10%+",
+     0.685
+    ],
+    [
+     "15%+",
+     0.635
+    ]
+   ],
+   "nMarkets": 5
+  },
+  {
+   "id": "1638242",
+   "title": "DeepSeek V5 released by...?",
+   "slug": "deepseek-v5-released-by",
+   "createdAt": "2026-12-29T20:51:46.877426Z",
+   "endDate": "2027-07-01T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/deepseek-ipo-byptptpt-20260714175933543-43fMFYI_xXu5.png",
+   "volume": 1491.431927,
+   "tags": [
+    "AI",
+    "Tech",
+    "DeepSeek",
+    "AI Releases"
+   ],
+   "outcomes": [
+    [
+     "June 30",
+     0.6
+    ],
+    [
+     "March 31",
+     0.34
+    ],
+    [
+     "January 31",
+     0.32
+    ]
+   ],
+   "nMarkets": 3
+  },
+  {
+   "id": "1638177",
+   "title": "Who will be accused of the Google hack by January 31, 2027?",
+   "slug": "who-will-be-accused-of-the-google-hack-by-january-31-2027",
+   "createdAt": "2026-12-29T20:38:18.327538Z",
+   "endDate": "2027-02-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-google-have-the-top-ai-model-on-february-28-MS2LhSAdlHGk.jpg",
+   "volume": 5988.861581,
+   "tags": [
+    "AI",
+    "Tech",
+    "hack",
+    "Gemini"
+   ],
+   "outcomes": [
+    [
+     "Russia",
+     0.1
+    ],
+    [
+     "North Korea",
+     0.095
+    ],
+    [
+     "China",
+     0.09
+    ]
+   ],
+   "nMarkets": 4
+  },
   {
    "id": "1633830",
    "title": "Miguel D\u00edaz-Canel leaves Cuba by...?",
@@ -3007,671 +4083,6 @@
     ]
    ],
    "nMarkets": 1
-  },
-  {
-   "id": "1569264",
-   "title": "2028 Oklahoma Senate Election Winner",
-   "slug": "2028-oklahoma-senate-election-winner",
-   "createdAt": "2026-12-16T02:46:48.666073Z",
-   "endDate": "2028-11-08T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/z-81f0312be2.png",
-   "volume": 228.173914,
-   "tags": [
-    "Senate",
-    "oklahoma",
-    "Politics",
-    "Elections"
-   ],
-   "outcomes": [
-    [
-     "Republican",
-     0.645
-    ],
-    [
-     "Other",
-     0.5
-    ],
-    [
-     "Democrat",
-     0.175
-    ]
-   ],
-   "nMarkets": 3
-  },
-  {
-   "id": "1569263",
-   "title": "2028 Missouri Senate Election Winner",
-   "slug": "2028-missouri-senate-election-winner",
-   "createdAt": "2026-12-16T02:46:40.751819Z",
-   "endDate": "2028-11-08T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/missouri-senate-election-winner-3a7d2081-b967-45b1-9bcf-5a2f1e71dcbb.png",
-   "volume": 240.04762,
-   "tags": [
-    "Senate",
-    "Missouri",
-    "Politics",
-    "Elections"
-   ],
-   "outcomes": [
-    [
-     "Republican",
-     0.775
-    ],
-    [
-     "Other",
-     0.5
-    ],
-    [
-     "Democrat",
-     0.205
-    ]
-   ],
-   "nMarkets": 3
-  },
-  {
-   "id": "1569262",
-   "title": "2028 Louisiana Senate Election Winner",
-   "slug": "2028-louisiana-senate-election-winner",
-   "createdAt": "2026-12-16T02:46:29.056385Z",
-   "endDate": "2028-11-08T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/g-d86250fdcf.png",
-   "volume": 50.0,
-   "tags": [
-    "Senate",
-    "Politics",
-    "Elections",
-    "Louisiana"
-   ],
-   "outcomes": [
-    [
-     "Republican",
-     0.72
-    ],
-    [
-     "Other",
-     0.5
-    ],
-    [
-     "Democrat",
-     0.255
-    ]
-   ],
-   "nMarkets": 3
-  },
-  {
-   "id": "1569261",
-   "title": "2028 California Senate Election Winner",
-   "slug": "2028-california-senate-election-winner",
-   "createdAt": "2026-12-16T02:46:18.70392Z",
-   "endDate": "2028-11-08T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/california-senate-election-winner-0c35d707-d8ae-40c7-8982-a6ec163d864b.png",
-   "volume": 163.3,
-   "tags": [
-    "Senate",
-    "Politics",
-    "Elections",
-    "California"
-   ],
-   "outcomes": [
-    [
-     "Democrat",
-     0.815
-    ],
-    [
-     "Other",
-     0.5
-    ],
-    [
-     "Republican",
-     0.16
-    ]
-   ],
-   "nMarkets": 3
-  },
-  {
-   "id": "1569260",
-   "title": "2028 Arkansas Senate Election Winner",
-   "slug": "2028-arkansas-senate-election-winner",
-   "createdAt": "2026-12-16T02:45:44.116159Z",
-   "endDate": "2028-11-08T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/arkansas-senate-election-winner-yQ3PLofgHGlc.png",
-   "volume": 40.0,
-   "tags": [
-    "Senate",
-    "arkansas",
-    "Politics",
-    "Elections"
-   ],
-   "outcomes": [
-    [
-     "Republican",
-     0.515
-    ],
-    [
-     "Other",
-     0.5
-    ],
-    [
-     "Democrat",
-     0.495
-    ]
-   ],
-   "nMarkets": 3
-  },
-  {
-   "id": "1569259",
-   "title": "2028 New York Senate Republican Primary Winner",
-   "slug": "2028-new-york-senate-republican-primary-winner",
-   "createdAt": "2026-12-16T02:45:37.446496Z",
-   "endDate": "2028-06-28T03:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/state_flags/NY.png",
-   "volume": 0.0,
-   "tags": [
-    "New York",
-    "Politics",
-    "Elections",
-    "Primaries"
-   ],
-   "outcomes": [
-    [
-     "Mike Lawler",
-     0.525
-    ],
-    [
-     "Other",
-     0.5
-    ],
-    [
-     "Nicole Malliotakis",
-     0.495
-    ]
-   ],
-   "nMarkets": 12
-  },
-  {
-   "id": "1569258",
-   "title": "2028 New Hampshire Senate Republican Primary Winner",
-   "slug": "2028-new-hampshire-senate-republican-primary-winner",
-   "createdAt": "2026-12-16T02:45:27.619935Z",
-   "endDate": "2028-09-13T03:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/hn-36333d31b8.png",
-   "volume": 0.0,
-   "tags": [
-    "Politics",
-    "Elections",
-    "Primaries",
-    "US Election"
-   ],
-   "outcomes": [
-    [
-     "Other",
-     0.5
-    ],
-    [
-     "John E. Sununu",
-     0.475
-    ],
-    [
-     "Chris Sununu",
-     0.47
-    ]
-   ],
-   "nMarkets": 7
-  },
-  {
-   "id": "1569257",
-   "title": "2028 Nevada Senate Republican Primary Winner",
-   "slug": "2028-nevada-senate-republican-primary-winner",
-   "createdAt": "2026-12-16T02:45:20.107322Z",
-   "endDate": "2028-06-14T03:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/state_flags/NV.png",
-   "volume": 0.0,
-   "tags": [
-    "Nevada",
-    "Politics",
-    "Elections",
-    "Primaries"
-   ],
-   "outcomes": [
-    [
-     "Other",
-     0.5
-    ],
-    [
-     "Sam Brown",
-     0.495
-    ],
-    [
-     "Stavros Anthony",
-     0.495
-    ]
-   ],
-   "nMarkets": 6
-  },
-  {
-   "id": "1569102",
-   "title": "Bird flu (HPAI) confirmed in an Iowa commercial flock by...?",
-   "slug": "bird-flu-hpai-confirmed-in-an-iowa-commercial-flock-by",
-   "createdAt": "2026-12-16T01:57:28.367375Z",
-   "endDate": "2027-03-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/100-bird-flu-cases-in-us-before-april-_od28JG2gybG.jpg",
-   "volume": 1134.367313,
-   "tags": [
-    "H5N1",
-    "Iowa",
-    "Science",
-    "Bird Flu"
-   ],
-   "outcomes": [
-    [
-     "January 31, 2027",
-     0.52
-    ],
-    [
-     "February 28, 2027",
-     0.37
-    ]
-   ],
-   "nMarkets": 2
-  },
-  {
-   "id": "1569075",
-   "title": "Highest AI model score on the Vals Index by June 30?",
-   "slug": "highest-ai-model-score-on-the-vals-index-by-june-30",
-   "createdAt": "2026-12-16T01:49:05.159658Z",
-   "endDate": "2027-07-01T03:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/vals-labs-vals-be67cf6c68.jpg",
-   "volume": 1308.1,
-   "tags": [
-    "AI",
-    "Tech",
-    "AI Benchmarks"
-   ],
-   "outcomes": [
-    [
-     "75%",
-     0.735
-    ],
-    [
-     "80%",
-     0.505
-    ],
-    [
-     "85%",
-     0.255
-    ]
-   ],
-   "nMarkets": 4
-  },
-  {
-   "id": "1569074",
-   "title": "Highest AI model score on the Vals Index by March 31?",
-   "slug": "highest-ai-model-score-on-the-vals-index-by-march-31",
-   "createdAt": "2026-12-16T01:48:53.438363Z",
-   "endDate": "2027-04-01T03:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/vals-labs-vals-be67cf6c68.jpg",
-   "volume": 511.19,
-   "tags": [
-    "AI",
-    "Tech",
-    "AI Benchmarks"
-   ],
-   "outcomes": [
-    [
-     "75%",
-     0.67
-    ],
-    [
-     "80%",
-     0.285
-    ],
-    [
-     "85%",
-     0.105
-    ]
-   ],
-   "nMarkets": 4
-  },
-  {
-   "id": "1569073",
-   "title": "Open-weights model on Vals Index top __ by March 31?",
-   "slug": "open-weights-model-on-vals-index-top-by-march-31",
-   "createdAt": "2026-12-16T01:48:17.084021Z",
-   "endDate": "2027-04-01T03:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/vals-labs-vals-be67cf6c68.jpg",
-   "volume": 204.0,
-   "tags": [
-    "AI",
-    "Tech",
-    "AI Benchmarks"
-   ],
-   "outcomes": [
-    [
-     "Top 10",
-     0.295
-    ],
-    [
-     "Top 5",
-     0.19
-    ],
-    [
-     "Top 3",
-     0.125
-    ]
-   ],
-   "nMarkets": 4
-  },
-  {
-   "id": "1569072",
-   "title": "Which company will be first to reach 80% on the Vals Index by June 30?",
-   "slug": "which-company-will-be-first-to-reach-80-on-the-vals-index-by-june-30",
-   "createdAt": "2026-12-16T01:45:28.905644Z",
-   "endDate": "2027-07-01T03:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/vals-labs-vals-be67cf6c68.jpg",
-   "volume": 127.0,
-   "tags": [
-    "AI",
-    "Tech",
-    "AI Benchmarks"
-   ],
-   "outcomes": [
-    [
-     "None by June 30",
-     0.51
-    ],
-    [
-     "Anthropic",
-     0.5
-    ],
-    [
-     "Other",
-     0.5
-    ]
-   ],
-   "nMarkets": 17
-  },
-  {
-   "id": "1569049",
-   "title": "Will any AI model reach 80% on the Vals Index by...?",
-   "slug": "will-any-ai-model-reach-80-on-the-vals-index-by",
-   "createdAt": "2026-12-16T01:44:16.36378Z",
-   "endDate": "2027-04-01T03:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/vals-labs-vals-be67cf6c68.jpg",
-   "volume": 978.768523,
-   "tags": [
-    "AI",
-    "Tech",
-    "AI Benchmarks"
-   ],
-   "outcomes": [
-    [
-     "March 31, 2027",
-     0.235
-    ],
-    [
-     "January 31, 2027",
-     0.086
-    ],
-    [
-     "December 31, 2026",
-     0.07
-    ]
-   ],
-   "nMarkets": 3
-  },
-  {
-   "id": "1569048",
-   "title": "Best AI Lab on Vals Science Index end of January?",
-   "slug": "best-ai-lab-on-vals-science-index-end-of-january",
-   "createdAt": "2026-12-16T01:42:47.96224Z",
-   "endDate": "2027-02-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/vals-labs-vals-be67cf6c68.jpg",
-   "volume": 80.08,
-   "tags": [
-    "AI",
-    "Tech",
-    "AI Rankings"
-   ],
-   "outcomes": [
-    [
-     "Xiaomi",
-     0.5
-    ],
-    [
-     "StepFun",
-     0.5
-    ],
-    [
-     "Other",
-     0.5
-    ]
-   ],
-   "nMarkets": 15
-  },
-  {
-   "id": "1569047",
-   "title": "Best AI Lab on Vals Science Index end of December?",
-   "slug": "best-ai-lab-on-vals-science-index-end-of-december",
-   "createdAt": "2026-12-16T01:42:40.484249Z",
-   "endDate": "2027-01-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/vals-labs-vals-be67cf6c68.jpg",
-   "volume": 80.04,
-   "tags": [
-    "AI",
-    "Tech",
-    "AI Rankings"
-   ],
-   "outcomes": [
-    [
-     "Reflection",
-     0.5
-    ],
-    [
-     "Other",
-     0.5
-    ],
-    [
-     "DeepSeek",
-     0.499
-    ]
-   ],
-   "nMarkets": 15
-  },
-  {
-   "id": "1569046",
-   "title": "Best AI Lab on Vals Index end of January?",
-   "slug": "best-ai-lab-on-vals-index-end-of-january",
-   "createdAt": "2026-12-16T01:42:19.113893Z",
-   "endDate": "2027-02-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/vals-labs-vals-be67cf6c68.jpg",
-   "volume": 100.1,
-   "tags": [
-    "AI",
-    "Tech",
-    "AI Rankings"
-   ],
-   "outcomes": [
-    [
-     "Other",
-     0.5
-    ],
-    [
-     "MiniMax",
-     0.455
-    ],
-    [
-     "DeepSeek",
-     0.455
-    ]
-   ],
-   "nMarkets": 16
-  },
-  {
-   "id": "1569044",
-   "title": "Best AI Lab on Vals Index end of December?",
-   "slug": "best-ai-lab-on-vals-index-end-of-december",
-   "createdAt": "2026-12-16T01:41:43.411702Z",
-   "endDate": "2027-01-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/vals-labs-vals-be67cf6c68.jpg",
-   "volume": 1692.380595,
-   "tags": [
-    "AI",
-    "Tech",
-    "AI Rankings"
-   ],
-   "outcomes": [
-    [
-     "OpenAI",
-     0.55
-    ],
-    [
-     "Other",
-     0.5
-    ],
-    [
-     "Anthropic",
-     0.33
-    ]
-   ],
-   "nMarkets": 16
-  },
-  {
-   "id": "1568690",
-   "title": "Who will win the 2026 Golf Channel Games?",
-   "slug": "golf-channel-games-2026-who-will-win",
-   "createdAt": "2026-12-16T00:00:04.350218Z",
-   "endDate": "2026-12-17T12:00:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/league-images/golf-v2.png",
-   "volume": 0.0,
-   "tags": [
-    "Golf",
-    "Sports",
-    "Rory McIlroy",
-    "Scottie Scheffler"
-   ],
-   "outcomes": [
-    [
-     "Team McIlroy",
-     0.5
-    ],
-    [
-     "Team Scheffler",
-     0.5
-    ]
-   ],
-   "nMarkets": 1
-  },
-  {
-   "id": "1568456",
-   "title": "Luigi Mangione federal prison sentence?",
-   "slug": "luigi-mangione-federal-prison-sentence",
-   "createdAt": "2026-12-15T22:47:29.835428Z",
-   "endDate": "2027-07-01T03:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/luigi-mangione-out-of-custody-before-2027-Bp7JPTFf9Jw8.jpg",
-   "volume": 40.0,
-   "tags": [
-    "Courts",
-    "Culture",
-    "Judicial",
-    "Politics"
-   ],
-   "outcomes": [
-    [
-     "25-40 years",
-     0.52
-    ],
-    [
-     "Life",
-     0.42
-    ],
-    [
-     "40-55 years",
-     0.245
-    ]
-   ],
-   "nMarkets": 6
-  },
-  {
-   "id": "1568304",
-   "title": "Anthropic voice computer control released by...?",
-   "slug": "anthropic-voice-computer-control-released-by",
-   "createdAt": "2026-12-15T21:58:25.732393Z",
-   "endDate": "2028-01-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/claude-4pt7-released-by-LSHFPBEUsncm.png",
-   "volume": 0.0,
-   "tags": [
-    "AI",
-    "Tech",
-    "Claude",
-    "Anthropic"
-   ],
-   "outcomes": [
-    [
-     "June 30, 2027",
-     0.595
-    ],
-    [
-     "December 31, 2027",
-     0.595
-    ],
-    [
-     "March 31, 2027",
-     0.575
-    ]
-   ],
-   "nMarkets": 3
-  },
-  {
-   "id": "1568303",
-   "title": "Skydive available on Windows by...?",
-   "slug": "skydive-available-on-windows-by",
-   "createdAt": "2026-12-15T21:58:15.826195Z",
-   "endDate": "2027-02-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/skydive-available-on-windows-by-B6uE15-BHDpj.png",
-   "volume": 0.0,
-   "tags": [
-    "AI",
-    "Tech",
-    "OpenAI",
-    "chatgpt"
-   ],
-   "outcomes": [
-    [
-     "January 31, 2027",
-     0.56
-    ],
-    [
-     "December 31, 2026",
-     0.17
-    ]
-   ],
-   "nMarkets": 2
-  },
-  {
-   "id": "1568302",
-   "title": "Skydive available to ChatGPT Plus users by...?",
-   "slug": "skydive-available-to-chatgpt-plus-users-by",
-   "createdAt": "2026-12-15T21:56:39.44039Z",
-   "endDate": "2027-02-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/skydive-available-to-chatgpt-plus-users-by-XdK_dOG3Z8wF.png",
-   "volume": 80.0,
-   "tags": [
-    "AI",
-    "Tech",
-    "OpenAI",
-    "chatgpt"
-   ],
-   "outcomes": [
-    [
-     "January 31, 2027",
-     0.52
-    ],
-    [
-     "December 31, 2026",
-     0.48
-    ]
-   ],
-   "nMarkets": 2
   }
  ]
 }

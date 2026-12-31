@@ -1,6 +1,459 @@
 {
- "generatedAt": "2026-12-30T11:26:55.380972+00:00",
+ "generatedAt": "2026-12-31T11:45:23.760994+00:00",
  "questions": [
+  {
+   "id": "1644821",
+   "title": "Which Pro Football Head Coaches Will Be Announced Out by January 31?",
+   "slug": "which-pro-football-head-coaches-will-be-announced-out-by-january-31",
+   "createdAt": "2026-12-31T04:03:09.51841Z",
+   "endDate": "2027-02-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/which-nfl-head-coach-fired-by-february-28-CKbOghR1ctfp.jpg",
+   "volume": 0.0,
+   "tags": [
+    "NFL",
+    "Sports",
+    "NFL Playoffs"
+   ],
+   "outcomes": [
+    [
+     "Shane Steichen",
+     0.875
+    ],
+    [
+     "Dan Quinn",
+     0.81
+    ],
+    [
+     "Mike McCarthy",
+     0.73
+    ]
+   ],
+   "nMarkets": 32
+  },
+  {
+   "id": "1644797",
+   "title": "Tata Steel Masters Winner 2027",
+   "slug": "2027-tata-steel-masters-winner",
+   "createdAt": "2026-12-31T04:00:49.200053Z",
+   "endDate": "2027-02-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/chess-bfc0807b53.png",
+   "volume": 1620.0,
+   "tags": [
+    "Chess",
+    "Sports"
+   ],
+   "outcomes": [
+    [
+     "Vincent Keymer",
+     0.53
+    ],
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Wesley So",
+     0.49
+    ]
+   ],
+   "nMarkets": 15
+  },
+  {
+   "id": "1644470",
+   "title": "Australian Open 2027: To Reach Quarterfinals (Men's Singles)",
+   "slug": "australian-open-2027-to-reach-quarterfinals-mens-singles",
+   "createdAt": "2026-12-31T01:46:16.552594Z",
+   "endDate": "2027-01-28T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/2026-mens-australian-open-winner-0qYpn3OBLJPP.png",
+   "volume": 0.0,
+   "tags": [
+    "AO",
+    "ATP",
+    "Sports",
+    "Tennis"
+   ],
+   "outcomes": [
+    [
+     "Carlos Alcaraz",
+     0.74
+    ],
+    [
+     "Alexander Zverev",
+     0.54
+    ],
+    [
+     "Ben Shelton",
+     0.505
+    ]
+   ],
+   "nMarkets": 29
+  },
+  {
+   "id": "1644469",
+   "title": "Australian Open 2027: To Reach Semifinals (Men's Singles)",
+   "slug": "australian-open-2027-to-reach-semifinals-mens-singles",
+   "createdAt": "2026-12-31T01:46:02.729025Z",
+   "endDate": "2027-01-30T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/2026-mens-australian-open-winner-0qYpn3OBLJPP.png",
+   "volume": 0.0,
+   "tags": [
+    "AO",
+    "ATP",
+    "Sports",
+    "Tennis"
+   ],
+   "outcomes": [
+    [
+     "Carlos Alcaraz",
+     0.74
+    ],
+    [
+     "Alexander Zverev",
+     0.54
+    ],
+    [
+     "Ben Shelton",
+     0.495
+    ]
+   ],
+   "nMarkets": 29
+  },
+  {
+   "id": "1644468",
+   "title": "Australian Open 2027: To Reach the Final (Men's Singles)",
+   "slug": "australian-open-2027-to-reach-the-final-mens-singles",
+   "createdAt": "2026-12-31T01:45:52.492026Z",
+   "endDate": "2027-02-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/2026-mens-australian-open-winner-0qYpn3OBLJPP.png",
+   "volume": 0.0,
+   "tags": [
+    "AO",
+    "ATP",
+    "Sports",
+    "Tennis"
+   ],
+   "outcomes": [
+    [
+     "Carlos Alcaraz",
+     0.74
+    ],
+    [
+     "Daniil Medvedev",
+     0.495
+    ],
+    [
+     "Flavio Cobolli",
+     0.495
+    ]
+   ],
+   "nMarkets": 29
+  },
+  {
+   "id": "1644451",
+   "title": "Australian Open 2027: To Reach Quarterfinals (Women's Singles)",
+   "slug": "australian-open-2027-to-reach-quarterfinals-womens-singles",
+   "createdAt": "2026-12-31T01:45:45.27482Z",
+   "endDate": "2027-01-28T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/2026-mens-australian-open-winner-0qYpn3OBLJPP.png",
+   "volume": 0.0,
+   "tags": [
+    "AO",
+    "WTA",
+    "Sports",
+    "Tennis"
+   ],
+   "outcomes": [
+    [
+     "Mirra Andreeva",
+     0.745
+    ],
+    [
+     "Elena Rybakina",
+     0.565
+    ],
+    [
+     "Aryna Sabalenka",
+     0.565
+    ]
+   ],
+   "nMarkets": 29
+  },
+  {
+   "id": "1644450",
+   "title": "Australian Open 2027: To Reach Semifinals (Women's Singles)",
+   "slug": "australian-open-2027-to-reach-semifinals-womens-singles",
+   "createdAt": "2026-12-31T01:45:37.924206Z",
+   "endDate": "2027-01-29T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/2026-mens-australian-open-winner-0qYpn3OBLJPP.png",
+   "volume": 0.0,
+   "tags": [
+    "AO",
+    "WTA",
+    "Sports",
+    "Tennis"
+   ],
+   "outcomes": [
+    [
+     "Elena Rybakina",
+     0.495
+    ],
+    [
+     "Aryna Sabalenka",
+     0.495
+    ],
+    [
+     "Jessica Pegula",
+     0.495
+    ]
+   ],
+   "nMarkets": 29
+  },
+  {
+   "id": "1644449",
+   "title": "Australian Open 2027: To Reach the Final (Women's Singles)",
+   "slug": "australian-open-2027-to-reach-the-final-womens-singles",
+   "createdAt": "2026-12-31T01:45:03.756872Z",
+   "endDate": "2027-01-31T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/2026-mens-australian-open-winner-0qYpn3OBLJPP.png",
+   "volume": 100.04,
+   "tags": [
+    "AO",
+    "WTA",
+    "Sports",
+    "Tennis"
+   ],
+   "outcomes": [
+    [
+     "Elena Rybakina",
+     0.495
+    ],
+    [
+     "Aryna Sabalenka",
+     0.495
+    ],
+    [
+     "Jessica Pegula",
+     0.495
+    ]
+   ],
+   "nMarkets": 29
+  },
+  {
+   "id": "1643899",
+   "title": "Will the Rose Bowl be played in Pasadena on January 1?",
+   "slug": "will-the-rose-bowl-be-played-in-pasadena-on-january-1",
+   "createdAt": "2026-12-30T22:15:22.390899Z",
+   "endDate": "2027-01-02T17:00:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-the-rose-bowl-be-played-in-pasadena-on-january-1-oMdB8ggLernQ.png",
+   "volume": 363.12359,
+   "tags": [
+    "CFB",
+    "CFP",
+    "NCAAF",
+    "Sports"
+   ],
+   "outcomes": [
+    [
+     "Yes",
+     0.775
+    ],
+    [
+     "No",
+     0.225
+    ]
+   ],
+   "nMarkets": 1
+  },
+  {
+   "id": "1643880",
+   "title": "US Enacts Congressional Stock Trading Ban by...?",
+   "slug": "us-enacts-congressional-stock-trading-ban-by",
+   "createdAt": "2026-12-30T22:04:12.129015Z",
+   "endDate": "2029-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-congress-stock-trading-ban-in-2025-pBrpIoKmm3hQ.jpg",
+   "volume": 4124.461935,
+   "tags": [
+    "Trump",
+    "Congress",
+    "Politics"
+   ],
+   "outcomes": [
+    [
+     "December 31, 2028",
+     0.405
+    ],
+    [
+     "December 31, 2027",
+     0.315
+    ],
+    [
+     "June 30, 2027",
+     0.17
+    ]
+   ],
+   "nMarkets": 3
+  },
+  {
+   "id": "1643879",
+   "title": "Supreme Court Rules for Trump Administration on Border Asylum Ban?",
+   "slug": "supreme-court-rules-for-trump-administration-on-border-asylum-ban",
+   "createdAt": "2026-12-30T22:02:31.525854Z",
+   "endDate": "2027-08-01T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/how-many-scotus-justices-rule-in-favor-of-trumps-tarriffs-ysSaG6GurCGW.jpg",
+   "volume": 3970.604286,
+   "tags": [
+    "Trump",
+    "Courts",
+    "SCOTUS",
+    "Judicial"
+   ],
+   "outcomes": [
+    [
+     "Yes",
+     0.705
+    ],
+    [
+     "No",
+     0.295
+    ]
+   ],
+   "nMarkets": 1
+  },
+  {
+   "id": "1643878",
+   "title": "Supreme Court Rules Trump's Acting U.S. Attorneys Served Lawfully?",
+   "slug": "supreme-court-rules-trumps-acting-us-attorneys-served-lawfully",
+   "createdAt": "2026-12-30T22:01:39.027169Z",
+   "endDate": "2027-08-01T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/how-many-scotus-justices-rule-in-favor-of-trumps-tarriffs-ysSaG6GurCGW.jpg",
+   "volume": 4262.15,
+   "tags": [
+    "Trump",
+    "Courts",
+    "SCOTUS",
+    "Judicial"
+   ],
+   "outcomes": [
+    [
+     "No",
+     0.575
+    ],
+    [
+     "Yes",
+     0.425
+    ]
+   ],
+   "nMarkets": 1
+  },
+  {
+   "id": "1643854",
+   "title": "AI matches human result on Epoch InnovationEval by end of 2027?",
+   "slug": "ai-matches-human-result-on-epoch-innovationeval-by-end-of-2027",
+   "createdAt": "2026-12-30T21:58:10.215195Z",
+   "endDate": "2028-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/ai-index-epoch-ai-0b26e46321.jpg",
+   "volume": 329.999997,
+   "tags": [
+    "AI",
+    "Tech",
+    "AI Benchmarks"
+   ],
+   "outcomes": [
+    [
+     "No",
+     0.68
+    ],
+    [
+     "Yes",
+     0.32
+    ]
+   ],
+   "nMarkets": 1
+  },
+  {
+   "id": "1643853",
+   "title": "Top AI model gain on Epoch index in 2027?",
+   "slug": "top-ai-model-gain-on-epoch-index-in-2027",
+   "createdAt": "2026-12-30T21:58:06.077423Z",
+   "endDate": "2028-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/ai-index-epoch-ai-0b26e46321.jpg",
+   "volume": 414.331306,
+   "tags": [
+    "AI",
+    "Tech",
+    "AI Benchmarks"
+   ],
+   "outcomes": [
+    [
+     "15+ points",
+     0.735
+    ],
+    [
+     "20+ points",
+     0.445
+    ],
+    [
+     "25+ points",
+     0.27
+    ]
+   ],
+   "nMarkets": 3
+  },
+  {
+   "id": "1643730",
+   "title": "Best AI Lab on Vals Index end of December 2027?",
+   "slug": "best-ai-lab-on-vals-index-end-of-december-2027",
+   "createdAt": "2026-12-30T21:23:02.676833Z",
+   "endDate": "2028-01-01T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/vals-labs-vals-be67cf6c68.jpg",
+   "volume": 364.0,
+   "tags": [
+    "AI",
+    "Tech",
+    "AI Rankings"
+   ],
+   "outcomes": [
+    [
+     "Other",
+     0.5
+    ],
+    [
+     "Reflection",
+     0.3745
+    ],
+    [
+     "OpenAI",
+     0.335
+    ]
+   ],
+   "nMarkets": 16
+  },
+  {
+   "id": "1643506",
+   "title": "Will Draymond Green be bought out?",
+   "slug": "will-draymond-green-be-bought-out",
+   "createdAt": "2026-12-30T20:27:47.697694Z",
+   "endDate": "2027-04-12T03:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/nba-draymond-green-next-team-after-wizards-7h9H1ILq-TMJ.png",
+   "volume": 53.458261,
+   "tags": [
+    "NBA",
+    "Sports",
+    "Basketball",
+    "NBA Offseason"
+   ],
+   "outcomes": [
+    [
+     "Yes",
+     0.81
+    ],
+    [
+     "No",
+     0.19
+    ]
+   ],
+   "nMarkets": 1
+  },
   {
    "id": "1639450",
    "title": "US lifts Cuba OFAC sanctions by...?",
@@ -3727,362 +4180,6 @@
     ]
    ],
    "nMarkets": 15
-  },
-  {
-   "id": "1575605",
-   "title": "How Many House Members Vote to Override Trump's Veto of Epstein Files Transparency Act II?",
-   "slug": "how-many-house-members-vote-to-override-trumps-veto-of-epstein-files-transparency-act-ii",
-   "createdAt": "2026-12-17T05:40:55.764636Z",
-   "endDate": "2027-01-04T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/trump-vetoes-epstein-disclosure-billresolution-in-2025-XCwZxhhJw6fM.jpg",
-   "volume": 9818.502813,
-   "tags": [
-    "Trump",
-    "Epstein",
-    "Congress",
-    "Politics"
-   ],
-   "outcomes": [
-    [
-     "340+",
-     0.93
-    ],
-    [
-     "350+",
-     0.86
-    ],
-    [
-     "360+",
-     0.8
-    ]
-   ],
-   "nMarkets": 9
-  },
-  {
-   "id": "1575317",
-   "title": "Senate Votes to Override Trump's Veto of Epstein Files Transparency Act II?",
-   "slug": "senate-votes-to-override-trumps-veto-of-epstein-files-transparency-act-ii",
-   "createdAt": "2026-12-17T05:04:54.81147Z",
-   "endDate": "2027-01-04T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/trump-vetoes-epstein-disclosure-billresolution-in-2025-XCwZxhhJw6fM.jpg",
-   "volume": 10211.37031,
-   "tags": [
-    "Trump",
-    "Epstein",
-    "Congress",
-    "Politics"
-   ],
-   "outcomes": [
-    [
-     "Yes",
-     0.865
-    ],
-    [
-     "No",
-     0.135
-    ]
-   ],
-   "nMarkets": 1
-  },
-  {
-   "id": "1575316",
-   "title": "House Votes to Override Trump's Veto of Epstein Files Transparency Act II?",
-   "slug": "house-votes-to-override-trumps-veto-of-epstein-files-transparency-act-ii",
-   "createdAt": "2026-12-17T05:04:40.410974Z",
-   "endDate": "2027-01-04T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/trump-vetoes-epstein-disclosure-billresolution-in-2025-XCwZxhhJw6fM.jpg",
-   "volume": 8997.531062,
-   "tags": [
-    "Trump",
-    "Epstein",
-    "Congress",
-    "Politics"
-   ],
-   "outcomes": [
-    [
-     "Yes",
-     0.949
-    ],
-    [
-     "No",
-     0.051
-    ]
-   ],
-   "nMarkets": 1
-  },
-  {
-   "id": "1575315",
-   "title": "Congress Overrides Trump's Veto of Epstein Files Transparency Act II?",
-   "slug": "congress-overrides-trumps-veto-of-epstein-files-transparency-act-ii",
-   "createdAt": "2026-12-17T05:04:11.24958Z",
-   "endDate": "2027-01-04T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/trump-vetoes-epstein-disclosure-billresolution-in-2025-XCwZxhhJw6fM.jpg",
-   "volume": 15462.29727,
-   "tags": [
-    "Trump",
-    "Epstein",
-    "Congress",
-    "Politics"
-   ],
-   "outcomes": [
-    [
-     "Yes",
-     0.865
-    ],
-    [
-     "No",
-     0.135
-    ]
-   ],
-   "nMarkets": 1
-  },
-  {
-   "id": "1574069",
-   "title": "Best AI Lab on Vals RSI Index end of January?",
-   "slug": "best-ai-lab-on-vals-rsi-index-end-of-january",
-   "createdAt": "2026-12-16T22:58:04.845016Z",
-   "endDate": "2027-02-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/vals-labs-vals-be67cf6c68.jpg",
-   "volume": 8.733931,
-   "tags": [
-    "AI",
-    "Tech",
-    "AI Rankings"
-   ],
-   "outcomes": [
-    [
-     "Anthropic",
-     0.77
-    ],
-    [
-     "Other",
-     0.5
-    ],
-    [
-     "OpenAI",
-     0.14
-    ]
-   ],
-   "nMarkets": 10
-  },
-  {
-   "id": "1574068",
-   "title": "Best AI Lab on Vals RSI Index end of December?",
-   "slug": "best-ai-lab-on-vals-rsi-index-end-of-december",
-   "createdAt": "2026-12-16T22:57:58.320281Z",
-   "endDate": "2027-01-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/vals-labs-vals-be67cf6c68.jpg",
-   "volume": 96.5,
-   "tags": [
-    "AI",
-    "Tech",
-    "AI Rankings"
-   ],
-   "outcomes": [
-    [
-     "Anthropic",
-     0.845
-    ],
-    [
-     "Other",
-     0.5
-    ],
-    [
-     "Google",
-     0.085
-    ]
-   ],
-   "nMarkets": 10
-  },
-  {
-   "id": "1574056",
-   "title": "Which Cubans will visit T\u00fcrkiye by June 30, 2027?",
-   "slug": "which-cubans-will-visit-turkiye-by-june-30-2027",
-   "createdAt": "2026-12-16T22:53:27.110612Z",
-   "endDate": "2027-07-01T03:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/cuban-regime-falls-in-2026-MKyeGIfY1O2c.jpg",
-   "volume": 359.989283,
-   "tags": [
-    "Cuba",
-    "Trump",
-    "World",
-    "Turkey"
-   ],
-   "outcomes": [
-    [
-     "Miguel D\u00edaz-Canel",
-     0.125
-    ],
-    [
-     "Roberto Morales Ojeda",
-     0.115
-    ],
-    [
-     "Manuel Marrero Cruz",
-     0.11
-    ]
-   ],
-   "nMarkets": 12
-  },
-  {
-   "id": "1574044",
-   "title": "Open-weight models above 50% of OpenRouter spend by December 31, 2027?",
-   "slug": "open-weight-models-above-50pct-of-openrouter-spend-by-december-31-2027",
-   "createdAt": "2026-12-16T22:52:24.655614Z",
-   "endDate": "2028-01-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/openrouter-token-usage-week-of-august-31-sIGmJXCjyDEV.jpg",
-   "volume": 377.397032,
-   "tags": [
-    "AI",
-    "Tech",
-    "openrouter",
-    "AI Rankings"
-   ],
-   "outcomes": [
-    [
-     "No",
-     0.53
-    ],
-    [
-     "Yes",
-     0.47
-    ]
-   ],
-   "nMarkets": 1
-  },
-  {
-   "id": "1574043",
-   "title": "Will fomo.family be acquired in 2027?",
-   "slug": "will-fomofamily-be-acquired-in-2027",
-   "createdAt": "2026-12-16T22:52:07.138991Z",
-   "endDate": "2028-01-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-fomofamily-launch-a-token-by-oKYLlu03QuRV.png",
-   "volume": 0.0,
-   "tags": [
-    "buy",
-    "Crypto",
-    "Earn 5%",
-    "Business"
-   ],
-   "outcomes": [
-    [
-     "Yes",
-     0.5
-    ],
-    [
-     "No",
-     0.5
-    ]
-   ],
-   "nMarkets": 1
-  },
-  {
-   "id": "1573954",
-   "title": "Will Starbucks acquire Chipotle in 2027?",
-   "slug": "will-starbucks-acquire-chipotle-in-2027",
-   "createdAt": "2026-12-16T22:18:57.850617Z",
-   "endDate": "2028-01-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-starbucks-acquire-chipotle-in-2026-TVoq7Qy-jz5E.jpg",
-   "volume": 11.21052,
-   "tags": [
-    "Earn 5%",
-    "Economy",
-    "Finance",
-    "acquire"
-   ],
-   "outcomes": [
-    [
-     "No",
-     0.815
-    ],
-    [
-     "Yes",
-     0.185
-    ]
-   ],
-   "nMarkets": 1
-  },
-  {
-   "id": "1573953",
-   "title": "T-Mobile US & SpaceX merger/acquisition announced by...?",
-   "slug": "t-mobile-us-spacex-mergeracquisition-announced-by",
-   "createdAt": "2026-12-16T22:17:21.818084Z",
-   "endDate": "2028-01-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/spcxtmus-50cb927239.png",
-   "volume": 8.0833,
-   "tags": [
-    "MA",
-    "Elon",
-    "SPCX",
-    "TMUS"
-   ],
-   "outcomes": [
-    [
-     "No",
-     0.53
-    ],
-    [
-     "Yes",
-     0.47
-    ]
-   ],
-   "nMarkets": 1
-  },
-  {
-   "id": "1573952",
-   "title": "NVIDIA above Jensen-return close ($165.05) by...?",
-   "slug": "nvidia-above-jensen-return-close-by",
-   "createdAt": "2026-12-16T22:16:28.244294Z",
-   "endDate": "2027-04-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/nvidia-log-a76bc5737f.png",
-   "volume": 6409.854852,
-   "tags": [
-    "NVDA",
-    "NVIDIA",
-    "Stocks",
-    "Finance"
-   ],
-   "outcomes": [
-    [
-     "March 31, 2027",
-     0.325
-    ],
-    [
-     "February 26, 2027",
-     0.255
-    ],
-    [
-     "January 29, 2027",
-     0.18
-    ]
-   ],
-   "nMarkets": 4
-  },
-  {
-   "id": "1573951",
-   "title": "Will Stripe acquire or merge with PayPal in 2027?",
-   "slug": "will-stripe-acquire-or-merge-with-paypal-in-2027",
-   "createdAt": "2026-12-16T22:16:05.193357Z",
-   "endDate": "2028-01-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-stripe-acquire-paypal-in-2026--gGYjppHStfU.png",
-   "volume": 1.04165,
-   "tags": [
-    "buy",
-    "Tech",
-    "Economy",
-    "Big Tech"
-   ],
-   "outcomes": [
-    [
-     "No",
-     0.72
-    ],
-    [
-     "Yes",
-     0.28
-    ]
-   ],
-   "nMarkets": 1
   }
  ]
 }

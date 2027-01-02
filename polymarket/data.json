@@ -1,6 +1,126 @@
 {
- "generatedAt": "2026-12-31T11:45:23.760994+00:00",
+ "generatedAt": "2027-01-02T10:58:38.141090+00:00",
  "questions": [
+  {
+   "id": "1653638",
+   "title": "What will Trump say during his Iran strikes press conference?",
+   "slug": "what-will-trump-say-during-his-iran-strikes-press-conference",
+   "createdAt": "2027-01-02T04:06:32.376697Z",
+   "endDate": "2027-01-03T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/what-will-trump-say-during-address-to-the-nation-on-april-1-W2z1V9cGyaZb.jpg",
+   "volume": 34996.668501,
+   "tags": [
+    "Trump",
+    "Mentions",
+    "Politics",
+    "Trump Speech"
+   ],
+   "outcomes": [
+    [
+     "Chemical Weapon",
+     0.825
+    ],
+    [
+     "Pickaxe",
+     0.785
+    ],
+    [
+     "IRGC / Revolutionary Guard",
+     0.785
+    ]
+   ],
+   "nMarkets": 15
+  },
+  {
+   "id": "1653581",
+   "title": "How much lower will US markets open on Jan 4?",
+   "slug": "how-much-lower-will-us-markets-open-on-jan-4-2027",
+   "createdAt": "2027-01-02T03:46:39.51649Z",
+   "endDate": "2027-01-04T14:45:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/market-icons/indices/us500-usd/logo-v1.png",
+   "volume": 2230.995266,
+   "tags": [
+    "Iran",
+    "Stocks",
+    "USA500",
+    "Finance"
+   ],
+   "outcomes": [
+    [
+     "Down 0% to 1%",
+     0.245
+    ],
+    [
+     "Down 1% to 1.5%",
+     0.175
+    ],
+    [
+     "Up 0% to 1%",
+     0.17
+    ]
+   ],
+   "nMarkets": 7
+  },
+  {
+   "id": "1653555",
+   "title": "How much lower will US futures open on Sunday Jan 3?",
+   "slug": "how-much-lower-will-us-futures-open-on-sunday-jan-3",
+   "createdAt": "2027-01-02T03:38:29.700691Z",
+   "endDate": "2027-01-05T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/market-icons/indices/us500-usd/logo-v1.png",
+   "volume": 1762.797311,
+   "tags": [
+    "Iran",
+    "Stocks",
+    "USA500",
+    "Finance"
+   ],
+   "outcomes": [
+    [
+     "Down 0% to 1%",
+     0.405
+    ],
+    [
+     "Down 1% to 2%",
+     0.365
+    ],
+    [
+     "Down 2% to 3%",
+     0.175
+    ]
+   ],
+   "nMarkets": 5
+  },
+  {
+   "id": "1653554",
+   "title": "How high will oil futures open on January 3?",
+   "slug": "how-high-will-oil-futures-open-on-january-3",
+   "createdAt": "2027-01-02T03:37:01.788016Z",
+   "endDate": "2027-01-05T04:59:00Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/crude-oil-9a850ce2a2.png",
+   "volume": 12691.516138,
+   "tags": [
+    "Oil",
+    "Iran",
+    "Finance",
+    "US-Iran"
+   ],
+   "outcomes": [
+    [
+     "Up 5% to 10%",
+     0.415
+    ],
+    [
+     "Up 10% to 15%",
+     0.325
+    ],
+    [
+     "Up 0% to 5%",
+     0.165
+    ]
+   ],
+   "nMarkets": 5
+  },
   {
    "id": "1644821",
    "title": "Which Pro Football Head Coaches Will Be Announced Out by January 31?",
@@ -3752,434 +3872,6 @@
     ]
    ],
    "nMarkets": 3
-  },
-  {
-   "id": "1584294",
-   "title": "What level will the Dubai Real Estate Index hit in 2027?",
-   "slug": "what-level-will-the-dubai-real-estate-index-hit-in-2027",
-   "createdAt": "2026-12-18T23:39:32.083325Z",
-   "endDate": "2028-01-01T05:00:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/what-level-will-the-dubai-real-estate-index-hit-in-2026-V0vDNE9Ao2Ph.jpg",
-   "volume": 6.933797,
-   "tags": [
-    "Dubai",
-    "Earn 5%",
-    "Finance",
-    "Indicies"
-   ],
-   "outcomes": [
-    [
-     "\u2193 13,000",
-     0.86
-    ],
-    [
-     "\u2191 14,500",
-     0.84
-    ],
-    [
-     "\u2191 15,000",
-     0.775
-    ]
-   ],
-   "nMarkets": 8
-  },
-  {
-   "id": "1584285",
-   "title": "Situational Awareness announces fund wind-down by...?",
-   "slug": "situational-awareness-announces-fund-wind-down-by-2027",
-   "createdAt": "2026-12-18T23:32:13.72337Z",
-   "endDate": "2028-01-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/situational-awareness-announces-fund-wind-down-byptptpt-20260730181230095-8SXoPnVI498z.jpg",
-   "volume": 541.231112,
-   "tags": [
-    "AI",
-    "Tech",
-    "Earn 5%",
-    "Finance"
-   ],
-   "outcomes": [
-    [
-     "December 31, 2027",
-     0.37
-    ],
-    [
-     "June 30, 2027",
-     0.26
-    ]
-   ],
-   "nMarkets": 2
-  },
-  {
-   "id": "1580032",
-   "title": "Serbia blames arms factory explosion on Russia by...?",
-   "slug": "serbia-blames-arms-factory-explosion-on-russia-byptptpt",
-   "createdAt": "2026-12-18T01:02:53.48259Z",
-   "endDate": "2027-07-01T03:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/serbia-blames-arms-factory-explosion-on-sabotage-by-QLpzqRt_SRU-.jpg",
-   "volume": 2742.459773,
-   "tags": [
-    "World",
-    "Europe",
-    "Russia",
-    "Serbia"
-   ],
-   "outcomes": [
-    [
-     "No",
-     0.765
-    ],
-    [
-     "Yes",
-     0.235
-    ]
-   ],
-   "nMarkets": 1
-  },
-  {
-   "id": "1580031",
-   "title": "Supreme Court Rules for Trump in E. Jean Carroll Case?",
-   "slug": "supreme-court-rules-for-trump-in-e-jean-carroll-case",
-   "createdAt": "2026-12-18T01:01:38.723217Z",
-   "endDate": "2027-08-01T03:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/how-many-scotus-justices-rule-in-favor-of-trumps-tarriffs-ysSaG6GurCGW.jpg",
-   "volume": 61.449274,
-   "tags": [
-    "Trump",
-    "Courts",
-    "SCOTUS",
-    "Judicial"
-   ],
-   "outcomes": [
-    [
-     "Yes",
-     0.665
-    ],
-    [
-     "No",
-     0.335
-    ]
-   ],
-   "nMarkets": 1
-  },
-  {
-   "id": "1579999",
-   "title": "UK replaces House of Lords with Senate by...?",
-   "slug": "uk-replaces-house-of-lords-with-senate-by",
-   "createdAt": "2026-12-18T01:00:11.143764Z",
-   "endDate": "2029-01-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/next-uk-election-when-ED7iLluoTiFU.png",
-   "volume": 930.909555,
-   "tags": [
-    "UK",
-    "Politics",
-    "Andy Burnham"
-   ],
-   "outcomes": [
-    [
-     "December 31, 2028",
-     0.075
-    ],
-    [
-     "December 31, 2027",
-     0.0545
-    ]
-   ],
-   "nMarkets": 2
-  },
-  {
-   "id": "1579971",
-   "title": "Next Nominee for US Secretary of State before 2028?",
-   "slug": "next-nominee-for-us-secretary-of-state",
-   "createdAt": "2026-12-18T00:49:37.975603Z",
-   "endDate": "2028-01-01T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-marco-rubio-win-the-2028-us-presidential-election-snF_pVUw4Ymx.png",
-   "volume": 378.994817,
-   "tags": [
-    "Trump",
-    "rubio",
-    "Politics",
-    "Trump Cabinet"
-   ],
-   "outcomes": [
-    [
-     "No nominee by Dec 31, 2027",
-     0.5
-    ],
-    [
-     "Other",
-     0.5
-    ],
-    [
-     "Sergio Gor",
-     0.17
-    ]
-   ],
-   "nMarkets": 10
-  },
-  {
-   "id": "1579970",
-   "title": "Will Trump veto another bill by February 1, 2027?",
-   "slug": "will-trump-veto-another-bill-by-february-1-2027",
-   "createdAt": "2026-12-18T00:48:45.767023Z",
-   "endDate": "2027-02-02T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-trump-veto-a-bill-by-february-1-2027-nCvlBkAkUQgJ.jpg",
-   "volume": 692.862632,
-   "tags": [
-    "veto",
-    "Trump",
-    "Congress",
-    "Politics"
-   ],
-   "outcomes": [
-    [
-     "Yes",
-     0.665
-    ],
-    [
-     "No",
-     0.335
-    ]
-   ],
-   "nMarkets": 1
-  },
-  {
-   "id": "1579969",
-   "title": "Michigan Republican Presidential Primary Winner 2028",
-   "slug": "michigan-presidential-republican-primary-winner-2028",
-   "createdAt": "2026-12-18T00:48:07.968961Z",
-   "endDate": "2028-11-08T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/flag+michigan.png",
-   "volume": 0.0,
-   "tags": [
-    "Politics",
-    "Elections",
-    "Primaries",
-    "US Election"
-   ],
-   "outcomes": [
-    [
-     "Other",
-     0.5
-    ],
-    [
-     "J.D. Vance",
-     0.34
-    ],
-    [
-     "Marco Rubio",
-     0.225
-    ]
-   ],
-   "nMarkets": 22
-  },
-  {
-   "id": "1579968",
-   "title": "New Hampshire Republican Presidential Primary Winner 2028",
-   "slug": "new-hampshire-presidential-republican-primary-winner-2028",
-   "createdAt": "2026-12-18T00:48:02.109914Z",
-   "endDate": "2028-11-08T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/flag+new+hampshire.png",
-   "volume": 0.0,
-   "tags": [
-    "Politics",
-    "Elections",
-    "Primaries",
-    "US Election"
-   ],
-   "outcomes": [
-    [
-     "Other",
-     0.5
-    ],
-    [
-     "Marco Rubio",
-     0.305
-    ],
-    [
-     "J.D. Vance",
-     0.195
-    ]
-   ],
-   "nMarkets": 22
-  },
-  {
-   "id": "1579967",
-   "title": "Nevada Republican Presidential Caucus Winner 2028",
-   "slug": "nevada-presidential-republican-caucus-winner-2028",
-   "createdAt": "2026-12-18T00:47:56.395162Z",
-   "endDate": "2028-11-08T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/flag+nevada.png",
-   "volume": 0.0,
-   "tags": [
-    "Politics",
-    "Elections",
-    "Primaries",
-    "US Election"
-   ],
-   "outcomes": [
-    [
-     "Other",
-     0.5
-    ],
-    [
-     "J.D. Vance",
-     0.2
-    ],
-    [
-     "Marco Rubio",
-     0.175
-    ]
-   ],
-   "nMarkets": 22
-  },
-  {
-   "id": "1579841",
-   "title": "Open-weight share of OpenRouter tokens week of December 20, 2027?",
-   "slug": "open-weight-share-of-openrouter-tokens-week-of-december-20-2027",
-   "createdAt": "2026-12-18T00:03:07.93864Z",
-   "endDate": "2027-12-27T04:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/openrouter-token-usage-week-of-august-31-sIGmJXCjyDEV.jpg",
-   "volume": 1.0204,
-   "tags": [
-    "AI",
-    "Tech",
-    "openrouter",
-    "AI Rankings"
-   ],
-   "outcomes": [
-    [
-     "70-75%",
-     0.49
-    ],
-    [
-     "<60%",
-     0.485
-    ],
-    [
-     "60-65%",
-     0.48
-    ]
-   ],
-   "nMarkets": 8
-  },
-  {
-   "id": "1579840",
-   "title": "Open-weight share of OpenRouter tokens week of June 21, 2027?",
-   "slug": "open-weight-share-of-openrouter-tokens-week-of-june-21-2027",
-   "createdAt": "2026-12-18T00:02:50.430239Z",
-   "endDate": "2027-06-28T03:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/openrouter-token-usage-week-of-august-31-sIGmJXCjyDEV.jpg",
-   "volume": 0.0,
-   "tags": [
-    "AI",
-    "Tech",
-    "openrouter",
-    "AI Rankings"
-   ],
-   "outcomes": [
-    [
-     "<60%",
-     0.495
-    ],
-    [
-     "60-65%",
-     0.495
-    ],
-    [
-     "65-70%",
-     0.48
-    ]
-   ],
-   "nMarkets": 8
-  },
-  {
-   "id": "1579839",
-   "title": "Open-weight share of OpenRouter tokens week of March 22, 2027?",
-   "slug": "open-weight-share-of-openrouter-tokens-week-of-march-22-2027",
-   "createdAt": "2026-12-18T00:02:33.105015Z",
-   "endDate": "2027-03-29T03:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/openrouter-token-usage-week-of-august-31-sIGmJXCjyDEV.jpg",
-   "volume": 0.0,
-   "tags": [
-    "AI",
-    "Tech",
-    "openrouter",
-    "AI Rankings"
-   ],
-   "outcomes": [
-    [
-     "60-65%",
-     0.5
-    ],
-    [
-     "75-80%",
-     0.485
-    ],
-    [
-     "85-90%",
-     0.485
-    ]
-   ],
-   "nMarkets": 8
-  },
-  {
-   "id": "1579780",
-   "title": "Trump admin releases or unredacts new Epstein files by...?",
-   "slug": "trump-admin-releases-or-unredacts-new-epstein-files-byptptpt",
-   "createdAt": "2026-12-17T23:50:49.342584Z",
-   "endDate": "2027-07-01T03:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-trump-admin-release-any-more-epstein-related-files-by-december-31-oGTscbpU8nQB.jpg",
-   "volume": 1639.055559,
-   "tags": [
-    "Trump",
-    "Epstein",
-    "Politics"
-   ],
-   "outcomes": [
-    [
-     "June 30, 2027",
-     0.65
-    ],
-    [
-     "March 31, 2027",
-     0.635
-    ],
-    [
-     "January 31, 2027",
-     0.415
-    ]
-   ],
-   "nMarkets": 3
-  },
-  {
-   "id": "1579687",
-   "title": "Who will testify to congress about Epstein by June 30, 2027?",
-   "slug": "who-will-testify-to-congress-about-epstein-by-june-30-2027",
-   "createdAt": "2026-12-17T23:11:23.552961Z",
-   "endDate": "2027-07-01T03:59:00Z",
-   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/who-will-testify-to-congress-about-epstein-sdvbyqnYVuyz.jpg",
-   "volume": 2477.371166,
-   "tags": [
-    "Epstein",
-    "clinton",
-    "Politics",
-    "Jeffrey Epstein"
-   ],
-   "outcomes": [
-    [
-     "Reid Hoffman",
-     0.545
-    ],
-    [
-     "Hillary Clinton",
-     0.495
-    ],
-    [
-     "Leon Black",
-     0.25
-    ]
-   ],
-   "nMarkets": 15
   }
  ]
 }
